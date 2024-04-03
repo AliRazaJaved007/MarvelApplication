@@ -24,7 +24,7 @@ struct MarvelApplicationApp: App {
         }
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            BookingMyPage()
         }
     }
 }

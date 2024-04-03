@@ -8,7 +8,6 @@
 
 /* Begin PBXBuildFile section */
 		BF060BAA2BBD9A86005C461E /* MarvelApplicationApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BA92BBD9A86005C461E /* MarvelApplicationApp.swift */; };
-		BF060BAC2BBD9A86005C461E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BAB2BBD9A86005C461E /* ContentView.swift */; };
 		BF060BAE2BBD9A88005C461E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BF060BAD2BBD9A88005C461E /* Assets.xcassets */; };
 		BF060BB12BBD9A88005C461E /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BF060BB02BBD9A88005C461E /* Preview Assets.xcassets */; };
 		BF060BB92BBD9B4E005C461E /* Header.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BB82BBD9B4E005C461E /* Header.swift */; };
@@ -34,12 +33,12 @@
 		BF060BE62BBD9C91005C461E /* Graphik-LightItalic-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BD32BBD9C91005C461E /* Graphik-LightItalic-Trial.otf */; };
 		BF060BE72BBD9C91005C461E /* Graphik-SuperItalic-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BD42BBD9C91005C461E /* Graphik-SuperItalic-Trial.otf */; };
 		BF060BE82BBD9C91005C461E /* Graphik-Medium-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BD52BBD9C91005C461E /* Graphik-Medium-Trial.otf */; };
+		BF060BEA2BBD9F24005C461E /* BookingMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BE92BBD9F24005C461E /* BookingMyPage.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		BF060BA62BBD9A86005C461E /* MarvelApplication.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MarvelApplication.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BF060BA92BBD9A86005C461E /* MarvelApplicationApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarvelApplicationApp.swift; sourceTree = "<group>"; };
-		BF060BAB2BBD9A86005C461E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		BF060BAD2BBD9A88005C461E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		BF060BB02BBD9A88005C461E /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		BF060BB72BBD9ACB005C461E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -66,6 +65,7 @@
 		BF060BD32BBD9C91005C461E /* Graphik-LightItalic-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-LightItalic-Trial.otf"; sourceTree = "<group>"; };
 		BF060BD42BBD9C91005C461E /* Graphik-SuperItalic-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-SuperItalic-Trial.otf"; sourceTree = "<group>"; };
 		BF060BD52BBD9C91005C461E /* Graphik-Medium-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-Medium-Trial.otf"; sourceTree = "<group>"; };
+		BF060BE92BBD9F24005C461E /* BookingMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingMyPage.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -100,7 +100,7 @@
 			children = (
 				BF060BC22BBD9C5A005C461E /* Font Family */,
 				BF060BA92BBD9A86005C461E /* MarvelApplicationApp.swift */,
-				BF060BAB2BBD9A86005C461E /* ContentView.swift */,
+				BF060BEB2BBDA08F005C461E /* Screens */,
 				BF060BB82BBD9B4E005C461E /* Header.swift */,
 				BF060BBA2BBD9B6A005C461E /* Fonts.swift */,
 				BF060BBC2BBD9B7F005C461E /* BackgroundColor.swift */,
@@ -144,6 +144,14 @@
 				BF060BCA2BBD9C8F005C461E /* Graphik-ThinItalic-Trial.otf */,
 			);
 			path = "Font Family";
+			sourceTree = "<group>";
+		};
+		BF060BEB2BBDA08F005C461E /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				BF060BE92BBD9F24005C461E /* BookingMyPage.swift */,
+			);
+			path = Screens;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -236,8 +244,8 @@
 			files = (
 				BF060BBF2BBD9B92005C461E /* TabbarView.swift in Sources */,
 				BF060BC12BBD9BA8005C461E /* SampleData.swift in Sources */,
+				BF060BEA2BBD9F24005C461E /* BookingMyPage.swift in Sources */,
 				BF060BBB2BBD9B6A005C461E /* Fonts.swift in Sources */,
-				BF060BAC2BBD9A86005C461E /* ContentView.swift in Sources */,
 				BF060BBD2BBD9B7F005C461E /* BackgroundColor.swift in Sources */,
 				BF060BB92BBD9B4E005C461E /* Header.swift in Sources */,
 				BF060BAA2BBD9A86005C461E /* MarvelApplicationApp.swift in Sources */,
