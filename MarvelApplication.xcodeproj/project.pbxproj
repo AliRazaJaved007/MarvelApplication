@@ -11,6 +11,29 @@
 		BF060BAC2BBD9A86005C461E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BAB2BBD9A86005C461E /* ContentView.swift */; };
 		BF060BAE2BBD9A88005C461E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BF060BAD2BBD9A88005C461E /* Assets.xcassets */; };
 		BF060BB12BBD9A88005C461E /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BF060BB02BBD9A88005C461E /* Preview Assets.xcassets */; };
+		BF060BB92BBD9B4E005C461E /* Header.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BB82BBD9B4E005C461E /* Header.swift */; };
+		BF060BBB2BBD9B6A005C461E /* Fonts.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BBA2BBD9B6A005C461E /* Fonts.swift */; };
+		BF060BBD2BBD9B7F005C461E /* BackgroundColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BBC2BBD9B7F005C461E /* BackgroundColor.swift */; };
+		BF060BBF2BBD9B92005C461E /* TabbarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BBE2BBD9B92005C461E /* TabbarView.swift */; };
+		BF060BC12BBD9BA8005C461E /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BC02BBD9BA8005C461E /* SampleData.swift */; };
+		BF060BD62BBD9C91005C461E /* Graphik-BlackItalic-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BC32BBD9C8E005C461E /* Graphik-BlackItalic-Trial.otf */; };
+		BF060BD72BBD9C91005C461E /* Graphik-Black-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BC42BBD9C8E005C461E /* Graphik-Black-Trial.otf */; };
+		BF060BD82BBD9C91005C461E /* Graphik-Bold-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BC52BBD9C8E005C461E /* Graphik-Bold-Trial.otf */; };
+		BF060BD92BBD9C91005C461E /* Graphik-RegularItalic-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BC62BBD9C8F005C461E /* Graphik-RegularItalic-Trial.otf */; };
+		BF060BDA2BBD9C91005C461E /* Graphik-SemiboldItalic-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BC72BBD9C8F005C461E /* Graphik-SemiboldItalic-Trial.otf */; };
+		BF060BDB2BBD9C91005C461E /* Graphik-Super-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BC82BBD9C8F005C461E /* Graphik-Super-Trial.otf */; };
+		BF060BDC2BBD9C91005C461E /* Graphik-Semibold-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BC92BBD9C8F005C461E /* Graphik-Semibold-Trial.otf */; };
+		BF060BDD2BBD9C91005C461E /* Graphik-ThinItalic-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BCA2BBD9C8F005C461E /* Graphik-ThinItalic-Trial.otf */; };
+		BF060BDE2BBD9C91005C461E /* Graphik-Light-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BCB2BBD9C8F005C461E /* Graphik-Light-Trial.otf */; };
+		BF060BDF2BBD9C91005C461E /* Graphik-BoldItalic-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BCC2BBD9C8F005C461E /* Graphik-BoldItalic-Trial.otf */; };
+		BF060BE02BBD9C91005C461E /* Graphik-ExtralightItalic-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BCD2BBD9C90005C461E /* Graphik-ExtralightItalic-Trial.otf */; };
+		BF060BE22BBD9C91005C461E /* Graphik-Regular-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BCF2BBD9C90005C461E /* Graphik-Regular-Trial.otf */; };
+		BF060BE32BBD9C91005C461E /* Graphik-Thin-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BD02BBD9C90005C461E /* Graphik-Thin-Trial.otf */; };
+		BF060BE42BBD9C91005C461E /* Graphik-MediumItalic-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BD12BBD9C90005C461E /* Graphik-MediumItalic-Trial.otf */; };
+		BF060BE52BBD9C91005C461E /* Graphik-Extralight-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BD22BBD9C90005C461E /* Graphik-Extralight-Trial.otf */; };
+		BF060BE62BBD9C91005C461E /* Graphik-LightItalic-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BD32BBD9C91005C461E /* Graphik-LightItalic-Trial.otf */; };
+		BF060BE72BBD9C91005C461E /* Graphik-SuperItalic-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BD42BBD9C91005C461E /* Graphik-SuperItalic-Trial.otf */; };
+		BF060BE82BBD9C91005C461E /* Graphik-Medium-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BD52BBD9C91005C461E /* Graphik-Medium-Trial.otf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +42,30 @@
 		BF060BAB2BBD9A86005C461E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		BF060BAD2BBD9A88005C461E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		BF060BB02BBD9A88005C461E /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		BF060BB72BBD9ACB005C461E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		BF060BB82BBD9B4E005C461E /* Header.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Header.swift; sourceTree = "<group>"; };
+		BF060BBA2BBD9B6A005C461E /* Fonts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fonts.swift; sourceTree = "<group>"; };
+		BF060BBC2BBD9B7F005C461E /* BackgroundColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundColor.swift; sourceTree = "<group>"; };
+		BF060BBE2BBD9B92005C461E /* TabbarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabbarView.swift; sourceTree = "<group>"; };
+		BF060BC02BBD9BA8005C461E /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleData.swift; sourceTree = "<group>"; };
+		BF060BC32BBD9C8E005C461E /* Graphik-BlackItalic-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-BlackItalic-Trial.otf"; sourceTree = "<group>"; };
+		BF060BC42BBD9C8E005C461E /* Graphik-Black-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-Black-Trial.otf"; sourceTree = "<group>"; };
+		BF060BC52BBD9C8E005C461E /* Graphik-Bold-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-Bold-Trial.otf"; sourceTree = "<group>"; };
+		BF060BC62BBD9C8F005C461E /* Graphik-RegularItalic-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-RegularItalic-Trial.otf"; sourceTree = "<group>"; };
+		BF060BC72BBD9C8F005C461E /* Graphik-SemiboldItalic-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-SemiboldItalic-Trial.otf"; sourceTree = "<group>"; };
+		BF060BC82BBD9C8F005C461E /* Graphik-Super-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-Super-Trial.otf"; sourceTree = "<group>"; };
+		BF060BC92BBD9C8F005C461E /* Graphik-Semibold-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-Semibold-Trial.otf"; sourceTree = "<group>"; };
+		BF060BCA2BBD9C8F005C461E /* Graphik-ThinItalic-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-ThinItalic-Trial.otf"; sourceTree = "<group>"; };
+		BF060BCB2BBD9C8F005C461E /* Graphik-Light-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-Light-Trial.otf"; sourceTree = "<group>"; };
+		BF060BCC2BBD9C8F005C461E /* Graphik-BoldItalic-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-BoldItalic-Trial.otf"; sourceTree = "<group>"; };
+		BF060BCD2BBD9C90005C461E /* Graphik-ExtralightItalic-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-ExtralightItalic-Trial.otf"; sourceTree = "<group>"; };
+		BF060BCF2BBD9C90005C461E /* Graphik-Regular-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-Regular-Trial.otf"; sourceTree = "<group>"; };
+		BF060BD02BBD9C90005C461E /* Graphik-Thin-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-Thin-Trial.otf"; sourceTree = "<group>"; };
+		BF060BD12BBD9C90005C461E /* Graphik-MediumItalic-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-MediumItalic-Trial.otf"; sourceTree = "<group>"; };
+		BF060BD22BBD9C90005C461E /* Graphik-Extralight-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-Extralight-Trial.otf"; sourceTree = "<group>"; };
+		BF060BD32BBD9C91005C461E /* Graphik-LightItalic-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-LightItalic-Trial.otf"; sourceTree = "<group>"; };
+		BF060BD42BBD9C91005C461E /* Graphik-SuperItalic-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-SuperItalic-Trial.otf"; sourceTree = "<group>"; };
+		BF060BD52BBD9C91005C461E /* Graphik-Medium-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-Medium-Trial.otf"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,8 +98,15 @@
 		BF060BA82BBD9A86005C461E /* MarvelApplication */ = {
 			isa = PBXGroup;
 			children = (
+				BF060BC22BBD9C5A005C461E /* Font Family */,
+				BF060BB72BBD9ACB005C461E /* Info.plist */,
 				BF060BA92BBD9A86005C461E /* MarvelApplicationApp.swift */,
 				BF060BAB2BBD9A86005C461E /* ContentView.swift */,
+				BF060BB82BBD9B4E005C461E /* Header.swift */,
+				BF060BBA2BBD9B6A005C461E /* Fonts.swift */,
+				BF060BBC2BBD9B7F005C461E /* BackgroundColor.swift */,
+				BF060BBE2BBD9B92005C461E /* TabbarView.swift */,
+				BF060BC02BBD9BA8005C461E /* SampleData.swift */,
 				BF060BAD2BBD9A88005C461E /* Assets.xcassets */,
 				BF060BAF2BBD9A88005C461E /* Preview Content */,
 			);
@@ -65,6 +119,31 @@
 				BF060BB02BBD9A88005C461E /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		BF060BC22BBD9C5A005C461E /* Font Family */ = {
+			isa = PBXGroup;
+			children = (
+				BF060BC42BBD9C8E005C461E /* Graphik-Black-Trial.otf */,
+				BF060BC32BBD9C8E005C461E /* Graphik-BlackItalic-Trial.otf */,
+				BF060BC52BBD9C8E005C461E /* Graphik-Bold-Trial.otf */,
+				BF060BCC2BBD9C8F005C461E /* Graphik-BoldItalic-Trial.otf */,
+				BF060BD22BBD9C90005C461E /* Graphik-Extralight-Trial.otf */,
+				BF060BCD2BBD9C90005C461E /* Graphik-ExtralightItalic-Trial.otf */,
+				BF060BCB2BBD9C8F005C461E /* Graphik-Light-Trial.otf */,
+				BF060BD32BBD9C91005C461E /* Graphik-LightItalic-Trial.otf */,
+				BF060BD52BBD9C91005C461E /* Graphik-Medium-Trial.otf */,
+				BF060BD12BBD9C90005C461E /* Graphik-MediumItalic-Trial.otf */,
+				BF060BCF2BBD9C90005C461E /* Graphik-Regular-Trial.otf */,
+				BF060BC62BBD9C8F005C461E /* Graphik-RegularItalic-Trial.otf */,
+				BF060BC92BBD9C8F005C461E /* Graphik-Semibold-Trial.otf */,
+				BF060BC72BBD9C8F005C461E /* Graphik-SemiboldItalic-Trial.otf */,
+				BF060BC82BBD9C8F005C461E /* Graphik-Super-Trial.otf */,
+				BF060BD42BBD9C91005C461E /* Graphik-SuperItalic-Trial.otf */,
+				BF060BD02BBD9C90005C461E /* Graphik-Thin-Trial.otf */,
+				BF060BCA2BBD9C8F005C461E /* Graphik-ThinItalic-Trial.otf */,
+			);
+			path = "Font Family";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -125,8 +204,26 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BF060BDC2BBD9C91005C461E /* Graphik-Semibold-Trial.otf in Resources */,
+				BF060BE72BBD9C91005C461E /* Graphik-SuperItalic-Trial.otf in Resources */,
+				BF060BE52BBD9C91005C461E /* Graphik-Extralight-Trial.otf in Resources */,
 				BF060BB12BBD9A88005C461E /* Preview Assets.xcassets in Resources */,
+				BF060BDF2BBD9C91005C461E /* Graphik-BoldItalic-Trial.otf in Resources */,
+				BF060BDB2BBD9C91005C461E /* Graphik-Super-Trial.otf in Resources */,
+				BF060BE82BBD9C91005C461E /* Graphik-Medium-Trial.otf in Resources */,
+				BF060BD62BBD9C91005C461E /* Graphik-BlackItalic-Trial.otf in Resources */,
+				BF060BD82BBD9C91005C461E /* Graphik-Bold-Trial.otf in Resources */,
 				BF060BAE2BBD9A88005C461E /* Assets.xcassets in Resources */,
+				BF060BD92BBD9C91005C461E /* Graphik-RegularItalic-Trial.otf in Resources */,
+				BF060BE62BBD9C91005C461E /* Graphik-LightItalic-Trial.otf in Resources */,
+				BF060BE22BBD9C91005C461E /* Graphik-Regular-Trial.otf in Resources */,
+				BF060BE02BBD9C91005C461E /* Graphik-ExtralightItalic-Trial.otf in Resources */,
+				BF060BD72BBD9C91005C461E /* Graphik-Black-Trial.otf in Resources */,
+				BF060BE42BBD9C91005C461E /* Graphik-MediumItalic-Trial.otf in Resources */,
+				BF060BE32BBD9C91005C461E /* Graphik-Thin-Trial.otf in Resources */,
+				BF060BDD2BBD9C91005C461E /* Graphik-ThinItalic-Trial.otf in Resources */,
+				BF060BDE2BBD9C91005C461E /* Graphik-Light-Trial.otf in Resources */,
+				BF060BDA2BBD9C91005C461E /* Graphik-SemiboldItalic-Trial.otf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -137,7 +234,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BF060BBF2BBD9B92005C461E /* TabbarView.swift in Sources */,
+				BF060BC12BBD9BA8005C461E /* SampleData.swift in Sources */,
+				BF060BBB2BBD9B6A005C461E /* Fonts.swift in Sources */,
 				BF060BAC2BBD9A86005C461E /* ContentView.swift in Sources */,
+				BF060BBD2BBD9B7F005C461E /* BackgroundColor.swift in Sources */,
+				BF060BB92BBD9B4E005C461E /* Header.swift in Sources */,
 				BF060BAA2BBD9A86005C461E /* MarvelApplicationApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -269,7 +371,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"MarvelApplication/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_FILE = MarvelApplication/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -297,7 +399,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"MarvelApplication/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_FILE = MarvelApplication/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
