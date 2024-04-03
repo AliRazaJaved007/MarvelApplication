@@ -4,7 +4,15 @@
 <dict>
 	<key>UIAppFonts</key>
 	<array>
-		<string></string>
+		<string>Graphik-Medium-Trial.otf</string>
+		<string>Graphik-Bold-Trial.otf</string>
+		<string>Graphik-Semibold-Trial.otf</string>
+		<string>Graphik-SemiboldItalic-Trial.otf</string>
+		<string>Graphik-Thin-Trial.otf</string>
+		<string>Graphik-RegularItalic-Trial.otf</string>
+		<string>Graphik-Extralight-Trial.otf</string>
+		<string>Graphik-Light-Trial.otf</string>
+		<string>Graphik-Regular-Trial.otf</string>
 	</array>
 	<key>UIApplicationSceneManifest</key>
 	<dict>

@@ -99,7 +99,6 @@
 			isa = PBXGroup;
 			children = (
 				BF060BC22BBD9C5A005C461E /* Font Family */,
-				BF060BB72BBD9ACB005C461E /* Info.plist */,
 				BF060BA92BBD9A86005C461E /* MarvelApplicationApp.swift */,
 				BF060BAB2BBD9A86005C461E /* ContentView.swift */,
 				BF060BB82BBD9B4E005C461E /* Header.swift */,
@@ -108,6 +107,7 @@
 				BF060BBE2BBD9B92005C461E /* TabbarView.swift */,
 				BF060BC02BBD9BA8005C461E /* SampleData.swift */,
 				BF060BAD2BBD9A88005C461E /* Assets.xcassets */,
+				BF060BB72BBD9ACB005C461E /* Info.plist */,
 				BF060BAF2BBD9A88005C461E /* Preview Content */,
 			);
 			path = MarvelApplication;
