@@ -34,6 +34,7 @@
 		BF060BE72BBD9C91005C461E /* Graphik-SuperItalic-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BD42BBD9C91005C461E /* Graphik-SuperItalic-Trial.otf */; };
 		BF060BE82BBD9C91005C461E /* Graphik-Medium-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BD52BBD9C91005C461E /* Graphik-Medium-Trial.otf */; };
 		BF060BEA2BBD9F24005C461E /* BookingMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BE92BBD9F24005C461E /* BookingMyPage.swift */; };
+		BF060BFD2BBE7F65005C461E /* CommentsMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BFC2BBE7F65005C461E /* CommentsMyPage.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -66,6 +67,7 @@
 		BF060BD42BBD9C91005C461E /* Graphik-SuperItalic-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-SuperItalic-Trial.otf"; sourceTree = "<group>"; };
 		BF060BD52BBD9C91005C461E /* Graphik-Medium-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-Medium-Trial.otf"; sourceTree = "<group>"; };
 		BF060BE92BBD9F24005C461E /* BookingMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingMyPage.swift; sourceTree = "<group>"; };
+		BF060BFC2BBE7F65005C461E /* CommentsMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommentsMyPage.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -150,6 +152,7 @@
 			isa = PBXGroup;
 			children = (
 				BF060BE92BBD9F24005C461E /* BookingMyPage.swift */,
+				BF060BFC2BBE7F65005C461E /* CommentsMyPage.swift */,
 			);
 			path = Screens;
 			sourceTree = "<group>";
@@ -242,6 +245,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BF060BFD2BBE7F65005C461E /* CommentsMyPage.swift in Sources */,
 				BF060BBF2BBD9B92005C461E /* TabbarView.swift in Sources */,
 				BF060BC12BBD9BA8005C461E /* SampleData.swift in Sources */,
 				BF060BEA2BBD9F24005C461E /* BookingMyPage.swift in Sources */,
