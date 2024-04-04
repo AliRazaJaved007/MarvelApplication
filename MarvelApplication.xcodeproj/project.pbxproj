@@ -35,6 +35,10 @@
 		BF060BE82BBD9C91005C461E /* Graphik-Medium-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BD52BBD9C91005C461E /* Graphik-Medium-Trial.otf */; };
 		BF060BEA2BBD9F24005C461E /* BookingMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BE92BBD9F24005C461E /* BookingMyPage.swift */; };
 		BF060C192BBE980F005C461E /* CreateAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C182BBE980F005C461E /* CreateAccount.swift */; };
+		BF060C1D2BBE9C14005C461E /* TryAgain.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C1C2BBE9C14005C461E /* TryAgain.swift */; };
+		BF060C1F2BBE9C96005C461E /* ConfirmMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C1E2BBE9C96005C461E /* ConfirmMessage.swift */; };
+		BF060C212BBE9CDC005C461E /* VerifyCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C202BBE9CDC005C461E /* VerifyCode.swift */; };
+		BF060C232BBE9D1E005C461E /* SignIn.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C222BBE9D1E005C461E /* SignIn.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -68,6 +72,10 @@
 		BF060BD52BBD9C91005C461E /* Graphik-Medium-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-Medium-Trial.otf"; sourceTree = "<group>"; };
 		BF060BE92BBD9F24005C461E /* BookingMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingMyPage.swift; sourceTree = "<group>"; };
 		BF060C182BBE980F005C461E /* CreateAccount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateAccount.swift; sourceTree = "<group>"; };
+		BF060C1C2BBE9C14005C461E /* TryAgain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TryAgain.swift; sourceTree = "<group>"; };
+		BF060C1E2BBE9C96005C461E /* ConfirmMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfirmMessage.swift; sourceTree = "<group>"; };
+		BF060C202BBE9CDC005C461E /* VerifyCode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerifyCode.swift; sourceTree = "<group>"; };
+		BF060C222BBE9D1E005C461E /* SignIn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignIn.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -153,6 +161,10 @@
 			children = (
 				BF060BE92BBD9F24005C461E /* BookingMyPage.swift */,
 				BF060C182BBE980F005C461E /* CreateAccount.swift */,
+				BF060C1C2BBE9C14005C461E /* TryAgain.swift */,
+				BF060C1E2BBE9C96005C461E /* ConfirmMessage.swift */,
+				BF060C202BBE9CDC005C461E /* VerifyCode.swift */,
+				BF060C222BBE9D1E005C461E /* SignIn.swift */,
 			);
 			path = Screens;
 			sourceTree = "<group>";
@@ -246,11 +258,15 @@
 			buildActionMask = 2147483647;
 			files = (
 				BF060BBF2BBD9B92005C461E /* TabbarView.swift in Sources */,
+				BF060C1D2BBE9C14005C461E /* TryAgain.swift in Sources */,
 				BF060BC12BBD9BA8005C461E /* SampleData.swift in Sources */,
 				BF060BEA2BBD9F24005C461E /* BookingMyPage.swift in Sources */,
 				BF060BBB2BBD9B6A005C461E /* Fonts.swift in Sources */,
 				BF060BBD2BBD9B7F005C461E /* BackgroundColor.swift in Sources */,
+				BF060C1F2BBE9C96005C461E /* ConfirmMessage.swift in Sources */,
+				BF060C232BBE9D1E005C461E /* SignIn.swift in Sources */,
 				BF060BB92BBD9B4E005C461E /* Header.swift in Sources */,
+				BF060C212BBE9CDC005C461E /* VerifyCode.swift in Sources */,
 				BF060BAA2BBD9A86005C461E /* MarvelApplicationApp.swift in Sources */,
 				BF060C192BBE980F005C461E /* CreateAccount.swift in Sources */,
 			);
