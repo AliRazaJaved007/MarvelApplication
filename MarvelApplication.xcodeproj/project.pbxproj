@@ -36,6 +36,7 @@
 		BF060BEA2BBD9F24005C461E /* BookingMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BE92BBD9F24005C461E /* BookingMyPage.swift */; };
 		BF060C1B2BBE9944005C461E /* VerifyAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C1A2BBE9944005C461E /* VerifyAccount.swift */; };
 		BF060C252BBE9DEB005C461E /* VerifyAccountConfirmation.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C242BBE9DEB005C461E /* VerifyAccountConfirmation.swift */; };
+		BF060C272BBEAB77005C461E /* TermsOfUse.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C262BBEAB77005C461E /* TermsOfUse.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -70,6 +71,7 @@
 		BF060BE92BBD9F24005C461E /* BookingMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingMyPage.swift; sourceTree = "<group>"; };
 		BF060C1A2BBE9944005C461E /* VerifyAccount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerifyAccount.swift; sourceTree = "<group>"; };
 		BF060C242BBE9DEB005C461E /* VerifyAccountConfirmation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerifyAccountConfirmation.swift; sourceTree = "<group>"; };
+		BF060C262BBEAB77005C461E /* TermsOfUse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TermsOfUse.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -156,6 +158,7 @@
 				BF060BE92BBD9F24005C461E /* BookingMyPage.swift */,
 				BF060C1A2BBE9944005C461E /* VerifyAccount.swift */,
 				BF060C242BBE9DEB005C461E /* VerifyAccountConfirmation.swift */,
+				BF060C262BBEAB77005C461E /* TermsOfUse.swift */,
 			);
 			path = Screens;
 			sourceTree = "<group>";
@@ -256,6 +259,7 @@
 				BF060BBB2BBD9B6A005C461E /* Fonts.swift in Sources */,
 				BF060BBD2BBD9B7F005C461E /* BackgroundColor.swift in Sources */,
 				BF060BB92BBD9B4E005C461E /* Header.swift in Sources */,
+				BF060C272BBEAB77005C461E /* TermsOfUse.swift in Sources */,
 				BF060BAA2BBD9A86005C461E /* MarvelApplicationApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
