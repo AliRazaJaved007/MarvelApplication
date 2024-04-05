@@ -41,8 +41,8 @@ struct MessageSendView: View {
                 
             }label: {
                 Text("Send")
-                    .font(.system(size: 15, weight: .medium, design: .default))
-                    .foregroundColor(.gray)
+                    .customText(fontName: "Graphik-Thin-Trial", fontSize: 15, fontWeight: .medium)
+                    .foregroundColor(Color.customGrayColor)
                     .frame(width: 70, height: 50)
                     .padding(.trailing, 30)
             }
@@ -58,21 +58,21 @@ struct MessageListView: View {
                 HStack( spacing: 15){
                     VStack(){
                         Text("Wed 23 Sep 15:34")
-                            .font(.system(size: 12, weight: .light, design: .default))
-                            .foregroundColor(.gray)
+                            .customText(fontName: "Graphik-Thin-Trial", fontSize: 12)
+                            .foregroundColor(Color.customGrayColor)
                             .padding(.leading, 25)
                     }
                     .frame(maxHeight: .infinity, alignment: .top)
                     .padding(.top, 10)
                     VStack(alignment: .leading){
                         Text(item)
-                            .font(.system(size: 16, weight: .regular, design: .default))
-                            .foregroundColor(.gray)
+                            .customText(fontName: "", fontSize: 15, fontWeight: .regular)
+                            .foregroundColor(Color.customGrayColor)
                             .lineLimit(nil)
                         
                         Text(" Etc./Daniella")
-                            .font(.system(size: 16, weight: .regular, design: .default))
-                            .foregroundColor(.gray)
+                            .customText(fontName: "", fontSize: 15, fontWeight: .regular)
+                            .foregroundColor(Color.customGrayColor)
                     }
                     .padding(.all, 10)
                     .background(Color(red: 239/255, green: 247/255, blue: 245/255))

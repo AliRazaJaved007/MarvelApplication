@@ -35,6 +35,8 @@
 		BF060BE82BBD9C91005C461E /* Graphik-Medium-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BD52BBD9C91005C461E /* Graphik-Medium-Trial.otf */; };
 		BF060BEA2BBD9F24005C461E /* BookingMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BE92BBD9F24005C461E /* BookingMyPage.swift */; };
 		BF060BF12BBDA7AD005C461E /* ChatMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BF02BBDA7AD005C461E /* ChatMyPage.swift */; };
+		BF060BEF2BBDA479005C461E /* HistoryBookingMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BEE2BBDA479005C461E /* HistoryBookingMyPage.swift */; };
+		BF060C2F2BBED8AD005C461E /* HotFixing.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C2E2BBED8AD005C461E /* HotFixing.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -68,6 +70,8 @@
 		BF060BD52BBD9C91005C461E /* Graphik-Medium-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-Medium-Trial.otf"; sourceTree = "<group>"; };
 		BF060BE92BBD9F24005C461E /* BookingMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingMyPage.swift; sourceTree = "<group>"; };
 		BF060BF02BBDA7AD005C461E /* ChatMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMyPage.swift; sourceTree = "<group>"; };
+		BF060BEE2BBDA479005C461E /* HistoryBookingMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryBookingMyPage.swift; sourceTree = "<group>"; };
+		BF060C2E2BBED8AD005C461E /* HotFixing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotFixing.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -108,6 +112,7 @@
 				BF060BBC2BBD9B7F005C461E /* BackgroundColor.swift */,
 				BF060BBE2BBD9B92005C461E /* TabbarView.swift */,
 				BF060BC02BBD9BA8005C461E /* SampleData.swift */,
+				BF060C2E2BBED8AD005C461E /* HotFixing.swift */,
 				BF060BAD2BBD9A88005C461E /* Assets.xcassets */,
 				BF060BB72BBD9ACB005C461E /* Info.plist */,
 				BF060BAF2BBD9A88005C461E /* Preview Content */,
@@ -153,6 +158,7 @@
 			children = (
 				BF060BE92BBD9F24005C461E /* BookingMyPage.swift */,
 				BF060BF02BBDA7AD005C461E /* ChatMyPage.swift */,
+				BF060BEE2BBDA479005C461E /* HistoryBookingMyPage.swift */,
 			);
 			path = Screens;
 			sourceTree = "<group>";
@@ -247,7 +253,9 @@
 			files = (
 				BF060BBF2BBD9B92005C461E /* TabbarView.swift in Sources */,
 				BF060BC12BBD9BA8005C461E /* SampleData.swift in Sources */,
+				BF060C2F2BBED8AD005C461E /* HotFixing.swift in Sources */,
 				BF060BEA2BBD9F24005C461E /* BookingMyPage.swift in Sources */,
+				BF060BEF2BBDA479005C461E /* HistoryBookingMyPage.swift in Sources */,
 				BF060BBB2BBD9B6A005C461E /* Fonts.swift in Sources */,
 				BF060BBD2BBD9B7F005C461E /* BackgroundColor.swift in Sources */,
 				BF060BB92BBD9B4E005C461E /* Header.swift in Sources */,
