@@ -34,10 +34,7 @@ struct PasswordMyPage: View {
                     .frame(height: 2)
             }
             Spacer()
-            Button {
-            } label: {
-                ButtonView(buttonName: "Save", color: .black)
-            }
+            ButtonView(buttonName: "SAVE", color: .black){}
             Spacer().frame(height: 20)
             
         }
@@ -49,14 +46,4 @@ struct PasswordMyPage_Previews: PreviewProvider {
         PasswordMyPage()
     }
 }
-struct ButtonView: View {
-    var buttonName: String
-    var color: Color
-    var body: some View {
-        Text(buttonName)
-            .font(.system(size: 20, weight: .medium, design: .default))
-            .foregroundColor(.white)
-            .frame(width: 330, height: 70)
-            .background(color)
-    }
-}
+
