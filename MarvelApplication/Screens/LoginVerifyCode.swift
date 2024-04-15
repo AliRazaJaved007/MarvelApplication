@@ -16,14 +16,8 @@ struct LoginVerifyCode: View {
                 Spacer().frame(height: 110)
                 VStack(alignment: .center){
                     Text("A NEW CODE HAS BEEN SENT VIA SMS!")
-                        .modifier(CustomTextStyle(
-                            fontName: "Graphik-Thin-Trial",
-                            fontSize: 14,
-                            weight: .regular,
-                            lineSpacing: (17.95 - 14),
-                            kerning: -0.05,
-                            align: .center))
-                        .foregroundColor(Color(red: 79/255, green: 74/255, blue: 74/255))
+                        .customText(fontName: "Graphik-Thin-Trial", fontSize: 14, alignment: .center)
+                        .foregroundColor(Color.customGrayTextColor)
                     Spacer()
                     HStack {
                         ForEach(0..<6, id: \.self) { index in
@@ -31,7 +25,7 @@ struct LoginVerifyCode: View {
                                 TextField("",
                                           text: $textFields[index],
                                           prompt: Text("")
-                                    .foregroundColor(Color(UIColor(red: 109/255, green: 110/255, blue: 112/255, alpha: 1)))
+                                    .foregroundColor(Color.customNormalGrayColor)
                                 )
                                 Rectangle()
                                     .frame(width: 41, height: 2)
@@ -41,14 +35,9 @@ struct LoginVerifyCode: View {
                     }
                     .padding(.horizontal, 30)
                     Spacer()
-                    Button {
-                    } label: {
-                        ButtonView(buttonName: "SIGN IN", color: .black)
+                    ButtonView(buttonName: "SIGN IN", color: .black){
                     }
-                    Spacer().frame(height: 30)
-                    Button {
-                    } label: {
-                        ButtonView(buttonName: "CREATE ACCOUNT", color: .black)
+                    ButtonView(buttonName: "CREATE ACCOUNT", color: .black){
                     }
                 }
                 .padding(.horizontal, 33)
@@ -61,17 +50,5 @@ struct LoginVerifyCode: View {
 struct LoginVerifyCode_Previews: PreviewProvider {
     static var previews: some View {
         LoginVerifyCode()
-    }
-}
-
-struct ButtonView: View {
-    var buttonName: String
-    var color: Color
-    var body: some View {
-        Text(buttonName)
-            .font(.system(size: 20, weight: .medium, design: .default))
-            .foregroundColor(.white)
-            .frame(width: 330, height: 70)
-            .background(color)
     }
 }
