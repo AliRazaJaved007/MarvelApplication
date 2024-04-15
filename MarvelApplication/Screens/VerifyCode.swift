@@ -15,22 +15,12 @@ struct VerifyCode: View {
                 Spacer().frame(height: 110)
                 VStack(alignment: .center){
                     Text("A NEW CODE HAS BEEN SENT VIA SMS!")
-                        .modifier(CustomTextStyle(
-                            fontName: "Graphik-Thin-Trial",
-                            fontSize: 14,
-                            weight: .regular,
-                            lineSpacing: (17.95 - 14),
-                            kerning: -0.05,
-                            align: .center))
-                        .foregroundColor(Color(red: 79/255, green: 74/255, blue: 74/255))
+                        .customText(fontName: "Graphik-Thin-Trial", fontSize: 14, alignment: .center)
+                        .foregroundColor(Color.customGrayTextColor)
                     Spacer()
-                    Button {
-                    } label: {
-                        ButtonView(buttonName: "VERIFY MY NUMBER", color: .black)
+                    ButtonView(buttonName: "VERIFY MY NUMBER", color: .black) {
                     }
-                    Button {
-                    } label: {
-                        ButtonView(buttonName: "SEND NEW CODE", color: Color(red: 98/255, green: 98/255, blue: 98/255))
+                    ButtonView(buttonName: "SEND NEW CODE", color: .customNormalGrayColor) {
                     }
                 }
                 .padding(.horizontal, 33)

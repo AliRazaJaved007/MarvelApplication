@@ -20,34 +20,30 @@ struct SignIn: View {
                         TextField("", text: $email,
                                   prompt: Text("E-MAIL")
                                         .font(.system(size: 18))
-                                        .foregroundColor(Color(red: 79/255, green: 74/255, blue: 74/255))
+                                        .foregroundColor(Color.customGrayTextColor)
                             )
                             .textFieldStyle(CustomlyTextFieldStyle())
                             .frame(height: 20)
                             .padding()
-                            .background(Color(red: 247/255, green: 247/255, blue: 247/255)
+                            .background(Color.customTextFieldColor
                                 )
                         
                         TextField("", text: $password,
                                   prompt: Text("PASSWORD")
                                         .font(.system(size: 18))
-                                        .foregroundColor(Color(red: 79/255, green: 74/255, blue: 74/255))
+                                        .foregroundColor(Color.customGrayTextColor)
                             )
                             .textFieldStyle(CustomlyTextFieldStyle())
                             .frame(height: 20)
                             .padding()
-                            .background(Color(red: 247/255, green: 247/255, blue: 247/255)
+                            .background(Color.customTextFieldColor
                                 )
                     }
                     .padding(.horizontal, 15)
                     Spacer()
-                    Button {
-                    } label: {
-                        ButtonView(buttonName: "FORGOT PASSWORD", color: .black)
+                    ButtonView(buttonName: "FORGOT PASSWORD", color: .black){
                     }
-                    Button {
-                    } label: {
-                        ButtonView(buttonName: "SIGN IN", color: Color(red: 98/255, green: 98/255, blue: 98/255))
+                    ButtonView(buttonName: "SIGN IN", color: .customNormalGrayColor){
                     }
                 }
                 .padding(.horizontal, 33)

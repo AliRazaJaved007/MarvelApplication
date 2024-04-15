@@ -25,9 +25,7 @@ struct CreateAccount: View {
                     DescriptionBodyView()
                 }
                 Spacer().frame(height: 20)
-                Button {
-                } label: {
-                    ButtonView(buttonName: "CREATE ACCOUNT", color: .black)
+                ButtonView(buttonName: "CREATE ACCOUNT", color: .black){
                 }
                 Spacer().frame(height: 20)
             }
@@ -59,7 +57,7 @@ struct SevenFourTextFieldView: View {
                 TextField("",
                           text: self.$textFields[index],
                           prompt: Text(self.place[index])
-                    .foregroundColor(Color(UIColor(red: 109/255, green: 110/255, blue: 112/255, alpha: 1)))
+                    .foregroundColor(Color.customNormalGrayColor)
                 )
                 .frame(height: 40)
                 Rectangle()
@@ -79,12 +77,12 @@ struct NameTextFieldView: View {
                 TextField("",
                           text: $firstName,
                           prompt: Text("FIRSTNAME")
-                    .foregroundColor(Color(UIColor(red: 109/255, green: 110/255, blue: 112/255, alpha: 1)))
+                    .foregroundColor(Color.customNormalGrayColor)
                 )
                 TextField("",
                           text: $surName,
                           prompt: Text("SURNAME")
-                    .foregroundColor(Color(UIColor(red: 109/255, green: 110/255, blue: 112/255, alpha: 1)))
+                    .foregroundColor(Color.customNormalGrayColor)
                 )
             }
         }
@@ -109,25 +107,8 @@ struct CheckmarkBodyView: View {
 struct DescriptionBodyView: View {
     var body: some View {
         Text("Create an account and get access to STYLEFINDER's handpicked range of qualified beauty therapist in your city.")
-            .modifier(CustomTextStyle(
-                fontName: "GraphikTrial-Regular",
-                fontSize: 14,
-                weight: .regular,
-                lineSpacing: 7,
-                kerning: -0.222666666,
-                align: .center))
-            .foregroundColor(Color(UIColor(red: 131/255, green: 117/255, blue: 117/255, alpha: 1)))
+            .customText(fontName: "GraphikTrial-Regular", fontSize: 14, alignment: .center)
+            .foregroundColor(Color.customGrayColor)
     }
 }
 
-struct ButtonView: View {
-    var buttonName: String
-    var color: Color
-    var body: some View {
-        Text(buttonName)
-            .font(.system(size: 20, weight: .medium, design: .default))
-            .foregroundColor(.white)
-            .frame(width: 330, height: 70)
-            .background(color)
-    }
-}

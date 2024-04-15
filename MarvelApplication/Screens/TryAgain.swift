@@ -15,18 +15,10 @@ struct TryAgain: View {
                 Spacer().frame(height: 110)
                 VStack(alignment: .center){
                     Text("A CONFIRMATION MESSAGE HAS BEEN SENT TO YOUR EMAIL ADDRESS. PLEASE FOLLOW THE INSTRUCTIONS TO VERIFY YOUR ACCOUNT!")
-                        .modifier(CustomTextStyle(
-                            fontName: "Graphik-Thin-Trial",
-                            fontSize: 14,
-                            weight: .regular,
-                            lineSpacing: (17.95 - 14),
-                            kerning: -0.05,
-                            align: .center))
-                        .foregroundColor(Color(red: 79/255, green: 74/255, blue: 74/255))
+                        .customText(fontName: "Graphik-Thin-Trial", fontSize: 14)
+                        .foregroundColor(Color.customGrayTextColor)
                     Spacer()
-                    Button {
-                    } label: {
-                        ButtonView(buttonName: "TRY AGAIN", color: Color(red: 98/255, green: 98/255, blue: 98/255))
+                    ButtonView(buttonName: "TRY AGAIN", color: .customNormalGrayColor) {
                     }
                 }
                 .padding(.horizontal, 33)
