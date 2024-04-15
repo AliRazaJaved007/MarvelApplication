@@ -19,9 +19,7 @@ struct HairTypeWithButton: View {
                 Spacer().frame(height: 50)
                 HairTypeView()
                 Spacer()
-                Button {
-                } label: {
-                    ButtonView(buttonName: "SAVE SETTINGS", color: .black)
+                ButtonView(buttonName: "SAVE SETTINGS", color: .black){
                 }
                 .padding(.horizontal, 25)
                 Spacer().frame(height: 20)
@@ -48,14 +46,8 @@ struct AutoSliderView: View {
                     .frame(width: 30, height: 30)
                 Spacer().frame(height: 80)
                 Text("CHOOSE HAIR LENGTH")
-                    .modifier(CustomTextStyle(
-                        fontName: "GraphikTrial-Bold",
-                        fontSize: 15,
-                        weight: .regular,
-                        lineSpacing: 13.2,
-                        kerning: -0.222666666,
-                        align: .leading))
-                    .foregroundColor(Color(UIColor(red: 131/255, green: 117/255, blue: 117/255, alpha: 1)))
+                    .customText(fontName: "GraphikTrial-Bold", fontSize: 15)
+                    .foregroundColor(Color.customGrayColor)
             }
             Spacer()
             VStack {
@@ -97,16 +89,8 @@ struct CheckListView: View {
                         }) {
                             HStack {
                                 Text(self.arrayOfArrays[index][innerIndex])
-                                    .modifier(CustomTextStyle(
-                                        fontName: "Graphik-Thin-Thin",
-                                        fontSize: 12,
-                                        weight: .regular,
-                                        lineSpacing: 6,
-                                        kerning: 0.2,
-                                        align: .center))
-                                    .foregroundColor(Color(UIColor(red: 75/255, green: 74/255, blue: 74/255, alpha: 1)))
-                                //Spacer().frame(width: 5)
-                                
+                                    .customText(fontName: "Graphik-Thin-Thin", fontSize: 12)
+                                    .foregroundColor(Color.customHairTypesColor)
                                 if self.isCheckedArray[self.getIndex(for: index, innerIndex: innerIndex)] {
                                     Image(systemName: "checkmark")
                                         .resizable()
@@ -136,24 +120,12 @@ struct HairTypeView: View {
     var body: some View {
         VStack(alignment: .leading){
             Text("HAIR TYPE")
-                .font(.custom("GraphikTrial-Semibold", size: 15))
+                .customText(fontName: "GraphikTrial-Semibold", fontSize: 15, fontWeight: .medium)
             Spacer().frame(height: 20)
             Divider()
             Spacer().frame(height: 35)
             CheckListView()
         }
         .padding(.leading, 25)
-    }
-}
-
-struct ButtonView: View {
-    var buttonName: String
-    var color: Color
-    var body: some View {
-        Text(buttonName)
-            .font(.system(size: 20, weight: .medium, design: .default))
-            .foregroundColor(.white)
-            .frame(width: 330, height: 70)
-            .background(color)
     }
 }
