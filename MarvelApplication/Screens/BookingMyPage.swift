@@ -18,12 +18,8 @@ struct BookingMyPage: View {
             Spacer().frame(height: 50)
             BottomBodyView()
             Spacer().frame(minHeight: 60, maxHeight: 100)
-            Button{
+            BookingButtonView(buttonName: "BOOK AGAIN"){
                 
-            } label: {
-                Text("BOOK AGAIN")
-                    .font(.system(size: 17, weight: .bold, design: .default))
-                    .foregroundColor(.black)
             }
             Spacer()
         }

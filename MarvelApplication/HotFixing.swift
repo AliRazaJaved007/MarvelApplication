@@ -65,3 +65,17 @@ struct ButtonView: View {
             }
     }
 }
+
+struct BookingButtonView: View {
+    var buttonName: String
+    var onClick: () -> Void
+
+    var body: some View {
+        Text(buttonName)
+            .font(.system(size: 17, weight: .bold, design: .default))
+            .foregroundColor(.black)
+            .onTapGesture {
+                onClick()
+            }
+    }
+}
