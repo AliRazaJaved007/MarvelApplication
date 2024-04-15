@@ -36,37 +36,3 @@ struct UseOfTerm_Previews: PreviewProvider {
     }
 }
 
-struct TitleTextView: View {
-    let title: String
-    var body: some View {
-        VStack(alignment: .center) {
-            Text(title)
-                .font(.system(size: 13, weight: .regular, design: .default))
-                .foregroundColor(.black)
-                .lineLimit(nil)
-        }
-        .padding(.horizontal, 33)
-    }
-}
-
-struct TextDataView: View {
-    let data: String
-    let align: TextAlignment?
-    var body: some View {
-        VStack(alignment: .trailing){
-            Spacer().frame(height: 20)
-            Text(data)
-                .modifier(CustomTextStyle(
-                    fontName: "GraphikTrial-Regular",
-                    fontSize: 14,
-                    weight: .regular,
-                    lineSpacing: 7,
-                    kerning: -0.222666666,
-                    align: align))
-                .foregroundColor(Color(UIColor(red: 131/255, green: 117/255, blue: 117/255, alpha: 1)))
-            
-            
-        }
-        .padding(.horizontal, 33)
-    }
-}

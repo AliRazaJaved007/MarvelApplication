@@ -15,27 +15,13 @@ struct VerifyAccountConfirmation: View {
                 Spacer().frame(height: 110)
                 VStack(alignment: .center){
                     Text("YOUR EMAIL ADDRESS HAS BEEN VERIFIED AND YOUR ACCOUNT IS NOW CONFIRMED!")
-                        .modifier(CustomTextStyle(
-                            fontName: "Graphik-Thin-Trial",
-                            fontSize: 14,
-                            weight: .regular,
-                            lineSpacing: (17.95 - 14),
-                            kerning: -0.05,
-                            align: .center))
-                        .foregroundColor(Color(red: 79/255, green: 74/255, blue: 74/255))
+                        .customText(fontName: "Graphik-Thin-Trial", fontSize: 14, alignment: .center)
+                        .foregroundColor(Color.customGrayTextColor)
                     Spacer().frame(height: 130)
                     Text("WELCOME TO STYLEFINDR! THANKS!")
-                        .modifier(CustomTextStyle(
-                            fontName: "Graphik-Thin-Trial",
-                            fontSize: 14,
-                            weight: .regular,
-                            lineSpacing: (17.95 - 14),
-                            kerning: -0.05,
-                            align: .center))
+                        .customText(fontName: "Graphik-Thin-Trial", fontSize: 14, alignment: .center)
                     Spacer()
-                    Button {
-                    } label: {
-                        ButtonView(buttonName: "TAKE ME TO THE BOOKING!", color: .black)
+                    ButtonView(buttonName: "TAKE ME TO THE BOOKING!", color: .black){
                     }
                 }
                 .padding(.horizontal, 33)
