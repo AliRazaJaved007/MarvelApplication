@@ -16,7 +16,7 @@ struct MyCreditsMyPage: View {
                 HeaderView()
                 Spacer().frame(height: 80)
                 Text("MY CREDITS")
-                    .font(.custom("GraphikTrial-Semibold", size: 15))
+                    .customText(fontName: "GraphikTrial-Semibold", fontSize: 15, fontWeight: .semibold)
                     .padding(.leading, 30)
                 Spacer().frame(height: 20)
                 MyCreditBodyView()
@@ -49,27 +49,20 @@ struct MyCreditBodyView: View {
         ForEach(data) { creditData in
             HStack(spacing: 20) {
                 Text(creditData.title)
-                    .font(.custom("GraphikTrial-Light", size: 16))
+                    .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
+                    .foregroundColor(Color.customNormalGrayColor)
                     .padding(.leading, 25)
                 Spacer()
                 VStack(alignment: .leading){
                     Text(creditData.value)
-                        .font(.custom("GraphikTrial-Light", size: 16))
+                        .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
+                        .foregroundColor(Color.customNormalGrayColor)
                         .padding(.trailing, 25)
                 }
                 .frame(height: 65)
             }
+            
             DullSeparator(opacity: Double(data.count - data.firstIndex(where: { $0.id == creditData.id })!) / Double(data.count))
         }
-    }
-}
-
-struct DullSeparator: View {
-    let opacity: Double
-    
-    var body: some View {
-        Rectangle()
-            .fill(Color.white.opacity(opacity))
-            .frame(height: 1.5)
     }
 }
