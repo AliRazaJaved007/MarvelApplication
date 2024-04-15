@@ -10,7 +10,7 @@ import SwiftUI
 struct ProfileInfo1: View {
     public var data = ["First name", "Surname", "E-mail", "Mobile"]
     let imageWithData: [(String, String)] = [
-            ("minus", "Address" )
+            ("minus.square", "Address" )
         ]
     let place = ["Place"]
     public var streetAddress = "StreetAddress"

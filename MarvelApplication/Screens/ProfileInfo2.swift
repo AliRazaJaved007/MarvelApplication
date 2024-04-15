@@ -11,7 +11,7 @@ struct ProfileInfo2: View {
     public var data = ["First name", "Surname", "E-mail", "Mobile"]
     let imageWithData: [(String, String)] = [
             ("plus.circle.fill", "Address" ),
-            ("minus", "Birthday" )
+            ("minus.square", "Birthday" )
         ]
     public var year = "Year"
     public var date = "Date"
