@@ -35,8 +35,7 @@ struct imageView: View {
         HStack{
             Image(systemName: "camera.fill")
                 .resizable()
-                .font(Font.system(size: 20).weight(.medium))
-                .foregroundColor(Color(red: 147/255, green: 147/255, blue: 147/255))
+                .foregroundColor(Color.customLightGrayColor)
                 .frame(width: 40, height: 35)
                 .padding(.leading, 25)
             Spacer()
@@ -58,14 +57,8 @@ struct UpperRowView: View {
     var body: some View {
         VStack(alignment: .leading) {
             Text(title)
-                .modifier(CustomTextStyle(
-                    fontName: "GraphikTrial-Light",
-                    fontSize: 16,
-                    weight: .regular,
-                    lineSpacing: 13,
-                    kerning: 0.06,
-                    align: .leading))
-                .foregroundColor(Color(UIColor(red: 109/255, green: 110/255, blue: 112/255, alpha: 1)))
+                .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
+                .foregroundColor(Color.customNormalGrayColor)
                 .frame(height: 40)
                 .padding(.leading, 33)
         }
@@ -80,14 +73,8 @@ struct BottomRowView: View {
         HStack {
             if isAboutMe {
                 Text(title)
-                    .modifier(CustomTextStyle(
-                        fontName: "GraphikTrial-Bold",
-                        fontSize: 16,
-                        weight: .regular,
-                        lineSpacing: 13,
-                        kerning: 0.06,
-                        align: .leading))
-                    .foregroundColor(.black)
+                    .customText(fontName: "GraphikTrial-Bold", fontSize: 16, fontWeight: .regular)
+                    .foregroundColor(Color.customNormalGrayColor)
                     .frame(height: 48)
                     .padding(.leading, 33)
                 Spacer()
@@ -95,14 +82,8 @@ struct BottomRowView: View {
                     .padding(.trailing, 20)
             } else {
                 Text(title)
-                    .modifier(CustomTextStyle(
-                        fontName: "GraphikTrial-Light",
-                        fontSize: 16,
-                        weight: .regular,
-                        lineSpacing: 13,
-                        kerning: 0.06,
-                        align: .leading))
-                    .foregroundColor(Color(UIColor(red: 109/255, green: 110/255, blue: 112/255, alpha: 1)))
+                    .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
+                    .foregroundColor(Color.customNormalGrayColor)
                     .frame(height: 48)
                     .padding(.leading, 33)
                 Spacer()
@@ -141,41 +122,23 @@ struct WholeBodyView: View {
             ZStack{
                 HStack{
                     Text("ZIP NO")
-                        .modifier(CustomTextStyle(
-                            fontName: "GraphikTrial-Light",
-                            fontSize: 16,
-                            weight: .regular,
-                            lineSpacing: 13,
-                            kerning: 0.06,
-                            align: .leading))
-                        .foregroundColor(Color(UIColor(red: 109/255, green: 110/255, blue: 112/255, alpha: 1)))
+                        .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
+                        .foregroundColor(Color.customNormalGrayColor)
                         .frame(height: 40)
                         .padding(.leading, 33)
                     Spacer()
                 }
                 Text("LOCATION")
-                    .modifier(CustomTextStyle(
-                        fontName: "GraphikTrial-Light",
-                        fontSize: 16,
-                        weight: .regular,
-                        lineSpacing: 13,
-                        kerning: 0.06,
-                        align: .leading))
-                    .foregroundColor(Color(UIColor(red: 109/255, green: 110/255, blue: 112/255, alpha: 1)))
+                    .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
+                    .foregroundColor(Color.customNormalGrayColor)
                     .frame(height: 40)
                     .padding(.leading, 33)
             }
             DullSeparator(opacity: 0.5)
             HStack{
                 Text("PERSONAL NUMBER")
-                    .modifier(CustomTextStyle(
-                        fontName: "GraphikTrial-Light",
-                        fontSize: 16,
-                        weight: .regular,
-                        lineSpacing: 13,
-                        kerning: 0.06,
-                        align: .leading))
-                    .foregroundColor(Color(UIColor(red: 109/255, green: 110/255, blue: 112/255, alpha: 1)))
+                    .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
+                    .foregroundColor(Color.customNormalGrayColor)
                     .frame(height: 35)
                     .padding(.leading, 33)
                 Spacer()
