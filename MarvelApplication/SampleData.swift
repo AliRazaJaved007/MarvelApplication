@@ -33,7 +33,7 @@ public var nineteenthData = [
 ]
 
 public var eleventhData = [
-    "- Sent via e-mail", "- You decide the date and time for\ndelivery",
+    "- Sent via e-mail", "- You decide the date and time for  \n delivery",
     "-Can be used at all participating\ncompanies", "- Valid for 1 year from delivery."
 ]
 
