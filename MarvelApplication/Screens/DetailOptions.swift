@@ -26,18 +26,6 @@ struct DetailOptions: View {
             }
         }
     }
-//    var body: some View {
-//        ZStack{
-//            VStack{
-//                Spacer().frame(maxHeight: 60)
-//                NavBarView(title: "MY PAGES")
-//                HeaderView()
-//                Spacer().frame(height: 25)
-//                BodyListView(title: title, spacing: 35)
-//                Spacer()
-//            }
-//        }
-//    }
 }
 
 struct DetailOptions_Previews: PreviewProvider {
@@ -54,13 +42,7 @@ struct BodyListView: View {
             ForEach(title, id: \.self) {index in
                 HStack{
                     Text(index)
-                        .modifier(CustomTextStyle(
-                            fontName: "GraphikTrial-Light",
-                            fontSize: 18,
-                            weight: .regular,
-                            lineSpacing: 13,
-                            kerning: 0.06,
-                            align: .leading))
+                        .customText(fontName: "GraphikTrial-Light", fontSize: 18)
                         .foregroundColor(.black)
                         .padding(.leading, 33)
                     if index == "SPARA SOM FÖRVAL" {

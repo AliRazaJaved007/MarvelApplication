@@ -35,6 +35,25 @@
 		BF060BE82BBD9C91005C461E /* Graphik-Medium-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BD52BBD9C91005C461E /* Graphik-Medium-Trial.otf */; };
 		BF060BEA2BBD9F24005C461E /* BookingMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BE92BBD9F24005C461E /* BookingMyPage.swift */; };
 		BF060C132BBE8EE9005C461E /* DetailOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C122BBE8EE9005C461E /* DetailOptions.swift */; };
+		BF060C112BBE8CC0005C461E /* InstructionsMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C102BBE8CC0005C461E /* InstructionsMyPage.swift */; };
+		BF060C0D2BBE898F005C461E /* HairTypeWithButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C0C2BBE898F005C461E /* HairTypeWithButton.swift */; };
+		BF060C0F2BBE8B51005C461E /* HairTypeWithNote.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C0E2BBE8B51005C461E /* HairTypeWithNote.swift */; };
+		BF060C092BBE8780005C461E /* ProfileInfo1.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C082BBE8780005C461E /* ProfileInfo1.swift */; };
+		BF060C0B2BBE884B005C461E /* ProfileInfo2.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C0A2BBE884B005C461E /* ProfileInfo2.swift */; };
+		BF060BEF2BBDA479005C461E /* HistoryBookingMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BEE2BBDA479005C461E /* HistoryBookingMyPage.swift */; };
+		BF060BF12BBDA7AD005C461E /* ChatMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BF02BBDA7AD005C461E /* ChatMyPage.swift */; };
+		BF060BF32BBDA8DF005C461E /* PasswordMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BF22BBDA8DF005C461E /* PasswordMyPage.swift */; };
+		BF060BF52BBE752D005C461E /* ProfileMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BF42BBE752D005C461E /* ProfileMyPage.swift */; };
+		BF060BF72BBE7A84005C461E /* ValueCreditMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BF62BBE7A84005C461E /* ValueCreditMyPage.swift */; };
+		BF060BF92BBE7C01005C461E /* MyCreditsMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BF82BBE7C01005C461E /* MyCreditsMyPage.swift */; };
+		BF060BFB2BBE7DC0005C461E /* MyCreditAddGiftCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BFA2BBE7DC0005C461E /* MyCreditAddGiftCode.swift */; };
+		BF060BFD2BBE7F65005C461E /* CommentsMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BFC2BBE7F65005C461E /* CommentsMyPage.swift */; };
+		BF060BFF2BBE8079005C461E /* GiftCardMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BFE2BBE8079005C461E /* GiftCardMyPage.swift */; };
+		BF060C012BBE81B5005C461E /* GiftCardInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C002BBE81B5005C461E /* GiftCardInfo.swift */; };
+		BF060C032BBE83B7005C461E /* SumTotal1.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C022BBE83B7005C461E /* SumTotal1.swift */; };
+		BF060C052BBE8453005C461E /* SumTotal2.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C042BBE8453005C461E /* SumTotal2.swift */; };
+		BF060C072BBE8562005C461E /* CuttingColoring.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C062BBE8562005C461E /* CuttingColoring.swift */; };
+		BF060C2F2BBED8AD005C461E /* HotFixing.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C2E2BBED8AD005C461E /* HotFixing.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -68,6 +87,25 @@
 		BF060BD52BBD9C91005C461E /* Graphik-Medium-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-Medium-Trial.otf"; sourceTree = "<group>"; };
 		BF060BE92BBD9F24005C461E /* BookingMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingMyPage.swift; sourceTree = "<group>"; };
 		BF060C122BBE8EE9005C461E /* DetailOptions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailOptions.swift; sourceTree = "<group>"; };
+		BF060C102BBE8CC0005C461E /* InstructionsMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstructionsMyPage.swift; sourceTree = "<group>"; };
+		BF060C0C2BBE898F005C461E /* HairTypeWithButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HairTypeWithButton.swift; sourceTree = "<group>"; };
+		BF060C0E2BBE8B51005C461E /* HairTypeWithNote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HairTypeWithNote.swift; sourceTree = "<group>"; };
+		BF060C082BBE8780005C461E /* ProfileInfo1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileInfo1.swift; sourceTree = "<group>"; };
+		BF060C0A2BBE884B005C461E /* ProfileInfo2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileInfo2.swift; sourceTree = "<group>"; };
+		BF060BEE2BBDA479005C461E /* HistoryBookingMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryBookingMyPage.swift; sourceTree = "<group>"; };
+		BF060BF02BBDA7AD005C461E /* ChatMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMyPage.swift; sourceTree = "<group>"; };
+		BF060BF22BBDA8DF005C461E /* PasswordMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordMyPage.swift; sourceTree = "<group>"; };
+		BF060BF42BBE752D005C461E /* ProfileMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileMyPage.swift; sourceTree = "<group>"; };
+		BF060BF62BBE7A84005C461E /* ValueCreditMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValueCreditMyPage.swift; sourceTree = "<group>"; };
+		BF060BF82BBE7C01005C461E /* MyCreditsMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCreditsMyPage.swift; sourceTree = "<group>"; };
+		BF060BFA2BBE7DC0005C461E /* MyCreditAddGiftCode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCreditAddGiftCode.swift; sourceTree = "<group>"; };
+		BF060BFC2BBE7F65005C461E /* CommentsMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommentsMyPage.swift; sourceTree = "<group>"; };
+		BF060BFE2BBE8079005C461E /* GiftCardMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GiftCardMyPage.swift; sourceTree = "<group>"; };
+		BF060C002BBE81B5005C461E /* GiftCardInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GiftCardInfo.swift; sourceTree = "<group>"; };
+		BF060C022BBE83B7005C461E /* SumTotal1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SumTotal1.swift; sourceTree = "<group>"; };
+		BF060C042BBE8453005C461E /* SumTotal2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SumTotal2.swift; sourceTree = "<group>"; };
+		BF060C062BBE8562005C461E /* CuttingColoring.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CuttingColoring.swift; sourceTree = "<group>"; };
+		BF060C2E2BBED8AD005C461E /* HotFixing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotFixing.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -108,6 +146,7 @@
 				BF060BBC2BBD9B7F005C461E /* BackgroundColor.swift */,
 				BF060BBE2BBD9B92005C461E /* TabbarView.swift */,
 				BF060BC02BBD9BA8005C461E /* SampleData.swift */,
+				BF060C2E2BBED8AD005C461E /* HotFixing.swift */,
 				BF060BAD2BBD9A88005C461E /* Assets.xcassets */,
 				BF060BB72BBD9ACB005C461E /* Info.plist */,
 				BF060BAF2BBD9A88005C461E /* Preview Content */,
@@ -153,6 +192,24 @@
 			children = (
 				BF060BE92BBD9F24005C461E /* BookingMyPage.swift */,
 				BF060C122BBE8EE9005C461E /* DetailOptions.swift */,
+				BF060C102BBE8CC0005C461E /* InstructionsMyPage.swift */,
+				BF060C0C2BBE898F005C461E /* HairTypeWithButton.swift */,
+				BF060C0E2BBE8B51005C461E /* HairTypeWithNote.swift */,
+				BF060C082BBE8780005C461E /* ProfileInfo1.swift */,
+				BF060C0A2BBE884B005C461E /* ProfileInfo2.swift */,
+				BF060C022BBE83B7005C461E /* SumTotal1.swift */,
+				BF060C042BBE8453005C461E /* SumTotal2.swift */,
+				BF060C002BBE81B5005C461E /* GiftCardInfo.swift */,
+				BF060BFE2BBE8079005C461E /* GiftCardMyPage.swift */,
+				BF060BFC2BBE7F65005C461E /* CommentsMyPage.swift */,
+				BF060BF82BBE7C01005C461E /* MyCreditsMyPage.swift */,
+				BF060BF62BBE7A84005C461E /* ValueCreditMyPage.swift */,
+				BF060BF42BBE752D005C461E /* ProfileMyPage.swift */,
+				BF060BF22BBDA8DF005C461E /* PasswordMyPage.swift */,
+				BF060BF02BBDA7AD005C461E /* ChatMyPage.swift */,
+				BF060BEE2BBDA479005C461E /* HistoryBookingMyPage.swift */,
+				BF060BFA2BBE7DC0005C461E /* MyCreditAddGiftCode.swift */,
+				BF060C062BBE8562005C461E /* CuttingColoring.swift */,
 			);
 			path = Screens;
 			sourceTree = "<group>";
@@ -245,14 +302,33 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BF060BFD2BBE7F65005C461E /* CommentsMyPage.swift in Sources */,
 				BF060BBF2BBD9B92005C461E /* TabbarView.swift in Sources */,
+				BF060C0D2BBE898F005C461E /* HairTypeWithButton.swift in Sources */,
+				BF060C0B2BBE884B005C461E /* ProfileInfo2.swift in Sources */,
 				BF060BC12BBD9BA8005C461E /* SampleData.swift in Sources */,
+				BF060BF52BBE752D005C461E /* ProfileMyPage.swift in Sources */,
+				BF060C2F2BBED8AD005C461E /* HotFixing.swift in Sources */,
 				BF060BEA2BBD9F24005C461E /* BookingMyPage.swift in Sources */,
+				BF060C112BBE8CC0005C461E /* InstructionsMyPage.swift in Sources */,
+				BF060C092BBE8780005C461E /* ProfileInfo1.swift in Sources */,
+				BF060C072BBE8562005C461E /* CuttingColoring.swift in Sources */,
+				BF060BFB2BBE7DC0005C461E /* MyCreditAddGiftCode.swift in Sources */,
+				BF060BEF2BBDA479005C461E /* HistoryBookingMyPage.swift in Sources */,
 				BF060BBB2BBD9B6A005C461E /* Fonts.swift in Sources */,
+				BF060C0F2BBE8B51005C461E /* HairTypeWithNote.swift in Sources */,
+				BF060C032BBE83B7005C461E /* SumTotal1.swift in Sources */,
 				BF060BBD2BBD9B7F005C461E /* BackgroundColor.swift in Sources */,
 				BF060C132BBE8EE9005C461E /* DetailOptions.swift in Sources */,
+				BF060C012BBE81B5005C461E /* GiftCardInfo.swift in Sources */,
+				BF060BF72BBE7A84005C461E /* ValueCreditMyPage.swift in Sources */,
+				BF060BF32BBDA8DF005C461E /* PasswordMyPage.swift in Sources */,
 				BF060BB92BBD9B4E005C461E /* Header.swift in Sources */,
+				BF060C052BBE8453005C461E /* SumTotal2.swift in Sources */,
+				BF060BFF2BBE8079005C461E /* GiftCardMyPage.swift in Sources */,
+				BF060BF12BBDA7AD005C461E /* ChatMyPage.swift in Sources */,
 				BF060BAA2BBD9A86005C461E /* MarvelApplicationApp.swift in Sources */,
+				BF060BF92BBE7C01005C461E /* MyCreditsMyPage.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
