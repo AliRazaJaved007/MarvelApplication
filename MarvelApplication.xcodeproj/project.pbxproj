@@ -34,6 +34,11 @@
 		BF060BE72BBD9C91005C461E /* Graphik-SuperItalic-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BD42BBD9C91005C461E /* Graphik-SuperItalic-Trial.otf */; };
 		BF060BE82BBD9C91005C461E /* Graphik-Medium-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BD52BBD9C91005C461E /* Graphik-Medium-Trial.otf */; };
 		BF060BEA2BBD9F24005C461E /* BookingMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BE92BBD9F24005C461E /* BookingMyPage.swift */; };
+		BF6E311F2BCEC09F001F66F3 /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6E311E2BCEC09F001F66F3 /* Colors.swift */; };
+		BF6E31212BCEC0AB001F66F3 /* Text.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6E31202BCEC0AB001F66F3 /* Text.swift */; };
+		BF6E31232BCEC0D1001F66F3 /* Button.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6E31222BCEC0D1001F66F3 /* Button.swift */; };
+		BF6E31252BCEC0F0001F66F3 /* ExtensionText.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6E31242BCEC0F0001F66F3 /* ExtensionText.swift */; };
+		BF6E31272BCEC0FC001F66F3 /* TextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6E31262BCEC0FC001F66F3 /* TextField.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -66,6 +71,11 @@
 		BF060BD42BBD9C91005C461E /* Graphik-SuperItalic-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-SuperItalic-Trial.otf"; sourceTree = "<group>"; };
 		BF060BD52BBD9C91005C461E /* Graphik-Medium-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-Medium-Trial.otf"; sourceTree = "<group>"; };
 		BF060BE92BBD9F24005C461E /* BookingMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingMyPage.swift; sourceTree = "<group>"; };
+		BF6E311E2BCEC09F001F66F3 /* Colors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Colors.swift; sourceTree = "<group>"; };
+		BF6E31202BCEC0AB001F66F3 /* Text.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Text.swift; sourceTree = "<group>"; };
+		BF6E31222BCEC0D1001F66F3 /* Button.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Button.swift; sourceTree = "<group>"; };
+		BF6E31242BCEC0F0001F66F3 /* ExtensionText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtensionText.swift; sourceTree = "<group>"; };
+		BF6E31262BCEC0FC001F66F3 /* TextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextField.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -98,13 +108,10 @@
 		BF060BA82BBD9A86005C461E /* MarvelApplication */ = {
 			isa = PBXGroup;
 			children = (
+				BF6E31192BCEBFCC001F66F3 /* Customs */,
 				BF060BC22BBD9C5A005C461E /* Font Family */,
 				BF060BA92BBD9A86005C461E /* MarvelApplicationApp.swift */,
 				BF060BEB2BBDA08F005C461E /* Screens */,
-				BF060BB82BBD9B4E005C461E /* Header.swift */,
-				BF060BBA2BBD9B6A005C461E /* Fonts.swift */,
-				BF060BBC2BBD9B7F005C461E /* BackgroundColor.swift */,
-				BF060BBE2BBD9B92005C461E /* TabbarView.swift */,
 				BF060BC02BBD9BA8005C461E /* SampleData.swift */,
 				BF060BAD2BBD9A88005C461E /* Assets.xcassets */,
 				BF060BB72BBD9ACB005C461E /* Info.plist */,
@@ -152,6 +159,22 @@
 				BF060BE92BBD9F24005C461E /* BookingMyPage.swift */,
 			);
 			path = Screens;
+			sourceTree = "<group>";
+		};
+		BF6E31192BCEBFCC001F66F3 /* Customs */ = {
+			isa = PBXGroup;
+			children = (
+				BF6E311E2BCEC09F001F66F3 /* Colors.swift */,
+				BF6E31202BCEC0AB001F66F3 /* Text.swift */,
+				BF6E31222BCEC0D1001F66F3 /* Button.swift */,
+				BF6E31242BCEC0F0001F66F3 /* ExtensionText.swift */,
+				BF6E31262BCEC0FC001F66F3 /* TextField.swift */,
+				BF060BB82BBD9B4E005C461E /* Header.swift */,
+				BF060BBC2BBD9B7F005C461E /* BackgroundColor.swift */,
+				BF060BBA2BBD9B6A005C461E /* Fonts.swift */,
+				BF060BBE2BBD9B92005C461E /* TabbarView.swift */,
+			);
+			path = Customs;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -242,10 +265,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BF6E311F2BCEC09F001F66F3 /* Colors.swift in Sources */,
 				BF060BBF2BBD9B92005C461E /* TabbarView.swift in Sources */,
 				BF060BC12BBD9BA8005C461E /* SampleData.swift in Sources */,
+				BF6E31272BCEC0FC001F66F3 /* TextField.swift in Sources */,
 				BF060BEA2BBD9F24005C461E /* BookingMyPage.swift in Sources */,
+				BF6E31252BCEC0F0001F66F3 /* ExtensionText.swift in Sources */,
 				BF060BBB2BBD9B6A005C461E /* Fonts.swift in Sources */,
+				BF6E31232BCEC0D1001F66F3 /* Button.swift in Sources */,
+				BF6E31212BCEC0AB001F66F3 /* Text.swift in Sources */,
 				BF060BBD2BBD9B7F005C461E /* BackgroundColor.swift in Sources */,
 				BF060BB92BBD9B4E005C461E /* Header.swift in Sources */,
 				BF060BAA2BBD9A86005C461E /* MarvelApplicationApp.swift in Sources */,
