@@ -1,13 +1,13 @@
 //
-//  ProfileInfo1.swift
+//  ProfileInfo.swift
 //  MarvelApplication
 //
-//  Created by Zain on 2024-04-04.
+//  Created by Zain on 2024-04-16.
 //
 
 import SwiftUI
 
-struct ProfileInfo1: View {
+struct ProfileInfo: View {
     public var data = ["First name", "Surname", "E-mail", "Mobile"]
     let imageWithData: [(String, String)] = [
             ("minus.square", "Address" )
@@ -38,9 +38,9 @@ struct ProfileInfo1: View {
     }
 }
 
-struct ProfileInfo1_Previews: PreviewProvider {
+struct ProfileInfo_Previews: PreviewProvider {
     static var previews: some View {
-        ProfileInfo1()
+        ProfileInfo()
     }
 }
 
@@ -112,7 +112,7 @@ struct ChangePasswordView: View {
     var body: some View {
         HStack{
             Text("Change Password")
-                .customText(fontName: "GraphikTrial-Medium", fontSize: 17)
+                .customText(fontName: .medium, fontSize: 17)
                 .foregroundColor(Color.customDarkGrayColor)
                 .frame(height: 48)
                 .padding(.leading, 33)

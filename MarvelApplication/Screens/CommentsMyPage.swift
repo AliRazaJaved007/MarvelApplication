@@ -20,7 +20,7 @@ struct CommentsMyPage: View {
                         VStack(alignment: .leading) {
                             Spacer()
                             Text(item)
-                                .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
+                                .customText(fontName: .light, fontSize: 16, fontWeight: .regular)
                                 .foregroundColor(Color.customNormalGrayColor)
                                 .frame(minHeight: 30)
                                 .lineLimit(nil)

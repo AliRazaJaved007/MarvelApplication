@@ -42,7 +42,7 @@ struct BodyListView: View {
             ForEach(title, id: \.self) {index in
                 HStack{
                     Text(index)
-                        .customText(fontName: "GraphikTrial-Light", fontSize: 18)
+                        .customText(fontName: .light, fontSize: 18)
                         .foregroundColor(.black)
                         .padding(.leading, 33)
                     if index == "SPARA SOM FÖRVAL" {

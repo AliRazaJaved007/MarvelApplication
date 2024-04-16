@@ -15,7 +15,7 @@ struct GiftCardMyPage: View {
                 HeaderView()
                 Spacer().frame(height: 100)
                 Text("GIFT CARD")
-                    .customText(fontName: "GraphikTrial-Semibold", fontSize: 15, fontWeight: .medium)
+                    .customText(fontName: .semibold, fontSize: 15, fontWeight: .medium)
                     .foregroundColor(Color.customPinkColor)
                     .padding(.leading, 30)
                 Spacer().frame(height: 40)
@@ -41,7 +41,7 @@ struct BottomButtonsView: View {
             Button{
             } label: {
                 Text("ABOUT ME")
-                    .customText(fontName: "GraphikTrial-Light", fontSize: 13, fontWeight: .regular)
+                    .customText(fontName: .light, fontSize: 13, fontWeight: .regular)
                     .foregroundColor(.black)
                     .frame(minHeight: 30)
             }
@@ -49,7 +49,7 @@ struct BottomButtonsView: View {
             Button{
             } label: {
                 Text("VALUE CREDITS")
-                    .customText(fontName: "GraphikTrial-Light", fontSize: 13, fontWeight: .regular)
+                    .customText(fontName: .light, fontSize: 13, fontWeight: .regular)
                     .foregroundColor(.black)
                     .frame(minHeight: 30)
             }
@@ -57,7 +57,7 @@ struct BottomButtonsView: View {
             Button{
             } label: {
                 Text("GIFT CARDS")
-                    .customText(fontName: "GraphikTrial-Light", fontSize: 13, fontWeight: .regular)
+                    .customText(fontName: .light, fontSize: 13, fontWeight: .regular)
                     .foregroundColor(.black)
                     .frame(minHeight: 30)
             }

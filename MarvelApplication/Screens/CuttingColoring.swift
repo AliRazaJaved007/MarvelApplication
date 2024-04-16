@@ -20,7 +20,7 @@ struct CuttingColoring: View {
             HStack {
                 Spacer()
                 Text("2700 SEK")
-                    .customText(fontName: "GraphikTrial-Light", fontSize: 12, fontWeight: .regular)
+                    .customText(fontName: .light, fontSize: 12, fontWeight: .regular)
                     .foregroundColor(Color.customLightGrayColor)
             }
             .padding(.trailing, 35)

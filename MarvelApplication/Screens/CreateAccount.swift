@@ -107,7 +107,7 @@ struct CheckmarkBodyView: View {
 struct DescriptionBodyView: View {
     var body: some View {
         Text("Create an account and get access to STYLEFINDER's handpicked range of qualified beauty therapist in your city.")
-            .customText(fontName: "GraphikTrial-Regular", fontSize: 14, alignment: .center)
+            .customText(fontName: .regular , fontSize: 14, alignment: .center)
             .foregroundColor(Color.customGrayColor)
     }
 }

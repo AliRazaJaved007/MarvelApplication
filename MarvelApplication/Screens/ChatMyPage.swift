@@ -41,7 +41,7 @@ struct MessageSendView: View {
                 
             }label: {
                 Text("Send")
-                    .customText(fontName: "Graphik-Thin-Trial", fontSize: 15, fontWeight: .medium)
+                    .customText(fontName: .thin, fontSize: 15, fontWeight: .medium)
                     .foregroundColor(Color.customGrayColor)
                     .frame(width: 70, height: 50)
                     .padding(.trailing, 30)
@@ -58,7 +58,7 @@ struct MessageListView: View {
                 HStack( spacing: 15){
                     VStack(){
                         Text("Wed 23 Sep 15:34")
-                            .customText(fontName: "Graphik-Thin-Trial", fontSize: 12)
+                            .customText(fontName: .thin, fontSize: 12)
                             .foregroundColor(Color.customGrayColor)
                             .padding(.leading, 25)
                     }
@@ -66,12 +66,12 @@ struct MessageListView: View {
                     .padding(.top, 10)
                     VStack(alignment: .leading){
                         Text(item)
-                            .customText(fontName: "", fontSize: 15, fontWeight: .regular)
+                            .customText(fontName: .regular, fontSize: 15, fontWeight: .regular)
                             .foregroundColor(Color.customGrayColor)
                             .lineLimit(nil)
                         
                         Text(" Etc./Daniella")
-                            .customText(fontName: "", fontSize: 15, fontWeight: .regular)
+                            .customText(fontName: .regular, fontSize: 15, fontWeight: .regular)
                             .foregroundColor(Color.customGrayColor)
                     }
                     .padding(.all, 10)

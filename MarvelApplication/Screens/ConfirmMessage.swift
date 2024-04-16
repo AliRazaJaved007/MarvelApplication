@@ -15,7 +15,7 @@ struct ConfirmMessage: View {
                 Spacer().frame(height: 110)
                 VStack(alignment: .center){
                     Text("YOUR MOBILE NUMBER IS NOW\nCONFIRMED!")
-                        .customText(fontName: "Graphik-Thin-Trial", fontSize: 14, alignment: .center)
+                        .customText(fontName: .thin , fontSize: 14, alignment: .center)
                         .foregroundColor(Color.customGrayTextColor)
                     Spacer()
                     ButtonView(buttonName: "OK", color: .black){

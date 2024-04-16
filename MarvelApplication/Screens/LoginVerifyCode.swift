@@ -16,7 +16,7 @@ struct LoginVerifyCode: View {
                 Spacer().frame(height: 110)
                 VStack(alignment: .center){
                     Text("A NEW CODE HAS BEEN SENT VIA SMS!")
-                        .customText(fontName: "Graphik-Thin-Trial", fontSize: 14, alignment: .center)
+                        .customText(fontName: .thin, fontSize: 14, alignment: .center)
                         .foregroundColor(Color.customGrayTextColor)
                     Spacer()
                     HStack {

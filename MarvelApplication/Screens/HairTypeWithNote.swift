@@ -21,7 +21,7 @@ struct HairTypeWithNote: View {
                 Spacer()
                 HStack{
                     Text("Important to know about me")
-                        .customText(fontName: "GraphikTrial-Light", fontSize: 16)
+                        .customText(fontName: .light , fontSize: 16)
                         .foregroundColor(Color.customPinkColor)
                         .frame(height: 48)
                         .padding(.leading, 33)

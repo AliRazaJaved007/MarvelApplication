@@ -16,7 +16,7 @@ struct MyCreditsMyPage: View {
                 HeaderView()
                 Spacer().frame(height: 80)
                 Text("MY CREDITS")
-                    .customText(fontName: "GraphikTrial-Semibold", fontSize: 15, fontWeight: .semibold)
+                    .customText(fontName: .semibold, fontSize: 15, fontWeight: .semibold)
                     .padding(.leading, 30)
                 Spacer().frame(height: 20)
                 MyCreditBodyView()
@@ -49,13 +49,13 @@ struct MyCreditBodyView: View {
         ForEach(data) { creditData in
             HStack(spacing: 20) {
                 Text(creditData.title)
-                    .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
+                    .customText(fontName: .light, fontSize: 16, fontWeight: .regular)
                     .foregroundColor(Color.customNormalGrayColor)
                     .padding(.leading, 25)
                 Spacer()
                 VStack(alignment: .leading){
                     Text(creditData.value)
-                        .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
+                        .customText(fontName: .light, fontSize: 16, fontWeight: .regular)
                         .foregroundColor(Color.customNormalGrayColor)
                         .padding(.trailing, 25)
                 }

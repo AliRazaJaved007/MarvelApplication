@@ -54,11 +54,11 @@ struct ListView: View {
                 VStack(spacing: 10) {
                     HStack {
                         Text(result)
-                            .customText(fontName: "GraphikTrial-Extralight", fontSize: 20)
+                            .customText(fontName: .extralight , fontSize: 20)
                             .foregroundColor(Color.customGrayColor)
                         Spacer().frame(width: 20)
                         Text("FEKKAI")
-                            .customText(fontName: "Graphik-Thin-Trial", fontSize: 15)
+                            .customText(fontName: .thin, fontSize: 15)
                             .foregroundColor(Color.customPinkColor)
                             .lineLimit(1)
                         Spacer()
@@ -73,7 +73,7 @@ struct ListView: View {
                         .padding(.horizontal, 20)
                     }
                     Text("Hi, we can talk about any loops\nwhen you come in so I can feel your hair...")
-                        .customText(fontName: "GraphikTrial-Light", fontSize: 15)
+                        .customText(fontName: .light , fontSize: 15)
                         .foregroundColor(Color.customLightGrayColor)
                         .lineLimit(2)
                         .lineSpacing(5)

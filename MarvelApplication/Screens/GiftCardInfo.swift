@@ -45,7 +45,7 @@ struct TitleView: View {
     var body: some View {
         HStack{
             Text("GIVE A GIFT CARD AWAY")
-                .customTextStyle1()
+                .customText(fontName: .semibold, fontSize: 17.36, fontWeight: .bold)
             Spacer()
             Image(systemName: "gift")
                 .resizable()
@@ -62,8 +62,7 @@ struct UpperBodyView: View {
         VStack(alignment: .leading, spacing: 10){
             ForEach(data, id: \.self) { index in
                 Text(index)
-                    .customTextStyle2()
-                
+                    .customText(fontName: .regular, fontSize: 13)
             }
         }
         .frame(alignment: .leading)
@@ -74,16 +73,17 @@ struct MiddleBodyAmountView: View {
     var body: some View {
         HStack{
             Text("AMOUNT")
-                .amountStyle()
+                .customText(fontName: .medium, fontSize: 13)
             Text("(Fill in amount)")
-                .fillInAmountStyle()
+                .customText(fontName: .medium, fontSize: 11)
+                .foregroundColor(Color.customGrayColor)
             Spacer()
             Text("500")
+                .customText(fontName: .medium, fontSize: 13)
                 .foregroundColor(.gray)
-                .amountStyle()
             Spacer().frame(width: 40)
             Text("SEK")
-                .amountStyle()
+                .customText(fontName: .medium, fontSize: 13)
                 .padding(.trailing, 15)
         }
     }
@@ -96,11 +96,13 @@ struct LowerBodyView: View {
             ForEach(recieptData, id: \.0) {index in
                 HStack{
                     Text(index.0)
-                        .fillInAmountStyle()
+                        .customText(fontName: .medium, fontSize: 11)
+                        .foregroundColor(Color.customGrayColor)
                         .padding(.leading, 0)
                     Spacer()
                     Text(index.1)
-                        .fillInAmountStyle()
+                        .customText(fontName: .medium, fontSize: 11)
+                        .foregroundColor(Color.customGrayColor)
                         .padding(.trailing, 15)
                 }
             }

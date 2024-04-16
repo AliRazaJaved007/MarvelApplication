@@ -1,13 +1,13 @@
 //
-//  ProfileInfo2.swift
+//  ProfileInfoWithChangePassword.swift
 //  MarvelApplication
 //
-//  Created by Zain on 2024-04-04.
+//  Created by Zain on 2024-04-16.
 //
 
 import SwiftUI
 
-struct ProfileInfo2: View {
+struct ProfileInfoWithChangePassword: View {
     public var data = ["First name", "Surname", "E-mail", "Mobile"]
     let imageWithData: [(String, String)] = [
             ("plus.circle.fill", "Address" ),
@@ -33,8 +33,8 @@ struct ProfileInfo2: View {
     }
 }
 
-struct ProfileInfo2_Previews: PreviewProvider {
+struct ProfileInfoWithChangePassword_Previews: PreviewProvider {
     static var previews: some View {
-        ProfileInfo2()
+        ProfileInfoWithChangePassword()
     }
 }

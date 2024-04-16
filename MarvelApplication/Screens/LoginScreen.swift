@@ -18,7 +18,7 @@ struct LoginScreen: View {
                 HStack{
                     Spacer()
                     Text("Forgot password?")
-                        .customText(fontName: "GraphikTrial-Thin", fontSize: 16, alignment: .trailing)
+                        .customText(fontName: .thin, fontSize: 16, alignment: .trailing)
                         .foregroundColor(Color.customGrayColor)
                 }
                 Spacer()

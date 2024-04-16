@@ -57,7 +57,7 @@ struct UpperRowView: View {
     var body: some View {
         VStack(alignment: .leading) {
             Text(title)
-                .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
+                .customText(fontName: .light, fontSize: 16, fontWeight: .regular)
                 .foregroundColor(Color.customNormalGrayColor)
                 .frame(height: 40)
                 .padding(.leading, 33)
@@ -73,7 +73,7 @@ struct BottomRowView: View {
         HStack {
             if isAboutMe {
                 Text(title)
-                    .customText(fontName: "GraphikTrial-Bold", fontSize: 16, fontWeight: .regular)
+                    .customText(fontName: .bold, fontSize: 16, fontWeight: .regular)
                     .foregroundColor(Color.customNormalGrayColor)
                     .frame(height: 48)
                     .padding(.leading, 33)
@@ -82,7 +82,7 @@ struct BottomRowView: View {
                     .padding(.trailing, 20)
             } else {
                 Text(title)
-                    .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
+                    .customText(fontName: .light, fontSize: 16, fontWeight: .regular)
                     .foregroundColor(Color.customNormalGrayColor)
                     .frame(height: 48)
                     .padding(.leading, 33)
@@ -122,14 +122,14 @@ struct WholeBodyView: View {
             ZStack{
                 HStack{
                     Text("ZIP NO")
-                        .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
+                        .customText(fontName: .light, fontSize: 16, fontWeight: .regular)
                         .foregroundColor(Color.customNormalGrayColor)
                         .frame(height: 40)
                         .padding(.leading, 33)
                     Spacer()
                 }
                 Text("LOCATION")
-                    .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
+                    .customText(fontName: .light, fontSize: 16, fontWeight: .regular)
                     .foregroundColor(Color.customNormalGrayColor)
                     .frame(height: 40)
                     .padding(.leading, 33)
@@ -137,7 +137,7 @@ struct WholeBodyView: View {
             DullSeparator(opacity: 0.5)
             HStack{
                 Text("PERSONAL NUMBER")
-                    .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
+                    .customText(fontName: .light, fontSize: 16, fontWeight: .regular)
                     .foregroundColor(Color.customNormalGrayColor)
                     .frame(height: 35)
                     .padding(.leading, 33)

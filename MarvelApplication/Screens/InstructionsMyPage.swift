@@ -39,7 +39,7 @@ struct TitleTextView: View {
     var body: some View {
         VStack(alignment: .center) {
             Text(title)
-                .customText(fontName: "GraphikTrial-Semibold", fontSize: 14, fontWeight: .medium)
+                .customText(fontName: .semibold, fontSize: 14, fontWeight: .medium)
                 .foregroundColor(Color.customDarkGrayColor)
                 .lineLimit(nil)
         }

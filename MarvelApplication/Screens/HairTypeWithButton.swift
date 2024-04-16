@@ -46,7 +46,7 @@ struct AutoSliderView: View {
                     .frame(width: 30, height: 30)
                 Spacer().frame(height: 80)
                 Text("CHOOSE HAIR LENGTH")
-                    .customText(fontName: "GraphikTrial-Bold", fontSize: 15)
+                    .customText(fontName: .bold, fontSize: 15)
                     .foregroundColor(Color.customGrayColor)
             }
             Spacer()
@@ -89,7 +89,7 @@ struct CheckListView: View {
                         }) {
                             HStack {
                                 Text(self.arrayOfArrays[index][innerIndex])
-                                    .customText(fontName: "Graphik-Thin-Thin", fontSize: 12)
+                                    .customText(fontName: .thin, fontSize: 12)
                                     .foregroundColor(Color.customHairTypesColor)
                                 if self.isCheckedArray[self.getIndex(for: index, innerIndex: innerIndex)] {
                                     Image(systemName: "checkmark")
@@ -120,7 +120,7 @@ struct HairTypeView: View {
     var body: some View {
         VStack(alignment: .leading){
             Text("HAIR TYPE")
-                .customText(fontName: "GraphikTrial-Semibold", fontSize: 15, fontWeight: .medium)
+                .customText(fontName: .semibold, fontSize: 15, fontWeight: .medium)
             Spacer().frame(height: 20)
             Divider()
             Spacer().frame(height: 35)
