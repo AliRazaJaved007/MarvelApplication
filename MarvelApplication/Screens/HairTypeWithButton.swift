@@ -77,18 +77,18 @@ struct AutoSliderView: View {
 
 struct CheckListView: View {
     @State private var isCheckedArray: [Bool] = Array(repeating: false, count: 7)
-    let arrayOfArrays: [[String]] = [["STRAIGHT", "WAVY", "CURLY", "CURLY"],
+    let HairStyleVarieties: [[String]] = [["STRAIGHT", "WAVY", "CURLY", "CURLY"],
     ["THIN", "MEDIUM", "FULL"]]
     var body: some View {
         VStack {
-            ForEach(arrayOfArrays.indices, id: \.self) { index in
+            ForEach(HairStyleVarieties.indices, id: \.self) { index in
                 HStack {
-                    ForEach(self.arrayOfArrays[index].indices, id: \.self) { innerIndex in
+                    ForEach(self.HairStyleVarieties[index].indices, id: \.self) { innerIndex in
                         Button(action: {
                             self.isCheckedArray[self.getIndex(for: index, innerIndex: innerIndex)] = !self.isCheckedArray[self.getIndex(for: index, innerIndex: innerIndex)]
                         }) {
                             HStack {
-                                Text(self.arrayOfArrays[index][innerIndex])
+                                Text(self.HairStyleVarieties[index][innerIndex])
                                     .customText(fontName: .thin, fontSize: 12)
                                     .foregroundColor(Color.customHairTypesColor)
                                 if self.isCheckedArray[self.getIndex(for: index, innerIndex: innerIndex)] {
@@ -109,7 +109,7 @@ struct CheckListView: View {
     private func getIndex(for outerIndex: Int, innerIndex: Int) -> Int {
         var index = 0
         for i in 0..<outerIndex {
-            index += arrayOfArrays[i].count
+            index += HairStyleVarieties[i].count
         }
         index += innerIndex
         return index
