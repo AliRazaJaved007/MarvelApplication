@@ -11,7 +11,6 @@ struct NavBarView: View {
     let title: String
     var body: some View {
         HStack{
-            //Spacer().frame(width: 2)
             Image(systemName: "chevron.backward")
                 .frame(width: 20, height: 15)
             Spacer()
@@ -21,7 +20,6 @@ struct NavBarView: View {
             Image(systemName: "person.fill")
                 .resizable()
                 .frame(width: 20, height: 20)
-                //.padding(.trailing, 35)
         }
         .padding(.horizontal, 35)
     }

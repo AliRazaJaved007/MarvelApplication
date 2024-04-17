@@ -9,25 +9,27 @@ import SwiftUI
 
 struct BookingMyPage: View {
     var body: some View {
-        VStack{
-            Spacer().frame(height: 20)
-            NavBarView(title: "MY PAGES")
-            HeaderView()
-            Spacer().frame(height: 50)
-            MiddleBodyView(title: "ACRYLIC NAILS WITH WHITE\nTIPS", subTitle: "FIVE FIVE NAILS", code: "Jakobsbergsgatan 13", address: "111 43 Stockholm")
-            Spacer().frame(height: 50)
-            BottomBodyView()
-            Spacer().frame(minHeight: 60, maxHeight: 100)
-            Button{
-                
-            } label: {
-                Text("BOOK AGAIN")
-                    .font(.system(size: 17, weight: .bold, design: .default))
-                    .foregroundColor(.black)
+            VStack {
+                Spacer().frame(height: 20)
+                NavBarView(title: NSLocalizedString("MY_PAGES", comment: ""))
+                HeaderView()
+                Spacer().frame(height: 50)
+                MiddleBodyView(
+                    title: NSLocalizedString("ACRYLIC_NAILS_WITH_WHITE_TIPS", comment: ""),
+                    subTitle: NSLocalizedString("FIVE_FIVE_NAILS", comment: ""),
+                    code: NSLocalizedString("ADDRESS_CODE", comment: ""),
+                    address: NSLocalizedString("ADDRESS", comment: "")
+                )
+                Spacer().frame(height: 50)
+                BottomBodyView()
+                Spacer().frame(minHeight: 60, maxHeight: 100)
+                Button(NSLocalizedString("BOOK_AGAIN", comment: "")) {
+                }
+                .font(BookAgainButton.font)
+                .foregroundColor(.black)
+                Spacer()
             }
-            Spacer()
         }
-    }
 }
 
 struct BookingMyPage_Previews: PreviewProvider {
@@ -46,17 +48,11 @@ struct MiddleBodyView: View {
             Spacer().frame(width: 8)
             VStack(alignment: .leading, spacing: 9){
                 Text(title)
-                    .modifier(CustomTextStyle(
-                        fontName: "Graphik-Thin-Trial",
-                        fontSize: 16,
-                        weight: .regular,
-                        lineSpacing: 6,
-                        kerning: -0.222666666,
-                        align: .leading))
+                    .customText(fontName: .thin, fontSize: 16, fontWeight: .medium)
                     .lineLimit(nil)
                 Text(subTitle)
-                    .font(.custom("Graphik-Thin-Trial", size: 16))
-                    .foregroundColor(Color(red: 237/255, green: 152/255, blue: 152/255))
+                    .customText(fontName: .thin, fontSize: 16, fontWeight: .medium)
+                    .foregroundColor(.customPinkColor)
                 Text(code)
                 Text(address)
             }
@@ -76,142 +72,58 @@ struct MiddleBodyView: View {
 
 struct BottomBodyView: View {
     var body: some View {
-        HStack{
-            VStack(alignment: .leading, spacing: 20){
-                Text("Start")
-                    .modifier(CustomTextStyle(
-                        fontName: "GraphikTrial-Light",
-                        fontSize: 14,
-                        weight: .regular,
-                        lineSpacing: 21.1,
-                        kerning: 0.03,
-                        align: .leading))
-                    .foregroundColor(Color(UIColor(red: 131/255, green: 117/255, blue: 117/255, alpha: 1)))
+        HStack {
+            VStack(alignment: .leading, spacing: 20) {
+                Text(NSLocalizedString("START", comment: ""))
+                    .customText(fontName: .light, fontSize: 14)
+                    .foregroundColor(.customGrayColor)
                 VStack(alignment: .leading) {
                     Text("Wed 3 Dec 2016")
-                        .modifier(CustomTextStyle(
-                            fontName: "GraphikTrial-Bold",
-                            fontSize: 16,
-                            weight: .medium,
-                            lineSpacing: 8.6,
-                            kerning: 0.03,
-                            align: .leading))
-                    .foregroundColor(Color(UIColor(red: 131/255, green: 117/255, blue: 117/255, alpha: 1)))
+                        .customText(fontName: .bold, fontSize: 16, fontWeight: .medium)
+                        .foregroundColor(.customLightGrayColor)
                     Text("At 10.40")
-                        .modifier(CustomTextStyle(
-                            fontName: "GraphikTrial-Bold",
-                            fontSize: 16,
-                            weight: .medium,
-                            lineSpacing: 8.6,
-                            kerning: 0.03,
-                            align: .leading))
-                    .foregroundColor(Color(UIColor(red: 131/255, green: 117/255, blue: 117/255, alpha: 1)))
+                        .customText(fontName: .bold, fontSize: 16, fontWeight: .medium)
+                        .foregroundColor(.customLightGrayColor)
                 }
-                Text("Reservation")
-                    .modifier(CustomTextStyle(
-                        fontName: "GraphikTrial-Light",
-                        fontSize: 14,
-                        weight: .regular,
-                        lineSpacing: 21.1,
-                        kerning: 0.03,
-                        align: .leading))
-                    .foregroundColor(Color(UIColor(red: 131/255, green: 117/255, blue: 117/255, alpha: 1)))
-                Text("Cost of booking")
-                    .modifier(CustomTextStyle(
-                        fontName: "GraphikTrial-Light",
-                        fontSize: 14,
-                        weight: .regular,
-                        lineSpacing: 21.1,
-                        kerning: 0.03,
-                        align: .leading))
-                    .foregroundColor(Color(UIColor(red: 131/255, green: 117/255, blue: 117/255, alpha: 1)))
-                Text("Payment methods")
-                    .modifier(CustomTextStyle(
-                        fontName: "GraphikTrial-Light",
-                        fontSize: 14,
-                        weight: .regular,
-                        lineSpacing: 21.1,
-                        kerning: 0.03,
-                        align: .leading))
-                    .foregroundColor(Color(UIColor(red: 131/255, green: 117/255, blue: 117/255, alpha: 1)))
+                Text(NSLocalizedString("RESERVATION", comment: ""))
+                    .customText(fontName: .light, fontSize: 14, alignment: .leading)
+                    .foregroundColor(.customLightGrayColor)
+                Text(NSLocalizedString("COST_OF_BOOKING", comment: ""))
+                    .customText(fontName: .light, fontSize: 14, alignment: .leading)
+                    .foregroundColor(.customLightGrayColor)
+                Text(NSLocalizedString("PAYMENT_METHODS", comment: ""))
+                    .customText(fontName: .light, fontSize: 14, alignment: .leading)
+                    .foregroundColor(.customLightGrayColor)
                 Text("+46 8 4114711")
-                    .modifier(CustomTextStyle(
-                        fontName: "GraphikTrial-Bold",
-                        fontSize: 16,
-                        weight: .medium,
-                        lineSpacing: 8.6,
-                        kerning: 0.03,
-                        align: .leading))
-                    .foregroundColor(Color(UIColor(red: 0.3764705956, green: 0.3803921639, blue: 0.3882353008, alpha: 1)))
-                Text("Practitioner")
-                    .modifier(CustomTextStyle(
-                        fontName: "GraphikTrial-Light",
-                        fontSize: 14,
-                        weight: .regular,
-                        lineSpacing: 21.1,
-                        kerning: 0.03,
-                        align: .leading))
-                    .foregroundColor(Color(UIColor(red: 131/255, green: 117/255, blue: 117/255, alpha: 1)))
+                    .customText(fontName: .bold, fontSize: 16, fontWeight: .medium)
+                    .foregroundColor(.customDarkGrayColor)
+                Text(NSLocalizedString("PRACTITIONER", comment: ""))
+                    .customText(fontName: .light, fontSize: 14, alignment: .leading)
+                    .foregroundColor(.customLightGrayColor)
             }
             Spacer()
-            VStack(alignment: .leading, spacing: 18){
-                Text("Clear")
-                    .modifier(CustomTextStyle(
-                        fontName: "GraphikTrial-Light",
-                        fontSize: 14,
-                        weight: .regular,
-                        lineSpacing: 21.1,
-                        kerning: 0.03,
-                        align: .leading))
-                    .foregroundColor(Color(UIColor(red: 131/255, green: 117/255, blue: 117/255, alpha: 1)))
+            VStack(alignment: .leading, spacing: 18) {
+                Text(NSLocalizedString("CLEAR", comment: ""))
+                    .customText(fontName: .light, fontSize: 14, alignment: .leading)
+                    .foregroundColor(.customGrayColor)
                 VStack(alignment: .leading) {
                     Text("Wed 3 Dec 2016")
-                        .modifier(CustomTextStyle(
-                            fontName: "GraphikTrial-Bold",
-                            fontSize: 16,
-                            weight: .medium,
-                            lineSpacing: 8.6,
-                            kerning: 0.03,
-                            align: .leading))
-                    .foregroundColor(Color(UIColor(red: 131/255, green: 117/255, blue: 117/255, alpha: 1)))
+                        .customText(fontName: .bold, fontSize: 16, fontWeight: .medium)
+                        .foregroundColor(.customLightGrayColor)
                     Text("At 10.40")
-                        .modifier(CustomTextStyle(
-                            fontName: "GraphikTrial-Bold",
-                            fontSize: 16,
-                            weight: .medium,
-                            lineSpacing: 8.6,
-                            kerning: 0.03,
-                            align: .leading))
-                    .foregroundColor(Color(UIColor(red: 131/255, green: 117/255, blue: 117/255, alpha: 1)))
+                        .customText(fontName: .bold, fontSize: 16, fontWeight: .medium)
+                        .foregroundColor(.customLightGrayColor)
                 }
-                Text("BA app")
-                    .modifier(CustomTextStyle(
-                        fontName: "GraphikTrial-Light",
-                        fontSize: 14,
-                        weight: .regular,
-                        lineSpacing: 21.1,
-                        kerning: 0.03,
-                        align: .leading))
-                    .foregroundColor(Color(UIColor(red: 131/255, green: 117/255, blue: 117/255, alpha: 1)))
-                Text("SEK 550")
-                    .modifier(CustomTextStyle(
-                        fontName: "GraphikTrial-Bold",
-                        fontSize: 16,
-                        weight: .medium,
-                        lineSpacing: 8.6,
-                        kerning: 0.03,
-                        align: .leading))
-                    .foregroundColor(Color(UIColor(red: 131/255, green: 117/255, blue: 117/255, alpha: 1)))
-                Text("Cash payment")
-                    .modifier(CustomTextStyle(
-                        fontName: "GraphikTrial-Bold",
-                        fontSize: 16,
-                        weight: .medium,
-                        lineSpacing: 8.6,
-                        kerning: 0.03,
-                        align: .leading))
-                    .foregroundColor(Color(UIColor(red: 131/255, green: 117/255, blue: 117/255, alpha: 1)))
-                HStack(spacing: 20){
+                Text(NSLocalizedString("BA_APP", comment: ""))
+                    .customText(fontName: .light, fontSize: 14, alignment: .leading)
+                    .foregroundColor(.customLightGrayColor)
+                Text(NSLocalizedString("SEK_550", comment: ""))
+                    .customText(fontName: .light, fontSize: 14, alignment: .leading)
+                    .foregroundColor(.customLightGrayColor)
+                Text(NSLocalizedString("CASH_PAYMENT", comment: ""))
+                    .customText(fontName: .bold, fontSize: 16, fontWeight: .medium)
+                    .foregroundColor(.customLightGrayColor)
+                HStack(spacing: 20) {
                     Image(systemName: "phone")
                         .resizable()
                         .font(Font.system(size: 20).weight(.medium))
@@ -222,16 +134,10 @@ struct BottomBodyView: View {
                         .foregroundColor(.black)
                         .frame(width: 20, height: 20)
                 }
-                HStack(spacing: 50){
+                HStack(spacing: 50) {
                     Text("Mika")
-                        .modifier(CustomTextStyle(
-                            fontName: "GraphikTrial-Bold",
-                            fontSize: 16,
-                            weight: .medium,
-                            lineSpacing: 8.6,
-                            kerning: 0.03,
-                            align: .leading))
-                        .foregroundColor(Color(UIColor(red: 131/255, green: 117/255, blue: 117/255, alpha: 1)))
+                        .customText(fontName: .bold, fontSize: 16, fontWeight: .medium)
+                        .foregroundColor(.customLightGrayColor)
                     Image(systemName: "chevron.forward")
                         .frame(width: 20, height: 15)
                 }
@@ -240,4 +146,8 @@ struct BottomBodyView: View {
         }
         .padding(.horizontal, 30)
     }
+}
+
+struct BookAgainButton {
+    static let font = Font.system(size: 17, weight: .bold, design: .default)
 }
