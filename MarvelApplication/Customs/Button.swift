@@ -14,7 +14,7 @@ struct ButtonView: View {
 
     var body: some View {
         Text(buttonName)
-            .font(.system(size: 20, weight: .medium, design: .default))
+            .customText(fontName: .medium, fontSize: 20)
             .foregroundColor(.white)
             .frame(width: 330, height: 70)
             .background(color)
