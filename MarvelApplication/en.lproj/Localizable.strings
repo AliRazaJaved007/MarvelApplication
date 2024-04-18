@@ -1,0 +1,23 @@
+/* 
+  Localizable.strings
+  MarvelApplication
+
+  Created by Zain on 2024-04-17.
+  
+*/
+
+"MY_PAGES" = "MY PAGES";
+"ACRYLIC_NAILS_WITH_WHITE_TIPS" = "ACRYLIC NAILS WITH WHITE\nTIPS";
+"FIVE_FIVE_NAILS" = "FIVE FIVE NAILS";
+"ADDRESS_CODE" = "Jakobsbergsgatan 13";
+"ADDRESS" = "111 43 Stockholm";
+"BOOK_AGAIN" = "BOOK AGAIN";
+"START" = "Start";
+"RESERVATION" = "Reservation";
+"COST_OF_BOOKING" = "Cost of booking";
+"PAYMENT_METHODS" = "Payment methods";
+"BA_APP" = "BA app";
+"SEK_550" = "SEK 550";
+"CASH_PAYMENT" = "Cash payment";
+"PRACTITIONER" = "Practitioner";
+"CLEAR" = "Clear";

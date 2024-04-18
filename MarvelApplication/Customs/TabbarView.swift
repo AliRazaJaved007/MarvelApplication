@@ -22,7 +22,6 @@ struct CustomTabbarView: View {
         .background(Color.white)
         .padding(.top, 4)
         .edgesIgnoringSafeArea(.bottom)
-        //.shadow(color: Color.black.opacity(0.1), radius: 10, x: 0, y: -5)
     }
 }
 
