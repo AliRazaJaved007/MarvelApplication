@@ -10,7 +10,6 @@ import SwiftUI
 struct HairTypeWithButton: View {
     var body: some View {
         ZStack{
-            BackgroundView(startColor: Color(red: 255/255, green: 255/255, blue: 255/255), endColor: Color(red: 255/255, green: 255/255, blue: 255/255))
             VStack(alignment: .leading){
                 NavBarView(title: "MY PAGES")
                 HeaderView()
@@ -42,20 +41,17 @@ struct AutoSliderView: View {
         HStack{
             VStack(alignment: .leading){
                 Image(systemName: "info.circle")
-                    .resizable()
-                    .frame(width: 30, height: 30)
+                    .propIcons(width: 30, height: 30)
                 Spacer().frame(height: 80)
                 Text("CHOOSE HAIR LENGTH")
-                    .customText(fontName: "GraphikTrial-Bold", fontSize: 15)
-                    .foregroundColor(Color.customGrayColor)
+                    .customText(fontName: .bold, fontSize: 15)
+                    .foregroundColor(.customGrayColor)
             }
             Spacer()
             VStack {
                 Spacer().frame(height: 20)
                 Image(images[currentIndex])
-                    .resizable()
-                    .scaledToFit()
-                    .frame(width: 67, height: 67)
+                    .propImage(width: 67, height: 67)
                 Spacer().frame(height: 15)
                 HStack {
                     ForEach(images.indices, id: \.self) { index in
@@ -71,45 +67,45 @@ struct AutoSliderView: View {
                 self.currentIndex = (self.currentIndex + 1) % self.images.count
             }
         }
-        .padding(.horizontal, 25)
+        .padding(.horizontal, 22)
     }
 }
 
 struct CheckListView: View {
     @State private var isCheckedArray: [Bool] = Array(repeating: false, count: 7)
-    let arrayOfArrays: [[String]] = [["STRAIGHT", "WAVY", "CURLY", "CURLY"],
-    ["THIN", "MEDIUM", "FULL"]]
+    let HairStyleVarieties: [[String]] = [["STRAIGHT", "WAVY", "CURLY", "CURLY"],
+                                          ["THIN", "MEDIUM", "FULL"]]
     var body: some View {
         VStack {
-            ForEach(arrayOfArrays.indices, id: \.self) { index in
-                HStack {
-                    ForEach(self.arrayOfArrays[index].indices, id: \.self) { innerIndex in
+            ForEach(HairStyleVarieties.indices, id: \.self) { index in
+                HStack(spacing: 0) {
+                    ForEach(self.HairStyleVarieties[index].indices, id: \.self) { innerIndex in
                         Button(action: {
                             self.isCheckedArray[self.getIndex(for: index, innerIndex: innerIndex)] = !self.isCheckedArray[self.getIndex(for: index, innerIndex: innerIndex)]
                         }) {
-                            HStack {
-                                Text(self.arrayOfArrays[index][innerIndex])
-                                    .customText(fontName: "Graphik-Thin-Thin", fontSize: 12)
-                                    .foregroundColor(Color.customHairTypesColor)
+                            HStack(spacing: 0) {
+                                Text(self.HairStyleVarieties[index][innerIndex])
+                                    .customText(fontName: .thin, fontSize: 12)
+                                    .foregroundColor(.customHairTypesColor)
                                 if self.isCheckedArray[self.getIndex(for: index, innerIndex: innerIndex)] {
                                     Image(systemName: "checkmark")
-                                        .resizable()
-                                        .foregroundColor(.black)
-                                        .frame(width: 10, height: 10)
+                                        .propIcons(width: 10, height: 10, foregroundColor: .black)
                                 }
                                 Spacer()
                             }
                         }
                     }
                 }
+                .padding(.horizontal, 25)
                 Spacer().frame(height: 15)
             }
         }
     }
+
     private func getIndex(for outerIndex: Int, innerIndex: Int) -> Int {
         var index = 0
         for i in 0..<outerIndex {
-            index += arrayOfArrays[i].count
+            index += HairStyleVarieties[i].count
         }
         index += innerIndex
         return index
@@ -120,12 +116,11 @@ struct HairTypeView: View {
     var body: some View {
         VStack(alignment: .leading){
             Text("HAIR TYPE")
-                .customText(fontName: "GraphikTrial-Semibold", fontSize: 15, fontWeight: .medium)
+                .customText(fontName: .semibold, fontSize: 15, fontWeight: .medium, leadingPadding: 25)
             Spacer().frame(height: 20)
             Divider()
             Spacer().frame(height: 35)
             CheckListView()
         }
-        .padding(.leading, 25)
     }
 }

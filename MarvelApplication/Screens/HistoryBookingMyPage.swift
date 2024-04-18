@@ -33,16 +33,10 @@ struct ListView: View {
     var body: some View {
         ZStack {
             TextField("SEARCH", text: $searchText)
-                .border(Color.gray, width: 1)
-                .cornerRadius(4.0)
-                .textFieldStyle(RoundedBorderTextFieldStyle())
-                .padding(.leading, 8)
-            
+                .propTextField(padding: 8)
             Image(systemName: "magnifyingglass")
-                .foregroundColor(.black)
-                .frame(width: 25, height: 25)
+                .propIcons(width: 20, height: 20)
                 .offset(x: 130, y: 0)
-            
         }
         .padding(.horizontal, 30)
         Spacer().frame(height: 15)
@@ -54,12 +48,11 @@ struct ListView: View {
                 VStack(spacing: 10) {
                     HStack {
                         Text(result)
-                            .customText(fontName: "GraphikTrial-Extralight", fontSize: 20)
-                            .foregroundColor(Color.customGrayColor)
-                        Spacer().frame(width: 20)
+                            .customText(fontName: .extralight , fontSize: 18)
+                            .foregroundColor(.customDarkGrayColor)
                         Text("FEKKAI")
-                            .customText(fontName: "Graphik-Thin-Trial", fontSize: 15)
-                            .foregroundColor(Color.customPinkColor)
+                            .customText(fontName: .thin, fontSize: 15)
+                            .foregroundColor(.customPinkColor)
                             .lineLimit(1)
                         Spacer()
                         HStack {
@@ -73,11 +66,8 @@ struct ListView: View {
                         .padding(.horizontal, 20)
                     }
                     Text("Hi, we can talk about any loops\nwhen you come in so I can feel your hair...")
-                        .customText(fontName: "GraphikTrial-Light", fontSize: 15)
-                        .foregroundColor(Color.customLightGrayColor)
-                        .lineLimit(2)
-                        .lineSpacing(5)
-                        .padding(.leading, 25)
+                        .customText(fontName: .light , fontSize: 15)
+                        .foregroundColor(.customLightGrayColor)
                 }
                 .padding(.leading, 20)
             }

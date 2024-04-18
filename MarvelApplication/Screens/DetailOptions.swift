@@ -42,15 +42,12 @@ struct BodyListView: View {
             ForEach(title, id: \.self) {index in
                 HStack{
                     Text(index)
-                        .customText(fontName: "GraphikTrial-Light", fontSize: 18)
+                        .customText(fontName: .light, fontSize: 18, leadingPadding: 33)
                         .foregroundColor(.black)
-                        .padding(.leading, 33)
                     if index == "SPARA SOM FÖRVAL" {
                         Spacer()
                         Image(systemName: "checkmark")
-                            .resizable()
-                            .frame(width: 24, height: 18)
-                            .padding(.trailing, 40)
+                            .propIcons(width: 24, height: 24)
                     } else {
                         Spacer()
                         Image(systemName: "chevron.forward")

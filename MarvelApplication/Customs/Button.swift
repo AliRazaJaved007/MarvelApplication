@@ -23,3 +23,32 @@ struct ButtonView: View {
             }
     }
 }
+
+struct BottomButtonsView: View {
+    var body: some View {
+        HStack(){
+            ThreeButtons(buttonName: "ABOUT ME", onClick: {})
+            Spacer()
+            ThreeButtons(buttonName: "VALUE CREDITS", onClick: {})
+            Spacer()
+            ThreeButtons(buttonName: "GIFT CARDS", onClick: {})
+        }
+        .padding(.horizontal, 20)
+        .frame(height: 45)
+        .background(Color.customBottomTabsColor)
+    }
+}
+
+struct ThreeButtons: View {
+    var buttonName: String
+    var onClick: () -> Void
+
+    var body: some View {
+        Text(buttonName)
+            .customText(fontName: .light, fontSize: 13, fontWeight: .regular)
+            .foregroundColor(.customDarkGrayColor)
+            .onTapGesture {
+                onClick()
+            }
+    }
+}

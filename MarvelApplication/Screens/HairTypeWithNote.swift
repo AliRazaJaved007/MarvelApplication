@@ -10,7 +10,6 @@ import SwiftUI
 struct HairTypeWithNote: View {
     var body: some View {
         ZStack{
-            BackgroundView(startColor: Color(red: 255/255, green: 255/255, blue: 255/255), endColor: Color(red: 255/255, green: 255/255, blue: 255/255))
             VStack(alignment: .leading){
                 NavBarView(title: "MY PAGES")
                 HeaderView()
@@ -21,10 +20,8 @@ struct HairTypeWithNote: View {
                 Spacer()
                 HStack{
                     Text("Important to know about me")
-                        .customText(fontName: "GraphikTrial-Light", fontSize: 16)
-                        .foregroundColor(Color.customPinkColor)
-                        .frame(height: 48)
-                        .padding(.leading, 33)
+                        .customText(fontName: .light , fontSize: 16, leadingPadding: 25)
+                        .foregroundColor(.customPinkColor)
                     Spacer()
                     Image(systemName: "chevron.forward")
                         .padding(.trailing, 50)

@@ -18,9 +18,7 @@ struct GiftCardInfo: View {
                     TitleView()
                     UpperBodyView()
                     Spacer().frame(height: 20)
-                    Rectangle()
-                        .fill(Color.black)
-                        .frame(height: 4)
+                    HorizontalLine(height: 4, color: .black)
                     Spacer().frame(height: 20)
                     MiddleBodyAmountView()
                     Spacer().frame(height: 10)
@@ -45,13 +43,10 @@ struct TitleView: View {
     var body: some View {
         HStack{
             Text("GIVE A GIFT CARD AWAY")
-                .customTextStyle1()
+                .customText(fontName: .semibold, fontSize: 17.36, fontWeight: .bold)
             Spacer()
             Image(systemName: "gift")
-                .resizable()
-                .font(Font.system(size: 20).weight(.medium))
-                .foregroundColor(.black)
-                .frame(width: 49, height: 49)
+                .propIcons(width: 49, height: 49)
         }
     }
 }
@@ -62,8 +57,7 @@ struct UpperBodyView: View {
         VStack(alignment: .leading, spacing: 10){
             ForEach(data, id: \.self) { index in
                 Text(index)
-                    .customTextStyle2()
-                
+                    .customText(fontName: .regular, fontSize: 13)
             }
         }
         .frame(alignment: .leading)
@@ -74,17 +68,18 @@ struct MiddleBodyAmountView: View {
     var body: some View {
         HStack{
             Text("AMOUNT")
-                .amountStyle()
+                .customText(fontName: .medium, fontSize: 13, fontWeight: .medium)
+                .foregroundColor(.customGrayColor)
             Text("(Fill in amount)")
-                .fillInAmountStyle()
-            Spacer()
+                .customText(fontName: .medium, fontSize: 10)
+                .foregroundColor(.customGrayColor)
             Text("500")
+                .customText(fontName: .medium, fontSize: 13)
                 .foregroundColor(.gray)
-                .amountStyle()
-            Spacer().frame(width: 40)
+            Spacer()
             Text("SEK")
-                .amountStyle()
-                .padding(.trailing, 15)
+                .customText(fontName: .medium, fontSize: 13, fontWeight: .medium)
+                .foregroundColor(.customGrayColor)
         }
     }
 }
@@ -96,12 +91,12 @@ struct LowerBodyView: View {
             ForEach(recieptData, id: \.0) {index in
                 HStack{
                     Text(index.0)
-                        .fillInAmountStyle()
-                        .padding(.leading, 0)
+                        .customText(fontName: .medium, fontSize: 11, fontWeight: .medium)
+                        .foregroundColor(.customDarkGrayColor)
                     Spacer()
                     Text(index.1)
-                        .fillInAmountStyle()
-                        .padding(.trailing, 15)
+                        .customText(fontName: .medium, fontSize: 11, fontWeight: .medium)
+                        .foregroundColor(.customDarkGrayColor)
                 }
             }
         }

@@ -33,19 +33,8 @@ struct MessageSendView: View {
     var body: some View {
         HStack {
             TextField("Write Message", text: $msg)
-                .border(Color.gray, width: 1)
-                .cornerRadius(4.0)
-                .textFieldStyle(RoundedBorderTextFieldStyle())
-                .padding(.leading, 30)
-            Button{
-                
-            }label: {
-                Text("Send")
-                    .customText(fontName: "Graphik-Thin-Trial", fontSize: 15, fontWeight: .medium)
-                    .foregroundColor(Color.customGrayColor)
-                    .frame(width: 70, height: 50)
-                    .padding(.trailing, 30)
-            }
+                .propTextField(padding: 25)
+            SendButton(buttonName: "Send", width: 80, height: 50, onClick: {})
         }
     }
 }
@@ -58,29 +47,44 @@ struct MessageListView: View {
                 HStack( spacing: 15){
                     VStack(){
                         Text("Wed 23 Sep 15:34")
-                            .customText(fontName: "Graphik-Thin-Trial", fontSize: 12)
-                            .foregroundColor(Color.customGrayColor)
-                            .padding(.leading, 25)
+                            .customText(fontName: .thin, fontSize: 12, leadingPadding: 25)
+                            .foregroundColor(.customGrayColor)
                     }
                     .frame(maxHeight: .infinity, alignment: .top)
                     .padding(.top, 10)
                     VStack(alignment: .leading){
                         Text(item)
-                            .customText(fontName: "", fontSize: 15, fontWeight: .regular)
-                            .foregroundColor(Color.customGrayColor)
-                            .lineLimit(nil)
-                        
+                            .customText(fontName: .regular, fontSize: 15, fontWeight: .regular)
+                            .foregroundColor(.customGrayColor)
+                        Spacer().frame(height: 5)
                         Text(" Etc./Daniella")
-                            .customText(fontName: "", fontSize: 15, fontWeight: .regular)
-                            .foregroundColor(Color.customGrayColor)
+                            .customText(fontName: .regular, fontSize: 15, fontWeight: .regular)
+                            .foregroundColor(.customGrayColor)
                     }
                     .padding(.all, 10)
-                    .background(Color(red: 239/255, green: 247/255, blue: 245/255))
+                    .background(Color.customChatTextBGColor)
                     .cornerRadius(8)
                 }
                 .listRowSeparator(.hidden)
             }
         }
         .listStyle(PlainListStyle())
+    }
+}
+
+struct SendButton: View {
+    var buttonName: String
+    var width: CGFloat
+    var height: CGFloat
+    var onClick: () -> Void
+    
+    var body: some View {
+        Text(buttonName)
+            .customText(fontName: .medium, fontSize: 16)
+            .foregroundColor(.gray)
+            .frame(width: width, height: height)
+            .onTapGesture {
+                onClick()
+            }
     }
 }

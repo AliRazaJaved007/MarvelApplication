@@ -15,9 +15,8 @@ struct GiftCardMyPage: View {
                 HeaderView()
                 Spacer().frame(height: 100)
                 Text("GIFT CARD")
-                    .customText(fontName: "GraphikTrial-Semibold", fontSize: 15, fontWeight: .medium)
-                    .foregroundColor(Color.customPinkColor)
-                    .padding(.leading, 30)
+                    .customText(fontName: .semibold, fontSize: 15, fontWeight: .medium, leadingPadding: 30)
+                    .foregroundColor(.customPinkColor)
                 Spacer().frame(height: 40)
                 BodyView(amount: "Amount ", from: "From")
                 Spacer()
@@ -34,37 +33,4 @@ struct GiftCardMyPage_Previews: PreviewProvider {
     }
 }
 
-struct BottomButtonsView: View {
-    var body: some View {
-        HStack(){
-            //Spacer()
-            Button{
-            } label: {
-                Text("ABOUT ME")
-                    .customText(fontName: "GraphikTrial-Light", fontSize: 13, fontWeight: .regular)
-                    .foregroundColor(.black)
-                    .frame(minHeight: 30)
-            }
-            Spacer()
-            Button{
-            } label: {
-                Text("VALUE CREDITS")
-                    .customText(fontName: "GraphikTrial-Light", fontSize: 13, fontWeight: .regular)
-                    .foregroundColor(.black)
-                    .frame(minHeight: 30)
-            }
-            Spacer()
-            Button{
-            } label: {
-                Text("GIFT CARDS")
-                    .customText(fontName: "GraphikTrial-Light", fontSize: 13, fontWeight: .regular)
-                    .foregroundColor(.black)
-                    .frame(minHeight: 30)
-            }
-        }
-        .padding(.horizontal, 40)
-        .frame(height: 45)
-        .background(Color.customBottomTabsColor)
-    }
-}
 

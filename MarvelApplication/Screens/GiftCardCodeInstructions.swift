@@ -1,13 +1,13 @@
 //
-//  SumTotal1.swift
+//  GiftCardCodeInstructions.swift
 //  MarvelApplication
 //
-//  Created by Zain on 2024-04-04.
+//  Created by Zain on 2024-04-18.
 //
 
 import SwiftUI
 
-struct SumTotal1: View {
+struct GiftCardCodeInstructions: View {
     @State private var data = textDataFourFive
     var body: some View {
         ZStack{
@@ -30,9 +30,9 @@ struct SumTotal1: View {
     }
 }
 
-struct SumTotal1_Previews: PreviewProvider {
+struct GiftCardCodeInstructions_Previews: PreviewProvider {
     static var previews: some View {
-        SumTotal1()
+        GiftCardCodeInstructions()
     }
 }
 
@@ -41,16 +41,16 @@ struct myGiftCardBodyView: View {
         VStack(alignment: .leading, spacing: 10){
             HStack{
                 Text("MY GIFT CARD")
-                    .customText(fontName: "GraphikTrial-Semibold", fontSize: 15, fontWeight: .medium)
-                    .foregroundColor(Color.customDarkGrayColor)
+                    .customText(fontName: .semibold , fontSize: 15, fontWeight: .medium)
+                    .foregroundColor(.customDarkGrayColor)
                 Spacer()
                 Text("2700 SEK")
-                    .customText(fontName: "GraphikTrial-Light", fontSize: 12, fontWeight: .regular)
-                    .foregroundColor(Color.customLightGrayColor)
+                    .customText(fontName: .light , fontSize: 12, fontWeight: .regular)
+                    .foregroundColor(.customLightGrayColor)
             }
             Text("SUM TOTAL")
-                .customText(fontName: "GraphikTrial-Semibold", fontSize: 12, fontWeight: .medium)
-                .foregroundColor(Color.customPinkColor)
+                .customText(fontName: .semibold , fontSize: 12, fontWeight: .medium)
+                .foregroundColor(.customPinkColor)
         }
         .padding(.horizontal, 37)
     }
@@ -63,8 +63,8 @@ struct TextDataView: View {
         VStack(alignment: .trailing){
             Spacer().frame(height: 20)
             Text(data)
-                .customText(fontName: "GraphikTrial-Regular", fontSize: 14, fontWeight: .regular)
-                .foregroundColor(Color.customGrayColor)
+                .customText(fontName: .regular , fontSize: 14, fontWeight: .regular)
+                .foregroundColor(.customGrayColor)
         }
         .padding(.horizontal, 33)
     }
@@ -77,9 +77,7 @@ struct CrossButtonView: View {
             Button(action: {
             }) {
                 Image(systemName: "multiply")
-                    .resizable()
-                    .frame(width: 20, height: 20)
-                    .foregroundColor(.black)
+                    .propIcons(width: 20, height: 20, foregroundColor: .black)
             }
             .padding(.horizontal, 35)
         }

@@ -11,39 +11,32 @@ struct MyCreditAddGiftCode: View {
     @State private var text: String = ""
     var body: some View {
         ZStack{
-            BackgroundView(startColor: Color(red: 146/255, green: 146/255, blue: 146/255), endColor: Color(red: 230/255, green: 230/255, blue: 230/255))
+            BackgroundView(startColor: .customBGTopColor, endColor: .customBGBottomColor)
             VStack(alignment: .leading){
                 NavBarView(title: "MY PAGES")
                 HeaderView()
                 Spacer().frame(minHeight: 30, maxHeight: 60)
                 Text("MY CREDITS")
-                    .customText(fontName: "GraphikTrial-Semibold", fontSize: 16, fontWeight: .semibold)
-                    .padding(.leading, 25)
+                    .customText(fontName: .semibold, fontSize: 16, fontWeight: .semibold, leadingPadding: 25)
                 Spacer().frame(height: 20)
                 MyCreditBodyView()
                 Spacer().frame(minHeight: 20, maxHeight: 40)
                 VStack(alignment: .leading){
                     Text("Add gift card")
-                        .customText(fontName: "GraphikTrial-Light", fontSize: 20, fontWeight: .regular)
+                        .customText(fontName: .light, fontSize: 20, fontWeight: .regular, leadingPadding: 30)
                         .foregroundColor(Color.customDarkGrayColor)
-                        .padding(.leading, 30)
                     Spacer().frame(height: 15)
                     Text("Enter the unique code in the box and add")
-                        .customText(fontName: "GraphikTrial-Light", fontSize: 13, fontWeight: .regular)
+                        .customText(fontName: .light, fontSize: 13, fontWeight: .regular, leadingPadding: 30)
                         .foregroundColor(Color.customDarkGrayColor)
-                        .padding(.leading, 30)
                     Spacer().frame(height: 20)
                     TextField("", text: $text)
-                        .multilineTextAlignment(.center)
-                        .frame(height: 64)
-                        .border(Color.gray, width: 3)
-                        .padding(.horizontal, 30)
+                        .propTextFieldCode()
                     Spacer().frame(height: 16)
                 }
                 ButtonView(buttonName: "Save", color: .black){
-                    
                 }
-                    .padding(.leading, 30)
+                .padding(.leading, 30)
                 Spacer()
             }
         }
@@ -56,3 +49,12 @@ struct MyCreditAddGiftCode_Previews: PreviewProvider {
     }
 }
 
+extension TextField {
+    func propTextFieldCode() -> some View {
+        return self
+            .multilineTextAlignment(.center)
+            .frame(height: 64)
+            .border(Color.gray, width: 3)
+            .padding(.horizontal, 30)
+    }
+}

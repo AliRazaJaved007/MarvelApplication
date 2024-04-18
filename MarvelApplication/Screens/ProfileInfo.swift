@@ -1,23 +1,22 @@
 //
-//  ProfileInfo1.swift
+//  ProfileInfo.swift
 //  MarvelApplication
 //
-//  Created by Zain on 2024-04-04.
+//  Created by Zain on 2024-04-18.
 //
 
 import SwiftUI
 
-struct ProfileInfo1: View {
+struct ProfileInfo: View {
     public var data = ["First name", "Surname", "E-mail", "Mobile"]
     let imageWithData: [(String, String)] = [
-            ("minus.square", "Address" )
-        ]
+        ("minus.square", "Address" )
+    ]
     let place = ["Place"]
     public var streetAddress = "StreetAddress"
     public var postalCode = "PostalCode"
     var body: some View {
         ZStack{
-            BackgroundView(startColor: Color(red: 255/255, green: 255/255, blue: 255/255), endColor: Color(red: 255/255, green: 255/255, blue: 255/255))
             VStack{
                 NavBarView(title: "MY PAGES")
                 HeaderView()
@@ -38,9 +37,9 @@ struct ProfileInfo1: View {
     }
 }
 
-struct ProfileInfo1_Previews: PreviewProvider {
+struct ProfileInfo_Previews: PreviewProvider {
     static var previews: some View {
-        ProfileInfo1()
+        ProfileInfo()
     }
 }
 
@@ -60,7 +59,7 @@ struct DetailBodyView: View {
                     TextField("",
                               text: self.$textFields[index],
                               prompt: Text(self.data[index])
-                        .foregroundColor(Color.customDarkGrayColor)
+                        .foregroundColor(.customDarkGrayColor)
                     )
                     .padding(.horizontal, 30)
                     Divider()
@@ -70,19 +69,17 @@ struct DetailBodyView: View {
                 ForEach(imageWithData.indices, id: \.self) { index in
                     HStack {
                         Image(systemName: imageWithData[index].0)
-                            .resizable()
-                            .foregroundColor(.black)
-                            .frame(width: 20, height: 20)
+                            .propIcons(width: 20, height: 20)
                         Spacer().frame(width: 20)
                         TextField("",
                                   text: self.$textFields[index],
                                   prompt: Text(imageWithData[index].1)
-                            .foregroundColor(Color.customDarkGrayColor)
+                            .foregroundColor(.customDarkGrayColor)
                         )
                         
                     }
                     .padding(.horizontal, 30)
-                    Spacer().frame(height: 20)
+                    Spacer().frame(height: 13)
                 }
             }
             Divider()
@@ -91,13 +88,13 @@ struct DetailBodyView: View {
                     TextField("",
                               text: $streetAddress,
                               prompt: Text(firstData)
-                        .foregroundColor(Color.customDarkGrayColor)
+                        .foregroundColor(.customDarkGrayColor)
                     )
                     Divider().frame(height: 30)
                     TextField("",
                               text: $postal,
                               prompt: Text(secondData)
-                        .foregroundColor(Color.customDarkGrayColor)
+                        .foregroundColor(.customDarkGrayColor)
                     )
                 }
             }
@@ -112,10 +109,8 @@ struct ChangePasswordView: View {
     var body: some View {
         HStack{
             Text("Change Password")
-                .customText(fontName: "GraphikTrial-Medium", fontSize: 17)
-                .foregroundColor(Color.customDarkGrayColor)
-                .frame(height: 48)
-                .padding(.leading, 33)
+                .customText(fontName: .medium, fontSize: 17, leadingPadding: 33)
+                .foregroundColor(.customDarkGrayColor)
             Spacer()
             Image(systemName: "chevron.forward")
                 .padding(.trailing, 20)
@@ -130,9 +125,10 @@ struct PlaceView: View {
             TextField("",
                       text: $place,
                       prompt: Text("Place")
-                .foregroundColor(Color.customDarkGrayColor)
+                .foregroundColor(.customDarkGrayColor)
             )
         }
         .padding(.horizontal, 30)
     }
 }
+

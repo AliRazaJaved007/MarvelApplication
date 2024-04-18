@@ -10,14 +10,13 @@ import SwiftUI
 struct MyCreditsMyPage: View {
     var body: some View {
         ZStack{
-            BackgroundView(startColor: Color(red: 146/255, green: 146/255, blue: 146/255), endColor: Color(red: 230/255, green: 230/255, blue: 230/255))
+            BackgroundView(startColor: .customBGTopColor, endColor: .customBGBottomColor)
             VStack(alignment: .leading){
                 NavBarView(title: "MY PAGES")
                 HeaderView()
                 Spacer().frame(height: 80)
                 Text("MY CREDITS")
-                    .customText(fontName: "GraphikTrial-Semibold", fontSize: 15, fontWeight: .semibold)
-                    .padding(.leading, 30)
+                    .customText(fontName: .semibold, fontSize: 15, fontWeight: .semibold, leadingPadding: 25)
                 Spacer().frame(height: 20)
                 MyCreditBodyView()
                 Spacer()
@@ -49,15 +48,13 @@ struct MyCreditBodyView: View {
         ForEach(data) { creditData in
             HStack(spacing: 20) {
                 Text(creditData.title)
-                    .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
-                    .foregroundColor(Color.customNormalGrayColor)
-                    .padding(.leading, 25)
+                    .customText(fontName: .light, fontSize: 16, fontWeight: .regular, leadingPadding: 25)
+                    .foregroundColor(.customNormalGrayColor)
                 Spacer()
                 VStack(alignment: .leading){
                     Text(creditData.value)
-                        .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
-                        .foregroundColor(Color.customNormalGrayColor)
-                        .padding(.trailing, 25)
+                        .customText(fontName: .light, fontSize: 16, fontWeight: .regular, leadingPadding: 25)
+                        .foregroundColor(.customNormalGrayColor)
                 }
                 .frame(height: 65)
             }

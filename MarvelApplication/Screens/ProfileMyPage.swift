@@ -10,7 +10,7 @@ import SwiftUI
 struct ProfileMyPage: View {
     var body: some View {
         ZStack{
-            BackgroundView(startColor: Color(red: 146/255, green: 146/255, blue: 146/255), endColor: Color(red: 230/255, green: 230/255, blue: 230/255))
+            BackgroundView(startColor: .customBGTopColor, endColor: .customBGBottomColor)
             VStack{
                 NavBarView(title: "MY PAGES")
                 HeaderView()
@@ -34,17 +34,11 @@ struct imageView: View {
     var body: some View {
         HStack{
             Image(systemName: "camera.fill")
-                .resizable()
-                .foregroundColor(Color.customLightGrayColor)
-                .frame(width: 40, height: 35)
+                .propIcons(width: 40, height: 35, foregroundColor: .gray)
                 .padding(.leading, 25)
             Spacer()
             Image("imageMap")
-                .renderingMode(.original)
-                .resizable()
-                .aspectRatio(contentMode: .fill)
-                .frame(width: 80, height: 80)
-                .clipShape(Circle())
+                .propImage(width: 80, height: 80)
                 .padding(.trailing, 25)
         }
         .padding(.horizontal, 10)
@@ -57,10 +51,7 @@ struct UpperRowView: View {
     var body: some View {
         VStack(alignment: .leading) {
             Text(title)
-                .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
-                .foregroundColor(Color.customNormalGrayColor)
-                .frame(height: 40)
-                .padding(.leading, 33)
+                .customTextProperties
         }
     }
 }
@@ -73,25 +64,19 @@ struct BottomRowView: View {
         HStack {
             if isAboutMe {
                 Text(title)
-                    .customText(fontName: "GraphikTrial-Bold", fontSize: 16, fontWeight: .regular)
-                    .foregroundColor(Color.customNormalGrayColor)
-                    .frame(height: 48)
-                    .padding(.leading, 33)
+                    .customTextProperties
                 Spacer()
                 Image(systemName: imageName)
                     .padding(.trailing, 20)
             } else {
                 Text(title)
-                    .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
-                    .foregroundColor(Color.customNormalGrayColor)
-                    .frame(height: 48)
-                    .padding(.leading, 33)
+                    .customTextProperties
                 Spacer()
                 Image(systemName: imageName)
                     .padding(.trailing, 20)
             }
-            
         }
+        .frame(height: 40)
     }
 }
 
@@ -108,10 +93,10 @@ struct DullSeparator: View {
 struct WholeBodyView: View {
     let titles = ["FIRST NAME", "SURNAME", "MOBILE NO", "ADDRESS"]
     let data: [(String, String)] = [
-            ("PAYMENT DETAILS", "chevron.forward"),
-            ("PASSWORD", "chevron.forward"),
-            ("ABOUT ME", "chevron.forward")
-        ]
+        ("PAYMENT DETAILS", "chevron.forward"),
+        ("PASSWORD", "chevron.forward"),
+        ("ABOUT ME", "chevron.forward")
+    ]
     let count = 8
     var body: some View {
         VStack(alignment: .leading) {
@@ -122,25 +107,16 @@ struct WholeBodyView: View {
             ZStack{
                 HStack{
                     Text("ZIP NO")
-                        .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
-                        .foregroundColor(Color.customNormalGrayColor)
-                        .frame(height: 40)
-                        .padding(.leading, 33)
+                        .customTextProperties
                     Spacer()
                 }
                 Text("LOCATION")
-                    .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
-                    .foregroundColor(Color.customNormalGrayColor)
-                    .frame(height: 40)
-                    .padding(.leading, 33)
+                    .customTextProperties
             }
             DullSeparator(opacity: 0.5)
             HStack{
                 Text("PERSONAL NUMBER")
-                    .customText(fontName: "GraphikTrial-Light", fontSize: 16, fontWeight: .regular)
-                    .foregroundColor(Color.customNormalGrayColor)
-                    .frame(height: 35)
-                    .padding(.leading, 33)
+                    .customTextProperties
                 Spacer()
                 Text("*** ******")
                     .padding(.trailing, 20)
@@ -159,5 +135,13 @@ struct WholeBodyView: View {
                 DullSeparator(opacity: dataOpacity)
             }
         }
+    }
+}
+
+extension Text {
+    var customTextProperties: some View {
+        self.customText(fontName: .light, fontSize: 16, fontWeight: .regular, leadingPadding: 33)
+            .foregroundColor(.customNormalGrayColor)
+            .frame(height: 40)
     }
 }

@@ -1,13 +1,13 @@
 //
-//  SumTotal2.swift
+//  GiftCardCodePaymentInstructions.swift
 //  MarvelApplication
 //
-//  Created by Zain on 2024-04-04.
+//  Created by Zain on 2024-04-18.
 //
 
 import SwiftUI
 
-struct SumTotal2: View {
+struct GiftCardCodePaymentInstructions: View {
     @State private var data = textDataFourSix
     var body: some View {
         ZStack{
@@ -27,8 +27,8 @@ struct SumTotal2: View {
     }
 }
 
-struct SumTotal2_Previews: PreviewProvider {
+struct GiftCardCodePaymentInstructions_Previews: PreviewProvider {
     static var previews: some View {
-        SumTotal2()
+        GiftCardCodePaymentInstructions()
     }
 }
