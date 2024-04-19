@@ -11,14 +11,14 @@ struct GiftCardMyPage: View {
     var body: some View {
         ZStack{
             VStack(alignment: .leading){
-                NavBarView(title: "MY PAGES")
+                NavBarView(title: LocalizationKeys.myPages.localized())
                 HeaderView()
                 Spacer().frame(height: 100)
-                Text("GIFT CARD")
-                    .customText(fontName: .semibold, fontSize: 15, fontWeight: .medium, leadingPadding: 30)
+                Text(LocalizationKeys.giftCard.localized())
+                    .customText(fontName: .semibold, fontSize: 15, fontWeight: .medium, leadingPadding: 20)
                     .foregroundColor(.customPinkColor)
                 Spacer().frame(height: 40)
-                BodyView(amount: "Amount ", from: "From")
+                BodyView(amount: LocalizationKeys.amount.localized(), from: LocalizationKeys.from.localized())
                 Spacer()
                 BottomButtonsView()
             }

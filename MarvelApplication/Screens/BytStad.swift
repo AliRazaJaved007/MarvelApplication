@@ -8,11 +8,17 @@
 import SwiftUI
 
 struct BytStad: View {
-    let title = ["STOCKHOLM", "GOTHENBURG", "MALMO", "UPPSALA", "LINK PING", "VÄSTERÅS", "SPARA SOM FÖRVAL"]
+    let title = [LocalizationKeys.stockholm.localized(),
+                 LocalizationKeys.gothenburg.localized(),
+                 LocalizationKeys.malmo.localized(),
+                 LocalizationKeys.uppsala.localized(),
+                 LocalizationKeys.linkoping.localized(),
+                 LocalizationKeys.vasteras.localized(),
+                 LocalizationKeys.saveAsDefault.localized()]
     var body: some View {
         ZStack{
             VStack{
-                NavBarView(title: "BYT STAD")
+                NavBarView(title: LocalizationKeys.bytStad.localized())
                 Spacer().frame(height: 110)
                 BodyListView(title: title, spacing: 50)
                 Spacer()

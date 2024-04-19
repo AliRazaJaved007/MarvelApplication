@@ -11,7 +11,7 @@ struct GiftCardInfo: View {
     var body: some View {
         ZStack{
             VStack(alignment: .leading){
-                NavBarView(title: "MY PAGES")
+                NavBarView(title: LocalizationKeys.myPages.localized())
                 HeaderView()
                 Spacer().frame(height: 40)
                 VStack(alignment: .leading) {
@@ -42,7 +42,7 @@ struct GiftCardInfo_Previews: PreviewProvider {
 struct TitleView: View {
     var body: some View {
         HStack{
-            Text("GIVE A GIFT CARD AWAY")
+            Text(LocalizationKeys.giveAGiftCardAway.localized())
                 .customText(fontName: .semibold, fontSize: 17.36, fontWeight: .bold)
             Spacer()
             Image(systemName: "gift")
@@ -67,17 +67,17 @@ struct UpperBodyView: View {
 struct MiddleBodyAmountView: View {
     var body: some View {
         HStack{
-            Text("AMOUNT")
+            Text(LocalizationKeys.amount.localized())
                 .customText(fontName: .medium, fontSize: 13, fontWeight: .medium)
                 .foregroundColor(.customGrayColor)
-            Text("(Fill in amount)")
+            Text(LocalizationKeys.fillInAmount.localized())
                 .customText(fontName: .medium, fontSize: 10)
                 .foregroundColor(.customGrayColor)
             Text("500")
                 .customText(fontName: .medium, fontSize: 13)
                 .foregroundColor(.gray)
             Spacer()
-            Text("SEK")
+            Text(LocalizationKeys.sek.localized())
                 .customText(fontName: .medium, fontSize: 13, fontWeight: .medium)
                 .foregroundColor(.customGrayColor)
         }

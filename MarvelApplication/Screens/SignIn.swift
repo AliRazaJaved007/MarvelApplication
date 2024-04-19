@@ -13,37 +13,26 @@ struct SignIn: View {
     var body: some View {
         ZStack{
             VStack{
-                NavBarView(title: "CREATE ACCOUNT")
+                NavBarView(title: LocalizationKeys.createAccount.localized())
                 Spacer().frame(height: 150)
                 VStack(alignment: .center){
                     VStack(spacing: 30){
-                        TextField("", text: $email,
-                                  prompt: Text("E-MAIL")
-                            .font(.system(size: 18))
-                            .foregroundColor(.customGrayTextColor)
-                        )
-                        .textFieldStyle(CustomlyTextFieldStyle())
-                        .frame(height: 20)
-                        .padding()
-                        .background(Color.customTextFieldColor
-                        )
-                        
-                        TextField("", text: $password,
-                                  prompt: Text("PASSWORD")
-                            .font(.system(size: 18))
-                            .foregroundColor(.customGrayTextColor)
-                        )
-                        .textFieldStyle(CustomlyTextFieldStyle())
-                        .frame(height: 20)
-                        .padding()
-                        .background(Color.customTextFieldColor
-                        )
+                        TextField("", text: $email, prompt: Text(LocalizationKeys.emailCapital.localized())
+                                    .font(.system(size: 18))
+                                    .foregroundColor(.customGrayTextColor)
+                                )
+                                .customTextFieldStyle()
+                        TextField("", text: $email, prompt: Text(LocalizationKeys.password.localized())
+                                    .font(.system(size: 18))
+                                    .foregroundColor(.customGrayTextColor)
+                                )
+                                .customTextFieldStyle()
                     }
                     .padding(.horizontal, 15)
                     Spacer()
-                    ButtonView(buttonName: "FORGOT PASSWORD", color: .black){
+                    ButtonView(buttonName: LocalizationKeys.forgetPassword.localized(), color: .black){
                     }
-                    ButtonView(buttonName: "SIGN IN", color: .customNormalGrayColor){
+                    ButtonView(buttonName: LocalizationKeys.signIn.localized(), color: .customNormalGrayColor){
                     }
                 }
                 .padding(.horizontal, 33)
@@ -59,10 +48,19 @@ struct SignIn_Previews: PreviewProvider {
     }
 }
 
-struct CustomlyTextFieldStyle: TextFieldStyle {
+extension TextField where Label == Text {
+    func customTextFieldStyle() -> some View {
+        self.textFieldStyle(CustomTextField())
+    }
+}
+
+struct CustomTextField: TextFieldStyle {
     func _body(configuration: TextField<_Label>) -> some View {
         configuration
             .font(.custom("GraphikTrial-Regular", size: 24))
             .cornerRadius(8)
+            .padding()
+            .frame(height: 50)
+            .background(Color.customTextFieldColor)
     }
 }

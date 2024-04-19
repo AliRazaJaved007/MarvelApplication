@@ -8,11 +8,16 @@
 import SwiftUI
 
 struct CommentsMyPage: View {
-    @State private var data = nineteenthData
+    @State private var data = [LocalizationKeys.beforeVisits.localized(),
+                               LocalizationKeys.allergicTo.localized(),
+                               LocalizationKeys.hairProducts.localized(),
+                               LocalizationKeys.problemsWith.localized(),
+                               LocalizationKeys.otherComments.localized()
+    ]
     var body: some View {
         ZStack {
             VStack{
-                NavBarView(title: "MY PAGES")
+                NavBarView(title: LocalizationKeys.myPages.localized())
                 HeaderView()
                 Spacer().frame(height: 60)
                 List{

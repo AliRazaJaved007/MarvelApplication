@@ -12,7 +12,7 @@ struct GiftCardCodeInstructions: View {
     var body: some View {
         ZStack{
             VStack(alignment: .leading){
-                NavBarView(title: "MY PAGES")
+                NavBarView(title: LocalizationKeys.myPages.localized())
                 HeaderView()
                 Spacer().frame(height: 15)
                 myGiftCardBodyView()
@@ -40,15 +40,15 @@ struct myGiftCardBodyView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10){
             HStack{
-                Text("MY GIFT CARD")
+                Text(LocalizationKeys.myGiftCard.localized())
                     .customText(fontName: .semibold , fontSize: 15, fontWeight: .medium)
                     .foregroundColor(.customDarkGrayColor)
                 Spacer()
-                Text("2700 SEK")
+                Text("2700 " + LocalizationKeys.sek.localized())
                     .customText(fontName: .light , fontSize: 12, fontWeight: .regular)
                     .foregroundColor(.customLightGrayColor)
             }
-            Text("SUM TOTAL")
+            Text(LocalizationKeys.sumTotal.localized())
                 .customText(fontName: .semibold , fontSize: 12, fontWeight: .medium)
                 .foregroundColor(.customPinkColor)
         }

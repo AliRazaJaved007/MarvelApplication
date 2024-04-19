@@ -10,25 +10,25 @@ import SwiftUI
 struct PasswordMyPage: View {
     var body: some View {
         VStack{
-            NavBarView(title: "MY PAGES")
+            NavBarView(title: LocalizationKeys.myPages.localized())
             HeaderView()
             Spacer().frame(height: 140)
             VStack(alignment: .leading, spacing: 20){
-                Text("OLD PASSWORD")
+                Text(LocalizationKeys.oldPassword.localized())
                     .customText(fontName: .extralight , fontSize: 23, leadingPadding: 30)
                     .foregroundColor(.customGrayColor)
                 HorizontalLine(height: 2)
-                Text("NEW PASSWORD")
+                Text(LocalizationKeys.newPassword.localized())
                     .customText(fontName: .extralight , fontSize: 23, leadingPadding: 30)
                     .foregroundColor(.customGrayColor)
                 HorizontalLine(height: 2)
-                Text("REPEAT NEW PASSWORD")
+                Text(LocalizationKeys.repeatNewPassword.localized())
                     .customText(fontName: .extralight , fontSize: 23, leadingPadding: 30)
                     .foregroundColor(.customGrayColor)
                 HorizontalLine(height: 2)
             }
             Spacer()
-            ButtonView(buttonName: "SAVE", color: .black){}
+            ButtonView(buttonName: LocalizationKeys.saveButton.localized() , color: .black){}
             Spacer().frame(height: 20)
             
         }

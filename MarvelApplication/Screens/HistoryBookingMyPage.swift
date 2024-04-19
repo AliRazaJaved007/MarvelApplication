@@ -11,7 +11,7 @@ struct HistoryBookingMyPage: View {
     var body: some View {
         VStack{
             Spacer().frame(height: 20)
-            NavBarView(title: "MY PAGES")
+            NavBarView(title: LocalizationKeys.myPages.localized())
             HeaderView()
             Spacer().frame(height: 30)
             ListView()
@@ -32,7 +32,7 @@ struct ListView: View {
     @State private var searchText = ""
     var body: some View {
         ZStack {
-            TextField("SEARCH", text: $searchText)
+            TextField(LocalizationKeys.Placeholder.localized(), text: $searchText)
                 .propTextField(padding: 8)
             Image(systemName: "magnifyingglass")
                 .propIcons(width: 20, height: 20)
@@ -50,14 +50,14 @@ struct ListView: View {
                         Text(result)
                             .customText(fontName: .extralight , fontSize: 18)
                             .foregroundColor(.customDarkGrayColor)
-                        Text("FEKKAI")
+                        Text(LocalizationKeys.salonName.localized())
                             .customText(fontName: .thin, fontSize: 15)
                             .foregroundColor(.customPinkColor)
                             .lineLimit(1)
                         Spacer()
                         HStack {
                             Spacer()
-                            Text("yesterday")
+                            Text(LocalizationKeys.timeYesterday.localized())
                                 .frame(minWidth: 100, alignment: .trailing)
                             Image(systemName: "chevron.forward")
                         }
@@ -65,7 +65,7 @@ struct ListView: View {
                         .padding(.trailing, 20)
                         .padding(.horizontal, 20)
                     }
-                    Text("Hi, we can talk about any loops\nwhen you come in so I can feel your hair...")
+                    Text(LocalizationKeys.greetingMessage.localized())
                         .customText(fontName: .light , fontSize: 15)
                         .foregroundColor(.customLightGrayColor)
                 }

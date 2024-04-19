@@ -11,7 +11,7 @@ struct HairTypeWithNote: View {
     var body: some View {
         ZStack{
             VStack(alignment: .leading){
-                NavBarView(title: "MY PAGES")
+                NavBarView(title: LocalizationKeys.myPages.localized())
                 HeaderView()
                 Spacer().frame(height: 8)
                 AutoSliderView()
@@ -19,7 +19,7 @@ struct HairTypeWithNote: View {
                 HairTypeView()
                 Spacer()
                 HStack{
-                    Text("Important to know about me")
+                    Text(LocalizationKeys.importantNote.localized())
                         .customText(fontName: .light , fontSize: 16, leadingPadding: 25)
                         .foregroundColor(.customPinkColor)
                     Spacer()

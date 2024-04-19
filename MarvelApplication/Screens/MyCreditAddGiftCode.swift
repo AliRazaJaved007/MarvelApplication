@@ -13,20 +13,20 @@ struct MyCreditAddGiftCode: View {
         ZStack{
             BackgroundView(startColor: .customBGTopColor, endColor: .customBGBottomColor)
             VStack(alignment: .leading){
-                NavBarView(title: "MY PAGES")
+                NavBarView(title: LocalizationKeys.myPages.localized())
                 HeaderView()
                 Spacer().frame(minHeight: 30, maxHeight: 60)
-                Text("MY CREDITS")
+                Text(LocalizationKeys.myCredits.localized())
                     .customText(fontName: .semibold, fontSize: 16, fontWeight: .semibold, leadingPadding: 25)
                 Spacer().frame(height: 20)
                 MyCreditBodyView()
                 Spacer().frame(minHeight: 20, maxHeight: 40)
                 VStack(alignment: .leading){
-                    Text("Add gift card")
+                    Text(LocalizationKeys.addGiftCard.localized())
                         .customText(fontName: .light, fontSize: 20, fontWeight: .regular, leadingPadding: 30)
                         .foregroundColor(Color.customDarkGrayColor)
                     Spacer().frame(height: 15)
-                    Text("Enter the unique code in the box and add")
+                    Text(LocalizationKeys.giftCode.localized())
                         .customText(fontName: .light, fontSize: 13, fontWeight: .regular, leadingPadding: 30)
                         .foregroundColor(Color.customDarkGrayColor)
                     Spacer().frame(height: 20)
@@ -34,7 +34,7 @@ struct MyCreditAddGiftCode: View {
                         .propTextFieldCode()
                     Spacer().frame(height: 16)
                 }
-                ButtonView(buttonName: "Save", color: .black){
+                ButtonView(buttonName: LocalizationKeys.saveButton.localized(), color: .black){
                 }
                 .padding(.leading, 30)
                 Spacer()

@@ -10,7 +10,7 @@ import SwiftUI
 struct ChatMyPage: View {
     var body: some View {
         VStack{
-            NavBarView(title: "MY PAGES")
+            NavBarView(title: LocalizationKeys.myPages.localized())
             HeaderView()
             Spacer().frame(height: 20)
             MessageListView()
@@ -32,7 +32,7 @@ struct MessageSendView: View {
     @State private var msg = ""
     var body: some View {
         HStack {
-            TextField("Write Message", text: $msg)
+            TextField(LocalizationKeys.writeMessage.localized(), text: $msg)
                 .propTextField(padding: 25)
             SendButton(buttonName: "Send", width: 80, height: 50, onClick: {})
         }
@@ -46,18 +46,18 @@ struct MessageListView: View {
             ForEach(message, id: \.self) { item in
                 HStack( spacing: 15){
                     VStack(){
-                        Text("Wed 23 Sep 15:34")
+                        Text(LocalizationKeys.messageDate.localized())
                             .customText(fontName: .thin, fontSize: 12, leadingPadding: 25)
                             .foregroundColor(.customGrayColor)
                     }
                     .frame(maxHeight: .infinity, alignment: .top)
                     .padding(.top, 10)
                     VStack(alignment: .leading){
-                        Text(item)
+                        Text(LocalizationKeys.defaultMessage.localized())
                             .customText(fontName: .regular, fontSize: 15, fontWeight: .regular)
                             .foregroundColor(.customGrayColor)
                         Spacer().frame(height: 5)
-                        Text(" Etc./Daniella")
+                        Text(LocalizationKeys.senderName.localized())
                             .customText(fontName: .regular, fontSize: 15, fontWeight: .regular)
                             .foregroundColor(.customGrayColor)
                     }

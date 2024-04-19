@@ -8,16 +8,16 @@
 import SwiftUI
 
 struct InstructionsMyPage: View {
-    @State private var data = textDataFiveSix
+    @State private var data = LocalizationKeys.description.localized()
     var body: some View {
         ZStack{
             VStack(alignment: .leading){
-                NavBarView(title: "MY PAGES")
+                NavBarView(title: LocalizationKeys.myPages.localized())
                 HeaderView()
                 Spacer().frame(height: 25)
                 VStack{
                     CrossButtonView()
-                    TitleTextView(title: "WHY TELL ME MORE ABOUT YOURSELF?")
+                    TitleTextView(title: LocalizationKeys.title.localized())
                     TextDataView(data: data, align: .center)
                 }
                 Spacer()

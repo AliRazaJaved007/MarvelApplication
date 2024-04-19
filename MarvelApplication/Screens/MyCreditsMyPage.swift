@@ -12,10 +12,10 @@ struct MyCreditsMyPage: View {
         ZStack{
             BackgroundView(startColor: .customBGTopColor, endColor: .customBGBottomColor)
             VStack(alignment: .leading){
-                NavBarView(title: "MY PAGES")
+                NavBarView(title: LocalizationKeys.myPages.localized())
                 HeaderView()
                 Spacer().frame(height: 80)
-                Text("MY CREDITS")
+                Text(LocalizationKeys.myCredits.localized())
                     .customText(fontName: .semibold, fontSize: 15, fontWeight: .semibold, leadingPadding: 25)
                 Spacer().frame(height: 20)
                 MyCreditBodyView()
@@ -39,9 +39,9 @@ struct MyCreditBodyView: View {
     }
     
     let data: [CreditData] = [
-        CreditData(title: "SUM TOTAL", value: "2400 SEK"),
-        CreditData(title: "Received by\nSumma", value: "Maria\n1200 SEK"),
-        CreditData(title: "Received by\nSumma", value: "Maria\n1200 SEK")
+        CreditData(title: LocalizationKeys.sumTotal.localized(), value: "2400 " + LocalizationKeys.sek.localized()),
+        CreditData(title: LocalizationKeys.receivedBySumma.localized(), value: "Maria\n1200 " + LocalizationKeys.sek.localized()),
+        CreditData(title: LocalizationKeys.receivedBySumma.localized(), value: "Maria\n1200 " + LocalizationKeys.sek.localized())
     ]
     
     var body: some View {
@@ -57,6 +57,7 @@ struct MyCreditBodyView: View {
                         .foregroundColor(.customNormalGrayColor)
                 }
                 .frame(height: 65)
+                .padding(.trailing, 20)
             }
             
             DullSeparator(opacity: Double(data.count - data.firstIndex(where: { $0.id == creditData.id })!) / Double(data.count))

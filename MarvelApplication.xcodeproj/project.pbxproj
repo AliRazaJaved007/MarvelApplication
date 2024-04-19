@@ -178,13 +178,13 @@
 		BF060BA82BBD9A86005C461E /* MarvelApplication */ = {
 			isa = PBXGroup;
 			children = (
+				BF6E312D2BCFE2A4001F66F3 /* Localizable.strings */,
 				BF6E31282BCFBFE5001F66F3 /* Extensions */,
 				BF6E31192BCEBFCC001F66F3 /* Customs */,
 				BF060BC22BBD9C5A005C461E /* Font Family */,
 				BF060BA92BBD9A86005C461E /* MarvelApplicationApp.swift */,
 				BF060BEB2BBDA08F005C461E /* Screens */,
 				BF060BC02BBD9BA8005C461E /* SampleData.swift */,
-				BF6E312D2BCFE2A4001F66F3 /* Localizable.strings */,
 				BF060BAD2BBD9A88005C461E /* Assets.xcassets */,
 				BF060BB72BBD9ACB005C461E /* Info.plist */,
 				BF060BAF2BBD9A88005C461E /* Preview Content */,

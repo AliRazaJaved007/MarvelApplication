@@ -9,15 +9,22 @@ import SwiftUI
 
 struct DetailOptions: View {
     let title = [
-        "HOW IT WORKS", "CUSTOMER SERVICE", "NEWSLETTER", "BLOG",
-        "TELL A FRIEND", "FOLLOW US", "TERMS", "COMMON QUESTIONS",
-        "GIVE AWAY GIFT CARDS", "CHOOSE STYLEFINDER FEMALE/ \nMALE",
-        "CHANGE CITY"
+        LocalizationKeys.howItWorks.localized(),
+        LocalizationKeys.customerService.localized(),
+        LocalizationKeys.newsletter.localized(),
+        LocalizationKeys.blog.localized(),
+        LocalizationKeys.tellAFriend.localized(),
+        LocalizationKeys.followUs.localized(),
+        LocalizationKeys.terms.localized(),
+        LocalizationKeys.commonQuestions.localized(),
+        LocalizationKeys.giveAwayGiftCards.localized(),
+        LocalizationKeys.chooseStyleFinder.localized(),
+        LocalizationKeys.changeCity.localized()
     ]
     var body: some View {
         GeometryReader { geometry in
             VStack(spacing: 0) {
-                NavBarView(title: "MY PAGES")
+                NavBarView(title: LocalizationKeys.myPages.localized())
                 Spacer().frame(height: 10)
                 HeaderView()
                 Spacer().frame(height: 25)
@@ -44,7 +51,7 @@ struct BodyListView: View {
                     Text(index)
                         .customText(fontName: .light, fontSize: 18, leadingPadding: 33)
                         .foregroundColor(.black)
-                    if index == "SPARA SOM FÖRVAL" {
+                    if index == LocalizationKeys.saveAsDefault.localized() {
                         Spacer()
                         Image(systemName: "checkmark")
                             .propIcons(width: 24, height: 24)

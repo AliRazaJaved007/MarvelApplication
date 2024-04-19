@@ -11,14 +11,14 @@ struct TryAgain: View {
     var body: some View {
         ZStack{
             VStack{
-                NavBarView(title: "VERIFY ACCOUNT")
+                NavBarView(title: LocalizationKeys.verifyAccountTitle.localized())
                 Spacer().frame(height: 110)
                 VStack(alignment: .center){
-                    Text("A CONFIRMATION MESSAGE HAS BEEN SENT TO YOUR EMAIL ADDRESS. PLEASE FOLLOW THE INSTRUCTIONS TO VERIFY YOUR ACCOUNT!")
+                    Text(LocalizationKeys.confirmationMessage.localized())
                         .customText(fontName: .thin, fontSize: 14)
                         .foregroundColor(.customGrayTextColor)
                     Spacer()
-                    ButtonView(buttonName: "TRY AGAIN", color: .customNormalGrayColor) {
+                    ButtonView(buttonName: LocalizationKeys.tryAgainButton, color: .customNormalGrayColor) {
                     }
                 }
                 .padding(.horizontal, 33)

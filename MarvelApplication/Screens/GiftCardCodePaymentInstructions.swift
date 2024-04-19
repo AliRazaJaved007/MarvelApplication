@@ -12,7 +12,7 @@ struct GiftCardCodePaymentInstructions: View {
     var body: some View {
         ZStack{
             VStack(alignment: .leading){
-                NavBarView(title: "MY PAGES")
+                NavBarView(title: LocalizationKeys.myPages.localized())
                 HeaderView()
                 Spacer().frame(height: 15)
                 myGiftCardBodyView()

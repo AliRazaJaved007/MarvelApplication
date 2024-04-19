@@ -12,11 +12,11 @@ struct TermsOfUse: View {
     var body: some View {
         ZStack{
             VStack(alignment: .leading){
-                NavBarView(title: "VERIFY ACCOUNT")
+                NavBarView(title: LocalizationKeys.verifyAccountTitle.localized())
                 Spacer().frame(height: 50)
                 VStack{
                     VStack{
-                        TitleTextView(title: "TERMS OF USE")
+                        TitleTextView(title: LocalizationKeys.useOfTermTitle.localized())
                         Rectangle()
                             .frame(width: 95, height: 2)
                             .foregroundColor(.gray)

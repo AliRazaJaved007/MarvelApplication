@@ -6,7 +6,10 @@
   
 */
 
+// MARK: - Hearder
 "MY_PAGES" = "MY PAGES";
+
+// MARK: - BookingMyPage
 "ACRYLIC_NAILS_WITH_WHITE_TIPS" = "ACRYLIC NAILS WITH WHITE\nTIPS";
 "FIVE_FIVE_NAILS" = "FIVE FIVE NAILS";
 "ADDRESS_CODE" = "Jakobsbergsgatan 13";
@@ -21,3 +24,176 @@
 "CASH_PAYMENT" = "Cash payment";
 "PRACTITIONER" = "Practitioner";
 "CLEAR" = "Clear";
+
+// MARK: - HistoryBookingMyPage
+"PLACEHOLDER" = "SEARCH";
+"SALON_NAME" = "FEKKAI";
+"TIME_YESTERDAY" = "yesterday";
+"GREETING_MESSAGE" = "Hi, we can talk about any loops\nwhen you come in so I can feel your hair...";
+
+// MARK: - ChatMyPage
+"WRITE_MESSAGE" = "Write Message";
+"MESSAGE_DATE" = "Wed 23 Sep 15:34";
+"DEFAULT_MESSAGE" = "Hello, I will be a little late by about 10 minutes. Hope this goes well?";
+"SENDER_NAME" = "Etc./Daniella";
+"CHAT_TEXT_BACKGROUND_COLOR" = "customChatTextBGColor";
+
+// MARK: - PasswordMyPage
+"OLD_PASSWORD" = "OLD PASSWORD";
+"NEW_PASSWORD" = "NEW PASSWORD";
+"REPEAT_NEW_PASSWORD" = "REPEAT NEW PASSWORD";
+"SAVE" = "SAVE";
+
+// MARK: - ProfileMyPage
+"MOBILE_NO" = "MOBILE NO";
+"PAYMENT_DETAILS" = "PAYMENT DETAILS";
+"ABOUT_ME" = "ABOUT ME";
+"ZIP_NO" = "ZIP NO";
+"LOCATION" = "LOCATION";
+"PERSONAL_NUMBER" = "PERSONAL NUMBER";
+
+// MARK: - ValueCreditMyPage
+"VALUE_CREDIT" = "VALUE CREDIT";
+"SEARCH" = "SEARCH";
+"RECOMMENDED_FRIEND" = "Recommended friend";
+"EMAIL" = "Email";
+"ISSUED_ON" = "Issued on";
+"VALID_FROM" = "Valid from";
+"VALUE_CODE" = "Value code";
+"TOTAL" = "Total";
+"VALID_UNTIL" = "Valid until";
+"AMOUNT_SEK" = "SEK 50";
+
+// MARK: - MyCreditsMyPage
+"MY_CREDITS" = "My Credits";
+"SUM_TOTAL" = "Sum Total";
+"RECEIVED_BY_SUMMA" = "Received by Summa";
+
+// MARK: - MyCreditAddGiftCode
+"ADD_GIFT-CARD" = "Add gift card";
+"GIFT_CODE" = "Enter the unique code in the box and add";
+"GIFT_CARD" = "GIFT CARD";
+"AMOUNT" = "Amount ";
+"FROM" = "From";
+
+// MARK: - CommentsMyPage
+"BEFORE_VISITS" = "Before my visits, I want the practitioner to think about…";
+"ALLERGIC_TO" = "I'm allergic to..";
+"HAIR_PRODUCTS" = "I use these hair products between my treatments";
+"PROBLEMS_WITH" = "I have problems with... (e.g. before a Spa visit)";
+"OTHER_COMMENTS" = "Other own comments";
+
+// MARK: - GiftCardInfo
+"GIVE_A_GIFT_CARD_AWAY" = "GIVE A GIFT CARD AWAY";
+"FILL_IN_AMOUNT" = "(Fill in amount)";
+"SEK" = "SEK";
+
+// MARK: - GiftCardCodeInstructions
+"MY_GIFT_CARD" = "MY GIFT CARD";
+
+// MARK: - CuttingColoring
+"CUTTING_COLORING_TITLE" = "CUTTING & COLORING";
+"CUTTING_COLORING_SUBTITLE" = "AVAILABLE STHLM";
+"CUTTING_COLORING_CODE" = "Skeppargatan 27";
+"CUTTING_COLORING_ADDRESS" = "114 52 Stockholm";
+
+// MARK: - ProfileInfo
+"FIRST_NAME" = "First name";
+"SURNAME" = "Surname";
+"MOBILE" = "Mobile";
+"ADDRESS" = "Address";
+"PLACE" = "Place";
+"STREET_ADDRESS" = "Street Address";
+"POSTAL_CODE" = "Postal Code";
+"CHANGE_PASSWORD" = "Change Password";
+
+// MARK: - ProfileInfoWithChangePassword
+"BIRTHDAY" = "Birthday";
+"YEAR" = "Year";
+"DATE" = "Date";
+
+// MARK: - HairTypeWithButton
+"CHOOSE_HAIR_LENGTH" = "CHOOSE HAIR LENGTH";
+"HAIR_TYPE" = "HAIR TYPE";
+"SAVE_SETTINGS" = "SAVE SETTINGS";
+"STRAIGHT" = "STRAIGHT";
+"WAVY" = "WAVY";
+"CURLY" = "CURLY";
+"THIN" = "THIN";
+"MEDIUM" = "MEDIUM";
+"FULL" = "FULL";
+
+// MARK: - HairTypeWithNote
+"IMPORTANT_NOTE" = "Important to know about me";
+
+// MARK: - InstructionsMyPage
+"TITLE" = "WHY TELL ME MORE ABOUT YOURSELF?";
+"DESCRIPTION" = "With a traditional booking over the phone, your practitioner often asks for information such as your hair length and hair type, this to be able to carry out the right treatment for you. This information is also needed to be able to give you an accurate price. STYLEFINDR wants to give you a great booking experience and also make sure that valuable information before your treatment reaches your practitioner. In order for you to be able to receive the most accurate price possible for hairdressing treatments, the system must therefore know your hair length and hair type. Other information you provide is completely voluntary and only to improve your experience during treatment. Please note that prices for hairdressing services are often from prices and may be adjusted after your treatment. Your provided information will never be shared with third parties or used outside of STYLEFINDR and the services we provide";
+
+// MARK: - DetailOptions
+"HOW_IT_WORKS" = "HOW IT WORKS";
+"CUSTOMER_SERVICE" = "CUSTOMER SERVICE";
+"NEWSLETTER" = "NEWSLETTER";
+"BLOG" = "BLOG";
+"TELL_A_FRIEND" = "TELL A FRIEND";
+"FOLLOW_US" = "FOLLOW US";
+"TERMS" = "TERMS";
+"COMMON_QUESTIONS" = "COMMON QUESTIONS";
+"GIVE_AWAY_GIFT_CARDS" = "GIVE AWAY GIFT CARDS";
+"CHOOSE_STYLEFINDER" = "CHOOSE STYLEFINDER FEMALE/ \nMALE";
+"CHANGE_CITY" = "CHANGE CITY";
+
+// MARK: - BytStad
+"BYT-STAD" = "BYT STAD";
+"STOCKHOLM" = "STOCKHOLM";
+"GOTHENBURG" = "GOTHENBURG";
+"MALMO" = "MALMO";
+"UPPSALA" = "UPPSALA";
+"LINKOPING" = "LINKOPING";
+"VASTERAS" = "VASTERAS";
+"SAVE_AS_DEFAULT" = "SPARA SOM FÖRVAL";
+
+// MARK: - CreateAccount
+"EMAIL_CAPITAL" = "E-MAIL";
+"MOBILE_NUMBER" = "MOBILE NUMBER";
+"PASSWORD" = "PASSWORD";
+"CONFIRM_PASSWORD" = "CONFIRM PASSWORD";
+"FIRST_NAME_CAPITAL" = "FIRSTNAME";
+"SURNAME" = "SURNAME";
+"TERMS_OF_USE" = "I Have Read And Agree To The Terms Of Use";
+"ACCOUNT_CREATION_DESCRIPTION" = "Create an account and get access to STYLEFINDER's handpicked range of qualified beauty therapist in your city.";
+"CREATE_ACCOUNT" = "CREATE ACCOUNT";
+
+// MARK: - VerifyAccount
+"VERIFY_ACCOUNT_TITLE" = "VERIFY ACCOUNT";
+"ENTER_NUMBER_CODE" = "PLEASE ENTER THE NUMBER CODE YOU SHOULD HAVE BEEN SENT TO YOUR MOBILE TO VERIFY YOUR MOBILE NUMBER";
+"VERIFY_NUMBER_BUTTON" = "VERIFY MY NUMBER";
+"SEND_NEW_CODE_BUTTON" = "SEND NEW CODE";
+
+// MARK: - TryAgain
+"CONFIRMATION_MESSAGE" = "A confirmation message has been sent to your email address. Please follow the instructions to verify your account!";
+"TRY_AGAIN_BUTTON" = "Try Again";
+
+// MARK: - VerifyAccountConfirmation
+"EMAIL_VERIFIED_MESSAGE" = "Your Email Verified Message";
+"WELCOME_MESSAGE" = "Your Welcome Message";
+"TAKE_ME_TO_BOOKING_BUTTON" = "Your Take Me To Booking Button";
+
+// MARK: - ConfirmMessage
+"MOILE_NUMER_CONFIRMATION" = "YOUR MOBILE NUMBER IS NOW\nCONFIRMED!";
+"OK_BUTTON" = "OK";
+
+// MARK: - VerifyCode
+"CODE_SENT" = "A NEW CODE HAS BEEN SENT VIA SMS!";
+
+// MARK: - SignIn
+"FORGOT_PASSWORD" = "FORGOT PASSWORD";
+"SIGN_IN" = "SIGN IN";
+
+// MARK: - LoginVerifyCode
+"LOGIN" = "LOGIN";
+
+// MARK: - TermsOfUse
+"TERMS_OF_USE_TITLE" = "TERMS OF USE";
+
+

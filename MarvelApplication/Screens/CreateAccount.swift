@@ -8,7 +8,10 @@
 import SwiftUI
 
 struct CreateAccount: View {
-    public var data = ["E-MAIL", "Mobile NUMBER", "PASSWORD", "CONFIRM PASSWORD"]
+    public var data = [LocalizationKeys.emailCapital.localized(),
+                       LocalizationKeys.mobileNumber.localized(),
+                       LocalizationKeys.password.localized(),
+                       LocalizationKeys.confirmPassword.localized()]
     var body: some View {
         ZStack{
             VStack{
@@ -23,7 +26,7 @@ struct CreateAccount: View {
                     DescriptionBodyView()
                 }
                 Spacer().frame(height: 20)
-                ButtonView(buttonName: "CREATE ACCOUNT", color: .black){
+                ButtonView(buttonName: LocalizationKeys.createAccount.localized() , color: .black){
                 }
                 Spacer().frame(height: 20)
             }
@@ -72,12 +75,12 @@ struct NameTextFieldView: View {
             HStack{
                 TextField("",
                           text: $firstName,
-                          prompt: Text("FIRSTNAME")
+                          prompt: Text(LocalizationKeys.firstNameCapital.localized())
                     .foregroundColor(.customNormalGrayColor)
                 )
                 TextField("",
                           text: $surName,
-                          prompt: Text("SURNAME")
+                          prompt: Text(LocalizationKeys.surname.localized())
                     .foregroundColor(.customNormalGrayColor)
                 )
             }
@@ -89,7 +92,7 @@ struct NameTextFieldView: View {
 struct CheckmarkBodyView: View {
     var body: some View {
         HStack{
-            Text("I Have Read And Agree To The Terms Of Use")
+            Text(LocalizationKeys.termsOfUse.localized())
             Image(systemName: "checkmark")
                 .propIcons(width: 24, height: 24)
                 .padding(.all, 10)
@@ -100,7 +103,7 @@ struct CheckmarkBodyView: View {
 
 struct DescriptionBodyView: View {
     var body: some View {
-        Text("Create an account and get access to STYLEFINDER's handpicked range of qualified beauty therapist in your city.")
+        Text(LocalizationKeys.accountCreationDescription.localized())
             .customText(fontName: .regular , fontSize: 14, alignment: .center)
             .foregroundColor(.customGrayColor)
     }

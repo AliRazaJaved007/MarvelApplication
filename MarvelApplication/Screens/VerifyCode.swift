@@ -11,16 +11,16 @@ struct VerifyCode: View {
     var body: some View {
         ZStack{
             VStack{
-                NavBarView(title: "CREATE ACCOUNT")
+                NavBarView(title: LocalizationKeys.createAccount.localized())
                 Spacer().frame(height: 110)
                 VStack(alignment: .center){
-                    Text("A NEW CODE HAS BEEN SENT VIA SMS!")
+                    Text(LocalizationKeys.codeSent.localized())
                         .customText(fontName: .thin , fontSize: 14, alignment: .center)
                         .foregroundColor(.customGrayTextColor)
                     Spacer()
-                    ButtonView(buttonName: "VERIFY MY NUMBER", color: .black) {
+                    ButtonView(buttonName: LocalizationKeys.verifyNumberButton.localized(), color: .black) {
                     }
-                    ButtonView(buttonName: "SEND NEW CODE", color: .customNormalGrayColor) {
+                    ButtonView(buttonName: LocalizationKeys.sendNewCodeButton.localized(), color: .customNormalGrayColor) {
                     }
                 }
                 .padding(.horizontal, 33)

@@ -8,18 +8,18 @@
 import SwiftUI
 
 struct CuttingColoring: View {
-    @State private var title = "CUTTING & COLORING"
-    @State private var subTitle = "AVAILABLE STHLM"
-    @State private var code = "Skeppargatan 27"
-    @State private var address = "114 52 Stockholm"
+    @State private var title = LocalizationKeys.cuttingColoringTitle.localized()
+    @State private var subTitle = LocalizationKeys.cuttingColoringSubtitle.localized()
+    @State private var code = LocalizationKeys.cuttingColoringCode.localized()
+    @State private var address = LocalizationKeys.cuttingColoringAddress.localized()
     var body: some View {
         VStack{
-            NavBarView(title: "MY PAGES")
+            NavBarView(title: LocalizationKeys.myPages.localized())
             HeaderView()
             Spacer().frame(height: 20)
             HStack {
                 Spacer()
-                Text("2700 SEK")
+                Text("2700 " + LocalizationKeys.sek.localized())
                     .customText(fontName: .light, fontSize: 12, fontWeight: .regular)
                     .foregroundColor(.customLightGrayColor)
             }

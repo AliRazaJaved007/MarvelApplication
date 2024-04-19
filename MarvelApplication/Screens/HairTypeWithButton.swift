@@ -11,14 +11,14 @@ struct HairTypeWithButton: View {
     var body: some View {
         ZStack{
             VStack(alignment: .leading){
-                NavBarView(title: "MY PAGES")
+                NavBarView(title: LocalizationKeys.myPages.localized())
                 HeaderView()
                 Spacer().frame(height: 8)
                 AutoSliderView()
                 Spacer().frame(height: 50)
                 HairTypeView()
                 Spacer()
-                ButtonView(buttonName: "SAVE SETTINGS", color: .black){
+                ButtonView(buttonName: LocalizationKeys.saveSettings.localized(), color: .black){
                 }
                 .padding(.horizontal, 25)
                 Spacer().frame(height: 20)
@@ -43,7 +43,7 @@ struct AutoSliderView: View {
                 Image(systemName: "info.circle")
                     .propIcons(width: 30, height: 30)
                 Spacer().frame(height: 80)
-                Text("CHOOSE HAIR LENGTH")
+                Text(LocalizationKeys.chooseHairLength.localized())
                     .customText(fontName: .bold, fontSize: 15)
                     .foregroundColor(.customGrayColor)
             }
@@ -73,8 +73,8 @@ struct AutoSliderView: View {
 
 struct CheckListView: View {
     @State private var isCheckedArray: [Bool] = Array(repeating: false, count: 7)
-    let HairStyleVarieties: [[String]] = [["STRAIGHT", "WAVY", "CURLY", "CURLY"],
-                                          ["THIN", "MEDIUM", "FULL"]]
+    let HairStyleVarieties: [[String]] = [[LocalizationKeys.straight.localized(), LocalizationKeys.wavy.localized(), LocalizationKeys.curly.localized(), LocalizationKeys.curly.localized()],
+                                          [LocalizationKeys.thin.localized(), LocalizationKeys.medium.localized(), LocalizationKeys.full.localized()]]
     var body: some View {
         VStack {
             ForEach(HairStyleVarieties.indices, id: \.self) { index in
@@ -115,7 +115,7 @@ struct CheckListView: View {
 struct HairTypeView: View {
     var body: some View {
         VStack(alignment: .leading){
-            Text("HAIR TYPE")
+            Text(LocalizationKeys.hairType.localized())
                 .customText(fontName: .semibold, fontSize: 15, fontWeight: .medium, leadingPadding: 25)
             Spacer().frame(height: 20)
             Divider()

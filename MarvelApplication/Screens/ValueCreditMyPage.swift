@@ -12,13 +12,13 @@ struct ValueCreditMyPage: View {
         ZStack{
             BackgroundView(startColor: .customBGTopColor, endColor: .customBGBottomColor)
             VStack(alignment: .leading){
-                NavBarView(title: "MY PAGES")
+                NavBarView(title: LocalizationKeys.myPages.localized())
                 HeaderView()
                 Spacer().frame(height: 100)
-                Text("VALUE CREDIT")
-                    .customText(fontName: .semibold, fontSize: 15, fontWeight: .semibold, leadingPadding: 35)
+                Text(LocalizationKeys.valueCreditTitle.localized())
+                    .customText(fontName: .semibold, fontSize: 15, fontWeight: .semibold, leadingPadding: 20)
                 Spacer().frame(height: 40)
-                BodyView(amount: "Recommended friend", from: "Email")
+                BodyView(amount: LocalizationKeys.recommendedFriend.localized(), from: LocalizationKeys.email.localized())
                 Spacer()
             }
         }
@@ -32,28 +32,26 @@ struct ValueCreditMyPage_Previews: PreviewProvider {
 }
 
 struct BodyView: View {
-    let leftData = ["Issued on", "Valid from", "18/3/2017", "Value code", "Total", "Recommended friend", "Email"]
-    let rightData = ["18/4/2018", "Valid until.", "18/6/2018 ", "CBT5432", "SEK 50", "Susan Petterson", "susanne34gmail.com"]
     public var amount: String
     public var from: String
     var body: some View {
         HStack{
             VStack(alignment: .leading, spacing: 4){
-                Text("Issued on")
+                Text(LocalizationKeys.issuedOn.localized())
                     .customText(fontName: .light, fontSize: 13, fontWeight: .regular)
                     .foregroundColor(.customNormalGrayColor)
                 Spacer().frame(height: 22)
-                Text("Valid from")
+                Text(LocalizationKeys.validFrom.localized())
                     .customText(fontName: .light, fontSize: 13, fontWeight: .regular)
                     .foregroundColor(.customNormalGrayColor)
                 Text("18/3/2017")
                     .customText(fontName: .light, fontSize: 13, fontWeight: .regular)
                     .foregroundColor(.customNormalGrayColor)
-                Text("Value code")
+                Text(LocalizationKeys.valueCode.localized())
                     .customText(fontName: .light, fontSize: 13, fontWeight: .regular)
                     .foregroundColor(.customNormalGrayColor)
                 Spacer().frame(height: 22)
-                Text("Total ")
+                Text(LocalizationKeys.total.localized())
                     .customText(fontName: .light, fontSize: 13, fontWeight: .regular)
                     .foregroundColor(.customNormalGrayColor)
                 Text(amount)
@@ -71,7 +69,7 @@ struct BodyView: View {
                     .customText(fontName: .light, fontSize: 13, fontWeight: .regular)
                     .foregroundColor(.customNormalGrayColor)
                 Spacer().frame(height: 22)
-                Text("Valid until. ")
+                Text(LocalizationKeys.validUntil.localized())
                     .customText(fontName: .light, fontSize: 13, fontWeight: .regular)
                     .foregroundColor(.customNormalGrayColor)
                 Text("18/6/2018 ")
@@ -81,7 +79,7 @@ struct BodyView: View {
                     .customText(fontName: .light, fontSize: 13, fontWeight: .regular)
                     .foregroundColor(.customNormalGrayColor)
                 Spacer().frame(height: 22)
-                Text("SEK 50")
+                Text(LocalizationKeys.amountSEK.localized())
                     .customText(fontName: .light, fontSize: 13, fontWeight: .regular)
                     .foregroundColor(.customNormalGrayColor)
                 Text("Susan Petterson")

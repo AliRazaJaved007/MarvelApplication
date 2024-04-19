@@ -8,17 +8,20 @@
 import SwiftUI
 
 struct ProfileInfo: View {
-    public var data = ["First name", "Surname", "E-mail", "Mobile"]
+    public var data = [LocalizationKeys.firstName.localized(),
+                       LocalizationKeys.surname.localized(),
+                       LocalizationKeys.emailCapital.localized(),
+                       LocalizationKeys.mobile.localized() ]
     let imageWithData: [(String, String)] = [
-        ("minus.square", "Address" )
+        ("minus.square", LocalizationKeys.address.localized() )
     ]
-    let place = ["Place"]
-    public var streetAddress = "StreetAddress"
-    public var postalCode = "PostalCode"
+    let place = [LocalizationKeys.place.localized()]
+    public var streetAddress = LocalizationKeys.streetAddress.localized()
+    public var postalCode = LocalizationKeys.postalCode.localized()
     var body: some View {
         ZStack{
             VStack{
-                NavBarView(title: "MY PAGES")
+                NavBarView(title: LocalizationKeys.myPages.localized())
                 HeaderView()
                 Spacer().frame(height: 20)
                 imageView()
@@ -108,9 +111,9 @@ struct DetailBodyView: View {
 struct ChangePasswordView: View {
     var body: some View {
         HStack{
-            Text("Change Password")
+            Text(LocalizationKeys.changePassword.localized())
                 .customText(fontName: .medium, fontSize: 17, leadingPadding: 33)
-                .foregroundColor(.customDarkGrayColor)
+                .foregroundColor(.black)
             Spacer()
             Image(systemName: "chevron.forward")
                 .padding(.trailing, 20)
@@ -124,7 +127,7 @@ struct PlaceView: View {
         HStack{
             TextField("",
                       text: $place,
-                      prompt: Text("Place")
+                      prompt: Text(LocalizationKeys.place.localized())
                 .foregroundColor(.customDarkGrayColor)
             )
         }

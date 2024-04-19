@@ -12,10 +12,10 @@ struct LoginVerifyCode: View {
     var body: some View {
         ZStack{
             VStack{
-                NavBarView(title: "LOGIN")
+                NavBarView(title: LocalizationKeys.loginIn.localized())
                 Spacer().frame(height: 110)
                 VStack(alignment: .center){
-                    Text("A NEW CODE HAS BEEN SENT VIA SMS!")
+                    Text(LocalizationKeys.codeSent.localized())
                         .customText(fontName: .thin, fontSize: 14, alignment: .center)
                         .foregroundColor(.customGrayTextColor)
                     Spacer()
@@ -33,9 +33,9 @@ struct LoginVerifyCode: View {
                     }
                     .padding(.horizontal, 30)
                     Spacer()
-                    ButtonView(buttonName: "SIGN IN", color: .black){
+                    ButtonView(buttonName: LocalizationKeys.signIn.localized(), color: .black){
                     }
-                    ButtonView(buttonName: "CREATE ACCOUNT", color: .black){
+                    ButtonView(buttonName: LocalizationKeys.createAccount.localized(), color: .black){
                     }
                 }
                 .padding(.horizontal, 33)

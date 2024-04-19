@@ -11,14 +11,14 @@ struct ConfirmMessage: View {
     var body: some View {
         ZStack{
             VStack{
-                NavBarView(title: "CREATE ACCOUNT")
+                NavBarView(title: LocalizationKeys.createAccount.localized())
                 Spacer().frame(height: 110)
                 VStack(alignment: .center){
-                    Text("YOUR MOBILE NUMBER IS NOW\nCONFIRMED!")
+                    Text(LocalizationKeys.numberConfirmation.localized())
                         .customText(fontName: .thin , fontSize: 14, alignment: .center)
                         .foregroundColor(.customGrayTextColor)
                     Spacer()
-                    ButtonView(buttonName: "OK", color: .black){
+                    ButtonView(buttonName: LocalizationKeys.okButton.localized(), color: .black){
                     }
                 }
                 .padding(.horizontal, 33)

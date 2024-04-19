@@ -11,17 +11,17 @@ struct VerifyAccountConfirmation: View {
     var body: some View {
         ZStack{
             VStack{
-                NavBarView(title: "VERIFY ACCOUNT")
+                NavBarView(title: LocalizationKeys.verifyAccountTitle.localized())
                 Spacer().frame(height: 110)
                 VStack(alignment: .center){
-                    Text("YOUR EMAIL ADDRESS HAS BEEN VERIFIED AND YOUR ACCOUNT IS NOW CONFIRMED!")
+                    Text(LocalizationKeys.emailVerifiedMessage.localized())
                         .customText(fontName: .thin , fontSize: 14, alignment: .center)
                         .foregroundColor(.customGrayTextColor)
                     Spacer().frame(height: 130)
-                    Text("WELCOME TO STYLEFINDR! THANKS!")
+                    Text(LocalizationKeys.welcomeMessage.localized())
                         .customText(fontName: .thin, fontSize: 14, alignment: .center)
                     Spacer()
-                    ButtonView(buttonName: "TAKE ME TO THE BOOKING!", color: .black){
+                    ButtonView(buttonName: LocalizationKeys.takeMeToBookingButton.localized(), color: .black){
                     }
                 }
                 .padding(.horizontal, 33)

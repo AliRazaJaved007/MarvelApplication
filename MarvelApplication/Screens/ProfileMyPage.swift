@@ -12,7 +12,7 @@ struct ProfileMyPage: View {
         ZStack{
             BackgroundView(startColor: .customBGTopColor, endColor: .customBGBottomColor)
             VStack{
-                NavBarView(title: "MY PAGES")
+                NavBarView(title: LocalizationKeys.myPages.localized())
                 HeaderView()
                 Spacer().frame(height: 20)
                 imageView()
@@ -91,11 +91,14 @@ struct DullSeparator: View {
 }
 
 struct WholeBodyView: View {
-    let titles = ["FIRST NAME", "SURNAME", "MOBILE NO", "ADDRESS"]
+    let titles = [LocalizationKeys.firstNameCapital.localized(),
+                  LocalizationKeys.surname.localized(),
+                  LocalizationKeys.mobileNo.localized(),
+                  LocalizationKeys.address.localized()]
     let data: [(String, String)] = [
-        ("PAYMENT DETAILS", "chevron.forward"),
-        ("PASSWORD", "chevron.forward"),
-        ("ABOUT ME", "chevron.forward")
+        (LocalizationKeys.paymentDetails.localized(), "chevron.forward"),
+        (LocalizationKeys.password.localized(), "chevron.forward"),
+        (LocalizationKeys.aboutMe.localized(), "chevron.forward")
     ]
     let count = 8
     var body: some View {
@@ -106,16 +109,16 @@ struct WholeBodyView: View {
             }
             ZStack{
                 HStack{
-                    Text("ZIP NO")
+                    Text(LocalizationKeys.zipNo.localized())
                         .customTextProperties
                     Spacer()
                 }
-                Text("LOCATION")
+                Text(LocalizationKeys.location.localized())
                     .customTextProperties
             }
             DullSeparator(opacity: 0.5)
             HStack{
-                Text("PERSONAL NUMBER")
+                Text(LocalizationKeys.personalNumber.localized())
                     .customTextProperties
                 Spacer()
                 Text("*** ******")
@@ -126,7 +129,7 @@ struct WholeBodyView: View {
             let totalData = data.count
             ForEach(data.indices, id: \.self) { index in
                 let item = data[index]
-                if item.0 == "ABOUT ME" {
+                if item.0 == LocalizationKeys.aboutMe.localized() {
                     BottomRowView(title: item.0, imageName: item.1, isAboutMe: true)
                 } else {
                     BottomRowView(title: item.0, imageName: item.1, isAboutMe: false)
