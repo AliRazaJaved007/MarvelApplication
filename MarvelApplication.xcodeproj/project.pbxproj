@@ -34,12 +34,47 @@
 		BF060BE72BBD9C91005C461E /* Graphik-SuperItalic-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BD42BBD9C91005C461E /* Graphik-SuperItalic-Trial.otf */; };
 		BF060BE82BBD9C91005C461E /* Graphik-Medium-Trial.otf in Resources */ = {isa = PBXBuildFile; fileRef = BF060BD52BBD9C91005C461E /* Graphik-Medium-Trial.otf */; };
 		BF060BEA2BBD9F24005C461E /* BookingMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BE92BBD9F24005C461E /* BookingMyPage.swift */; };
+		BF060BEF2BBDA479005C461E /* HistoryBookingMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BEE2BBDA479005C461E /* HistoryBookingMyPage.swift */; };
+		BF060BF12BBDA7AD005C461E /* ChatMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BF02BBDA7AD005C461E /* ChatMyPage.swift */; };
+		BF060BF32BBDA8DF005C461E /* PasswordMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BF22BBDA8DF005C461E /* PasswordMyPage.swift */; };
+		BF060BF52BBE752D005C461E /* ProfileMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BF42BBE752D005C461E /* ProfileMyPage.swift */; };
+		BF060BF72BBE7A84005C461E /* ValueCreditMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BF62BBE7A84005C461E /* ValueCreditMyPage.swift */; };
+		BF060BF92BBE7C01005C461E /* MyCreditsMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BF82BBE7C01005C461E /* MyCreditsMyPage.swift */; };
+		BF060BFB2BBE7DC0005C461E /* MyCreditAddGiftCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BFA2BBE7DC0005C461E /* MyCreditAddGiftCode.swift */; };
+		BF060BFD2BBE7F65005C461E /* CommentsMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BFC2BBE7F65005C461E /* CommentsMyPage.swift */; };
+		BF060BFF2BBE8079005C461E /* GiftCardMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060BFE2BBE8079005C461E /* GiftCardMyPage.swift */; };
+		BF060C012BBE81B5005C461E /* GiftCardInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C002BBE81B5005C461E /* GiftCardInfo.swift */; };
+		BF060C072BBE8562005C461E /* CuttingColoring.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C062BBE8562005C461E /* CuttingColoring.swift */; };
+		BF060C0D2BBE898F005C461E /* HairTypeWithButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C0C2BBE898F005C461E /* HairTypeWithButton.swift */; };
+		BF060C0F2BBE8B51005C461E /* HairTypeWithNote.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C0E2BBE8B51005C461E /* HairTypeWithNote.swift */; };
+		BF060C112BBE8CC0005C461E /* InstructionsMyPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C102BBE8CC0005C461E /* InstructionsMyPage.swift */; };
+		BF060C132BBE8EE9005C461E /* DetailOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C122BBE8EE9005C461E /* DetailOptions.swift */; };
+		BF060C172BBE9730005C461E /* BytStad.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF060C162BBE9730005C461E /* BytStad.swift */; };
+		BF6923E92BD1028C00DF5755 /* SignIn.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6923E82BD1028C00DF5755 /* SignIn.swift */; };
+		BF6923EB2BD102BC00DF5755 /* VerifyCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6923EA2BD102BC00DF5755 /* VerifyCode.swift */; };
+		BF6923ED2BD102E000DF5755 /* ConfirmMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6923EC2BD102E000DF5755 /* ConfirmMessage.swift */; };
+		BF6923EF2BD102FF00DF5755 /* TryAgain.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6923EE2BD102FF00DF5755 /* TryAgain.swift */; };
+		BF6923F12BD1033D00DF5755 /* CreateAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6923F02BD1033D00DF5755 /* CreateAccount.swift */; };
+		BF6923F32BD1036500DF5755 /* TermsOfUse.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6923F22BD1036500DF5755 /* TermsOfUse.swift */; };
+		BF6923F52BD1038400DF5755 /* VerifyAccountConfirmation.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6923F42BD1038400DF5755 /* VerifyAccountConfirmation.swift */; };
+		BF6923F72BD103A700DF5755 /* VerifyAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6923F62BD103A700DF5755 /* VerifyAccount.swift */; };
+		BF6923F92BD103C700DF5755 /* LoginScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6923F82BD103C700DF5755 /* LoginScreen.swift */; };
+		BF6923FB2BD103F100DF5755 /* LoginVerifyCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6923FA2BD103F100DF5755 /* LoginVerifyCode.swift */; };
+		BF6923FD2BD1041700DF5755 /* GiftCardCodePaymentInstructions.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6923FC2BD1041700DF5755 /* GiftCardCodePaymentInstructions.swift */; };
+		BF6923FF2BD1044400DF5755 /* GiftCardCodeInstructions.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6923FE2BD1044400DF5755 /* GiftCardCodeInstructions.swift */; };
+		BF6924012BD1046800DF5755 /* ProfileInfoWithChangePassword.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6924002BD1046800DF5755 /* ProfileInfoWithChangePassword.swift */; };
+		BF6924032BD1048D00DF5755 /* ProfileInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6924022BD1048D00DF5755 /* ProfileInfo.swift */; };
+		BF6924052BD10AEA00DF5755 /* LocalizeString.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6924042BD10AEA00DF5755 /* LocalizeString.swift */; };
+		BF6924072BD10DA300DF5755 /* LocalizedKeyVariables.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6924062BD10DA300DF5755 /* LocalizedKeyVariables.swift */; };
+		BF6924092BD11C8700DF5755 /* Images.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6924082BD11C8700DF5755 /* Images.swift */; };
+		BF69240B2BD1341D00DF5755 /* HorizontalLine.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF69240A2BD1341D00DF5755 /* HorizontalLine.swift */; };
 		BF6E311F2BCEC09F001F66F3 /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6E311E2BCEC09F001F66F3 /* Colors.swift */; };
 		BF6E31212BCEC0AB001F66F3 /* Text.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6E31202BCEC0AB001F66F3 /* Text.swift */; };
 		BF6E31232BCEC0D1001F66F3 /* Button.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6E31222BCEC0D1001F66F3 /* Button.swift */; };
 		BF6E31252BCEC0F0001F66F3 /* ExtText.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6E31242BCEC0F0001F66F3 /* ExtText.swift */; };
 		BF6E31272BCEC0FC001F66F3 /* TextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6E31262BCEC0FC001F66F3 /* TextField.swift */; };
 		BF6E312B2BCFE2A4001F66F3 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = BF6E312D2BCFE2A4001F66F3 /* Localizable.strings */; };
+		BFFC5D7B2BD8DD5C00409C7C /* ExtTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFFC5D7A2BD8DD5C00409C7C /* ExtTextField.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -72,12 +107,47 @@
 		BF060BD42BBD9C91005C461E /* Graphik-SuperItalic-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-SuperItalic-Trial.otf"; sourceTree = "<group>"; };
 		BF060BD52BBD9C91005C461E /* Graphik-Medium-Trial.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-Medium-Trial.otf"; sourceTree = "<group>"; };
 		BF060BE92BBD9F24005C461E /* BookingMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingMyPage.swift; sourceTree = "<group>"; };
+		BF060BEE2BBDA479005C461E /* HistoryBookingMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryBookingMyPage.swift; sourceTree = "<group>"; };
+		BF060BF02BBDA7AD005C461E /* ChatMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMyPage.swift; sourceTree = "<group>"; };
+		BF060BF22BBDA8DF005C461E /* PasswordMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordMyPage.swift; sourceTree = "<group>"; };
+		BF060BF42BBE752D005C461E /* ProfileMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileMyPage.swift; sourceTree = "<group>"; };
+		BF060BF62BBE7A84005C461E /* ValueCreditMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValueCreditMyPage.swift; sourceTree = "<group>"; };
+		BF060BF82BBE7C01005C461E /* MyCreditsMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCreditsMyPage.swift; sourceTree = "<group>"; };
+		BF060BFA2BBE7DC0005C461E /* MyCreditAddGiftCode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCreditAddGiftCode.swift; sourceTree = "<group>"; };
+		BF060BFC2BBE7F65005C461E /* CommentsMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommentsMyPage.swift; sourceTree = "<group>"; };
+		BF060BFE2BBE8079005C461E /* GiftCardMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GiftCardMyPage.swift; sourceTree = "<group>"; };
+		BF060C002BBE81B5005C461E /* GiftCardInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GiftCardInfo.swift; sourceTree = "<group>"; };
+		BF060C062BBE8562005C461E /* CuttingColoring.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CuttingColoring.swift; sourceTree = "<group>"; };
+		BF060C0C2BBE898F005C461E /* HairTypeWithButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HairTypeWithButton.swift; sourceTree = "<group>"; };
+		BF060C0E2BBE8B51005C461E /* HairTypeWithNote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HairTypeWithNote.swift; sourceTree = "<group>"; };
+		BF060C102BBE8CC0005C461E /* InstructionsMyPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstructionsMyPage.swift; sourceTree = "<group>"; };
+		BF060C122BBE8EE9005C461E /* DetailOptions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailOptions.swift; sourceTree = "<group>"; };
+		BF060C162BBE9730005C461E /* BytStad.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BytStad.swift; sourceTree = "<group>"; };
+		BF6923E82BD1028C00DF5755 /* SignIn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignIn.swift; sourceTree = "<group>"; };
+		BF6923EA2BD102BC00DF5755 /* VerifyCode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerifyCode.swift; sourceTree = "<group>"; };
+		BF6923EC2BD102E000DF5755 /* ConfirmMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfirmMessage.swift; sourceTree = "<group>"; };
+		BF6923EE2BD102FF00DF5755 /* TryAgain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TryAgain.swift; sourceTree = "<group>"; };
+		BF6923F02BD1033D00DF5755 /* CreateAccount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateAccount.swift; sourceTree = "<group>"; };
+		BF6923F22BD1036500DF5755 /* TermsOfUse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TermsOfUse.swift; sourceTree = "<group>"; };
+		BF6923F42BD1038400DF5755 /* VerifyAccountConfirmation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerifyAccountConfirmation.swift; sourceTree = "<group>"; };
+		BF6923F62BD103A700DF5755 /* VerifyAccount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerifyAccount.swift; sourceTree = "<group>"; };
+		BF6923F82BD103C700DF5755 /* LoginScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginScreen.swift; sourceTree = "<group>"; };
+		BF6923FA2BD103F100DF5755 /* LoginVerifyCode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginVerifyCode.swift; sourceTree = "<group>"; };
+		BF6923FC2BD1041700DF5755 /* GiftCardCodePaymentInstructions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GiftCardCodePaymentInstructions.swift; sourceTree = "<group>"; };
+		BF6923FE2BD1044400DF5755 /* GiftCardCodeInstructions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GiftCardCodeInstructions.swift; sourceTree = "<group>"; };
+		BF6924002BD1046800DF5755 /* ProfileInfoWithChangePassword.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileInfoWithChangePassword.swift; sourceTree = "<group>"; };
+		BF6924022BD1048D00DF5755 /* ProfileInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileInfo.swift; sourceTree = "<group>"; };
+		BF6924042BD10AEA00DF5755 /* LocalizeString.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalizeString.swift; sourceTree = "<group>"; };
+		BF6924062BD10DA300DF5755 /* LocalizedKeyVariables.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalizedKeyVariables.swift; sourceTree = "<group>"; };
+		BF6924082BD11C8700DF5755 /* Images.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Images.swift; sourceTree = "<group>"; };
+		BF69240A2BD1341D00DF5755 /* HorizontalLine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HorizontalLine.swift; sourceTree = "<group>"; };
 		BF6E311E2BCEC09F001F66F3 /* Colors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Colors.swift; sourceTree = "<group>"; };
 		BF6E31202BCEC0AB001F66F3 /* Text.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Text.swift; sourceTree = "<group>"; };
 		BF6E31222BCEC0D1001F66F3 /* Button.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Button.swift; sourceTree = "<group>"; };
 		BF6E31242BCEC0F0001F66F3 /* ExtText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtText.swift; sourceTree = "<group>"; };
 		BF6E31262BCEC0FC001F66F3 /* TextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextField.swift; sourceTree = "<group>"; };
 		BF6E312C2BCFE2A4001F66F3 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		BFFC5D7A2BD8DD5C00409C7C /* ExtTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtTextField.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -110,13 +180,13 @@
 		BF060BA82BBD9A86005C461E /* MarvelApplication */ = {
 			isa = PBXGroup;
 			children = (
+				BF6E312D2BCFE2A4001F66F3 /* Localizable.strings */,
 				BF6E31282BCFBFE5001F66F3 /* Extensions */,
 				BF6E31192BCEBFCC001F66F3 /* Customs */,
 				BF060BC22BBD9C5A005C461E /* Font Family */,
 				BF060BA92BBD9A86005C461E /* MarvelApplicationApp.swift */,
 				BF060BEB2BBDA08F005C461E /* Screens */,
 				BF060BC02BBD9BA8005C461E /* SampleData.swift */,
-				BF6E312D2BCFE2A4001F66F3 /* Localizable.strings */,
 				BF060BAD2BBD9A88005C461E /* Assets.xcassets */,
 				BF060BB72BBD9ACB005C461E /* Info.plist */,
 				BF060BAF2BBD9A88005C461E /* Preview Content */,
@@ -161,6 +231,36 @@
 			isa = PBXGroup;
 			children = (
 				BF060BE92BBD9F24005C461E /* BookingMyPage.swift */,
+				BF060BEE2BBDA479005C461E /* HistoryBookingMyPage.swift */,
+				BF060BF02BBDA7AD005C461E /* ChatMyPage.swift */,
+				BF060BF22BBDA8DF005C461E /* PasswordMyPage.swift */,
+				BF060BF42BBE752D005C461E /* ProfileMyPage.swift */,
+				BF060BF62BBE7A84005C461E /* ValueCreditMyPage.swift */,
+				BF060BF82BBE7C01005C461E /* MyCreditsMyPage.swift */,
+				BF060BFA2BBE7DC0005C461E /* MyCreditAddGiftCode.swift */,
+				BF060BFC2BBE7F65005C461E /* CommentsMyPage.swift */,
+				BF060BFE2BBE8079005C461E /* GiftCardMyPage.swift */,
+				BF060C002BBE81B5005C461E /* GiftCardInfo.swift */,
+				BF6923FE2BD1044400DF5755 /* GiftCardCodeInstructions.swift */,
+				BF6923FC2BD1041700DF5755 /* GiftCardCodePaymentInstructions.swift */,
+				BF060C062BBE8562005C461E /* CuttingColoring.swift */,
+				BF6924022BD1048D00DF5755 /* ProfileInfo.swift */,
+				BF6924002BD1046800DF5755 /* ProfileInfoWithChangePassword.swift */,
+				BF060C0C2BBE898F005C461E /* HairTypeWithButton.swift */,
+				BF060C0E2BBE8B51005C461E /* HairTypeWithNote.swift */,
+				BF060C102BBE8CC0005C461E /* InstructionsMyPage.swift */,
+				BF060C122BBE8EE9005C461E /* DetailOptions.swift */,
+				BF060C162BBE9730005C461E /* BytStad.swift */,
+				BF6923F02BD1033D00DF5755 /* CreateAccount.swift */,
+				BF6923F62BD103A700DF5755 /* VerifyAccount.swift */,
+				BF6923EE2BD102FF00DF5755 /* TryAgain.swift */,
+				BF6923F42BD1038400DF5755 /* VerifyAccountConfirmation.swift */,
+				BF6923EC2BD102E000DF5755 /* ConfirmMessage.swift */,
+				BF6923EA2BD102BC00DF5755 /* VerifyCode.swift */,
+				BF6923E82BD1028C00DF5755 /* SignIn.swift */,
+				BF6923FA2BD103F100DF5755 /* LoginVerifyCode.swift */,
+				BF6923F82BD103C700DF5755 /* LoginScreen.swift */,
+				BF6923F22BD1036500DF5755 /* TermsOfUse.swift */,
 			);
 			path = Screens;
 			sourceTree = "<group>";
@@ -175,6 +275,7 @@
 				BF060BBC2BBD9B7F005C461E /* BackgroundColor.swift */,
 				BF060BBA2BBD9B6A005C461E /* Fonts.swift */,
 				BF060BBE2BBD9B92005C461E /* TabbarView.swift */,
+				BF69240A2BD1341D00DF5755 /* HorizontalLine.swift */,
 			);
 			path = Customs;
 			sourceTree = "<group>";
@@ -184,6 +285,10 @@
 			children = (
 				BF6E31242BCEC0F0001F66F3 /* ExtText.swift */,
 				BF6E311E2BCEC09F001F66F3 /* Colors.swift */,
+				BF6924082BD11C8700DF5755 /* Images.swift */,
+				BF6924042BD10AEA00DF5755 /* LocalizeString.swift */,
+				BF6924062BD10DA300DF5755 /* LocalizedKeyVariables.swift */,
+				BFFC5D7A2BD8DD5C00409C7C /* ExtTextField.swift */,
 			);
 			path = Extensions;
 			sourceTree = "<group>";
@@ -277,18 +382,53 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BF060BFD2BBE7F65005C461E /* CommentsMyPage.swift in Sources */,
 				BF6E311F2BCEC09F001F66F3 /* Colors.swift in Sources */,
 				BF060BBF2BBD9B92005C461E /* TabbarView.swift in Sources */,
+				BF6923EB2BD102BC00DF5755 /* VerifyCode.swift in Sources */,
+				BF6923F32BD1036500DF5755 /* TermsOfUse.swift in Sources */,
+				BF6923FD2BD1041700DF5755 /* GiftCardCodePaymentInstructions.swift in Sources */,
+				BF060C0D2BBE898F005C461E /* HairTypeWithButton.swift in Sources */,
 				BF060BC12BBD9BA8005C461E /* SampleData.swift in Sources */,
+				BF060BF52BBE752D005C461E /* ProfileMyPage.swift in Sources */,
+				BF6923F12BD1033D00DF5755 /* CreateAccount.swift in Sources */,
+				BF060C172BBE9730005C461E /* BytStad.swift in Sources */,
+				BF6923EF2BD102FF00DF5755 /* TryAgain.swift in Sources */,
+				BF060C112BBE8CC0005C461E /* InstructionsMyPage.swift in Sources */,
+				BF6923FF2BD1044400DF5755 /* GiftCardCodeInstructions.swift in Sources */,
+				BF6923F72BD103A700DF5755 /* VerifyAccount.swift in Sources */,
+				BF060C072BBE8562005C461E /* CuttingColoring.swift in Sources */,
+				BF6923F52BD1038400DF5755 /* VerifyAccountConfirmation.swift in Sources */,
+				BF060BFB2BBE7DC0005C461E /* MyCreditAddGiftCode.swift in Sources */,
+				BF060BEF2BBDA479005C461E /* HistoryBookingMyPage.swift in Sources */,
+				BF6924012BD1046800DF5755 /* ProfileInfoWithChangePassword.swift in Sources */,
+				BF060C0F2BBE8B51005C461E /* HairTypeWithNote.swift in Sources */,
+				BF6924032BD1048D00DF5755 /* ProfileInfo.swift in Sources */,
+				BF6924092BD11C8700DF5755 /* Images.swift in Sources */,
 				BF6E31272BCEC0FC001F66F3 /* TextField.swift in Sources */,
 				BF060BEA2BBD9F24005C461E /* BookingMyPage.swift in Sources */,
 				BF6E31252BCEC0F0001F66F3 /* ExtText.swift in Sources */,
+				BF6923E92BD1028C00DF5755 /* SignIn.swift in Sources */,
 				BF060BBB2BBD9B6A005C461E /* Fonts.swift in Sources */,
+				BF6923FB2BD103F100DF5755 /* LoginVerifyCode.swift in Sources */,
 				BF6E31232BCEC0D1001F66F3 /* Button.swift in Sources */,
 				BF6E31212BCEC0AB001F66F3 /* Text.swift in Sources */,
+				BFFC5D7B2BD8DD5C00409C7C /* ExtTextField.swift in Sources */,
 				BF060BBD2BBD9B7F005C461E /* BackgroundColor.swift in Sources */,
+				BF6924072BD10DA300DF5755 /* LocalizedKeyVariables.swift in Sources */,
+				BF6923F92BD103C700DF5755 /* LoginScreen.swift in Sources */,
+				BF6924052BD10AEA00DF5755 /* LocalizeString.swift in Sources */,
+				BF060C132BBE8EE9005C461E /* DetailOptions.swift in Sources */,
+				BF060C012BBE81B5005C461E /* GiftCardInfo.swift in Sources */,
+				BF060BF72BBE7A84005C461E /* ValueCreditMyPage.swift in Sources */,
+				BF060BF32BBDA8DF005C461E /* PasswordMyPage.swift in Sources */,
 				BF060BB92BBD9B4E005C461E /* Header.swift in Sources */,
+				BF060BFF2BBE8079005C461E /* GiftCardMyPage.swift in Sources */,
+				BF060BF12BBDA7AD005C461E /* ChatMyPage.swift in Sources */,
 				BF060BAA2BBD9A86005C461E /* MarvelApplicationApp.swift in Sources */,
+				BF69240B2BD1341D00DF5755 /* HorizontalLine.swift in Sources */,
+				BF060BF92BBE7C01005C461E /* MyCreditsMyPage.swift in Sources */,
+				BF6923ED2BD102E000DF5755 /* ConfirmMessage.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

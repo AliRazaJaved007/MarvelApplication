@@ -38,4 +38,13 @@ extension Color {
     static var customTextFieldColor: Color {
         Color(red: 247/255, green: 247/255, blue: 247/255)
     }
+    static var customBGTopColor: Color {
+        Color(red: 146/255, green: 146/255, blue: 146/255)
+    }
+    static var customBGBottomColor: Color {
+        Color(red: 230/255, green: 230/255, blue: 230/255)
+    }
+    static var customChatTextBGColor: Color {
+        Color(red: 239/255, green: 247/255, blue: 245/255)
+    }
 }
