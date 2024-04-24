@@ -16,7 +16,7 @@ struct MyCreditsMyPage: View {
                 HeaderView()
                 Spacer().frame(height: 80)
                 Text(LocalizationKeys.myCredits.localized())
-                    .customText(fontName: .semibold, fontSize: 15, fontWeight: .semibold, leadingPadding: 25)
+                    .customText(fontName: .semibold, fontSize: 15, fontWeight: .semibold, leftPadding: 25)
                 Spacer().frame(height: 20)
                 MyCreditBodyView()
                 Spacer()
@@ -48,18 +48,17 @@ struct MyCreditBodyView: View {
         ForEach(data) { creditData in
             HStack(spacing: 20) {
                 Text(creditData.title)
-                    .customText(fontName: .light, fontSize: 16, fontWeight: .regular, leadingPadding: 25)
+                    .customText(fontName: .light, fontSize: 16, fontWeight: .regular, leftPadding: 25)
                     .foregroundColor(.customNormalGrayColor)
                 Spacer()
                 VStack(alignment: .leading){
                     Text(creditData.value)
-                        .customText(fontName: .light, fontSize: 16, fontWeight: .regular, leadingPadding: 25)
+                        .customText(fontName: .light, fontSize: 16, fontWeight: .regular, leftPadding: 25)
                         .foregroundColor(.customNormalGrayColor)
                 }
                 .frame(height: 65)
                 .padding(.trailing, 20)
             }
-            
             DullSeparator(opacity: Double(data.count - data.firstIndex(where: { $0.id == creditData.id })!) / Double(data.count))
         }
     }

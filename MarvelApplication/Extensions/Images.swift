@@ -7,26 +7,6 @@
 
 import SwiftUI
 
-//struct ImagesSybmol: View {
-//    let imageName: String
-//    let width: CGFloat
-//    let height: CGFloat
-//    let foregroundColor: Color?
-//
-//    init(systemName: String, width: CGFloat, height: CGFloat, foregroundColor: Color? = nil) {
-//        self.imageName = systemName
-//        self.width = width
-//        self.height = height
-//        self.foregroundColor = foregroundColor
-//    }
-//
-//    var body: some View {
-//        Image(systemName: imageName)
-//            .foregroundColor(foregroundColor ?? .black)
-//            .frame(width: width, height: height)
-//    }
-//}
-
 extension Image {
     func propIcons(width: CGFloat, height: CGFloat, foregroundColor: Color? = nil) -> some View {
         self

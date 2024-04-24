@@ -49,7 +49,7 @@ struct BodyListView: View {
             ForEach(title, id: \.self) {index in
                 HStack{
                     Text(index)
-                        .customText(fontName: .light, fontSize: 18, leadingPadding: 33)
+                        .customText(fontName: .light, fontSize: 18, leftPadding: 33)
                         .foregroundColor(.black)
                     if index == LocalizationKeys.saveAsDefault.localized() {
                         Spacer()

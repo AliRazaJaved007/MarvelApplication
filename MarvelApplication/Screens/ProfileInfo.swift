@@ -112,7 +112,7 @@ struct ChangePasswordView: View {
     var body: some View {
         HStack{
             Text(LocalizationKeys.changePassword.localized())
-                .customText(fontName: .medium, fontSize: 17, leadingPadding: 33)
+                .customText(fontName: .medium, fontSize: 17, leftPadding: 33)
                 .foregroundColor(.black)
             Spacer()
             Image(systemName: "chevron.forward")

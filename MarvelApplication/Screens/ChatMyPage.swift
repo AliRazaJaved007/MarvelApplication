@@ -47,7 +47,7 @@ struct MessageListView: View {
                 HStack( spacing: 15){
                     VStack(){
                         Text(LocalizationKeys.messageDate.localized())
-                            .customText(fontName: .thin, fontSize: 12, leadingPadding: 25)
+                            .customText(fontName: .thin, fontSize: 12, leftPadding: 25)
                             .foregroundColor(.customGrayColor)
                     }
                     .frame(maxHeight: .infinity, alignment: .top)

@@ -53,7 +53,7 @@ struct ListView: View {
                         Text(LocalizationKeys.salonName.localized())
                             .customText(fontName: .thin, fontSize: 15)
                             .foregroundColor(.customPinkColor)
-                            .lineLimit(1)
+                            //.lineLimit(1)
                         Spacer()
                         HStack {
                             Spacer()

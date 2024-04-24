@@ -16,7 +16,7 @@ struct ValueCreditMyPage: View {
                 HeaderView()
                 Spacer().frame(height: 100)
                 Text(LocalizationKeys.valueCreditTitle.localized())
-                    .customText(fontName: .semibold, fontSize: 15, fontWeight: .semibold, leadingPadding: 20)
+                    .customText(fontName: .semibold, fontSize: 15, fontWeight: .semibold, leftPadding: 20)
                 Spacer().frame(height: 40)
                 BodyView(amount: LocalizationKeys.recommendedFriend.localized(), from: LocalizationKeys.email.localized())
                 Spacer()

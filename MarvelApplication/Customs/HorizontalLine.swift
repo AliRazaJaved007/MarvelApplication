@@ -19,4 +19,3 @@ struct HorizontalLine: View {
     }
 }
 
-   // .fill(color ?? Color.gray)

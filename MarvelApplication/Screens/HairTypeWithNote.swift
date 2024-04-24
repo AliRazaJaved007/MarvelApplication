@@ -20,7 +20,7 @@ struct HairTypeWithNote: View {
                 Spacer()
                 HStack{
                     Text(LocalizationKeys.importantNote.localized())
-                        .customText(fontName: .light , fontSize: 16, leadingPadding: 25)
+                        .customText(fontName: .light , fontSize: 16, leftPadding: 25)
                         .foregroundColor(.customPinkColor)
                     Spacer()
                     Image(systemName: "chevron.forward")

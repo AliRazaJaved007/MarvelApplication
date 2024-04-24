@@ -116,7 +116,7 @@ struct HairTypeView: View {
     var body: some View {
         VStack(alignment: .leading){
             Text(LocalizationKeys.hairType.localized())
-                .customText(fontName: .semibold, fontSize: 15, fontWeight: .medium, leadingPadding: 25)
+                .customText(fontName: .semibold, fontSize: 15, fontWeight: .medium, leftPadding: 25)
             Spacer().frame(height: 20)
             Divider()
             Spacer().frame(height: 35)

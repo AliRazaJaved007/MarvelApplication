@@ -15,7 +15,7 @@ struct LoginScreen: View {
             VStack{
                 NavBarView(title: LocalizationKeys.loginIn.localized())
                 Spacer()
-                SevenFourTextFieldView( place: data, count: 2)
+                TextFieldBodyView( place: data, count: 2)
                 HStack{
                     Spacer()
                     Text( LocalizationKeys.forgetPassword.localized() + "?")

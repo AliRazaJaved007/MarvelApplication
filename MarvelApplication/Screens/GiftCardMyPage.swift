@@ -15,7 +15,7 @@ struct GiftCardMyPage: View {
                 HeaderView()
                 Spacer().frame(height: 100)
                 Text(LocalizationKeys.giftCard.localized())
-                    .customText(fontName: .semibold, fontSize: 15, fontWeight: .medium, leadingPadding: 20)
+                    .customText(fontName: .semibold, fontSize: 15, fontWeight: .medium, leftPadding: 20)
                     .foregroundColor(.customPinkColor)
                 Spacer().frame(height: 40)
                 BodyView(amount: LocalizationKeys.amount.localized(), from: LocalizationKeys.from.localized())

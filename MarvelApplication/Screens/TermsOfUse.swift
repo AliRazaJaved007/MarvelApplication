@@ -17,9 +17,7 @@ struct TermsOfUse: View {
                 VStack{
                     VStack{
                         TitleTextView(title: LocalizationKeys.useOfTermTitle.localized())
-                        Rectangle()
-                            .frame(width: 95, height: 2)
-                            .foregroundColor(.gray)
+                        HorizontalLine(height: 2, width: 95)
                     }
                     .padding(.horizontal, 100)
                     TextDataView(data: data, align: .center)

@@ -15,15 +15,15 @@ struct PasswordMyPage: View {
             Spacer().frame(height: 140)
             VStack(alignment: .leading, spacing: 20){
                 Text(LocalizationKeys.oldPassword.localized())
-                    .customText(fontName: .extralight , fontSize: 23, leadingPadding: 30)
+                    .customText(fontName: .extralight , fontSize: 23, leftPadding: 30)
                     .foregroundColor(.customGrayColor)
                 HorizontalLine(height: 2)
                 Text(LocalizationKeys.newPassword.localized())
-                    .customText(fontName: .extralight , fontSize: 23, leadingPadding: 30)
+                    .customText(fontName: .extralight , fontSize: 23, leftPadding: 30)
                     .foregroundColor(.customGrayColor)
                 HorizontalLine(height: 2)
                 Text(LocalizationKeys.repeatNewPassword.localized())
-                    .customText(fontName: .extralight , fontSize: 23, leadingPadding: 30)
+                    .customText(fontName: .extralight , fontSize: 23, leftPadding: 30)
                     .foregroundColor(.customGrayColor)
                 HorizontalLine(height: 2)
             }

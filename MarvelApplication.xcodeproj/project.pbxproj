@@ -74,6 +74,7 @@
 		BF6E31252BCEC0F0001F66F3 /* ExtText.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6E31242BCEC0F0001F66F3 /* ExtText.swift */; };
 		BF6E31272BCEC0FC001F66F3 /* TextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6E31262BCEC0FC001F66F3 /* TextField.swift */; };
 		BF6E312B2BCFE2A4001F66F3 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = BF6E312D2BCFE2A4001F66F3 /* Localizable.strings */; };
+		BFFC5D7B2BD8DD5C00409C7C /* ExtTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFFC5D7A2BD8DD5C00409C7C /* ExtTextField.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -146,6 +147,7 @@
 		BF6E31242BCEC0F0001F66F3 /* ExtText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtText.swift; sourceTree = "<group>"; };
 		BF6E31262BCEC0FC001F66F3 /* TextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextField.swift; sourceTree = "<group>"; };
 		BF6E312C2BCFE2A4001F66F3 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		BFFC5D7A2BD8DD5C00409C7C /* ExtTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtTextField.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -286,6 +288,7 @@
 				BF6924082BD11C8700DF5755 /* Images.swift */,
 				BF6924042BD10AEA00DF5755 /* LocalizeString.swift */,
 				BF6924062BD10DA300DF5755 /* LocalizedKeyVariables.swift */,
+				BFFC5D7A2BD8DD5C00409C7C /* ExtTextField.swift */,
 			);
 			path = Extensions;
 			sourceTree = "<group>";
@@ -410,6 +413,7 @@
 				BF6923FB2BD103F100DF5755 /* LoginVerifyCode.swift in Sources */,
 				BF6E31232BCEC0D1001F66F3 /* Button.swift in Sources */,
 				BF6E31212BCEC0AB001F66F3 /* Text.swift in Sources */,
+				BFFC5D7B2BD8DD5C00409C7C /* ExtTextField.swift in Sources */,
 				BF060BBD2BBD9B7F005C461E /* BackgroundColor.swift in Sources */,
 				BF6924072BD10DA300DF5755 /* LocalizedKeyVariables.swift in Sources */,
 				BF6923F92BD103C700DF5755 /* LoginScreen.swift in Sources */,

@@ -19,7 +19,7 @@ struct CreateAccount: View {
                 VStack{
                     NameTextFieldView()
                     HorizontalLine(height: 2)
-                    SevenFourTextFieldView(place: data, count: 4)
+                    TextFieldBodyView(place: data, count: 4)
                     Spacer().frame(maxHeight: 70)
                     CheckmarkBodyView()
                     Spacer().frame(maxHeight: 50)
@@ -41,7 +41,7 @@ struct CreateAccount_Previews: PreviewProvider {
     }
 }
 
-struct SevenFourTextFieldView: View {
+struct TextFieldBodyView: View {
     @State private var placeInput = ""
     let place: [String]
     let count: Int

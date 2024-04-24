@@ -27,11 +27,11 @@ struct ButtonView: View {
 struct BottomButtonsView: View {
     var body: some View {
         HStack(){
-            ThreeButtons(buttonName: "ABOUT ME", onClick: {})
+            bottomTabs(buttonName: "ABOUT ME", onClick: {})
             Spacer()
-            ThreeButtons(buttonName: "VALUE CREDITS", onClick: {})
+            bottomTabs(buttonName: "VALUE CREDITS", onClick: {})
             Spacer()
-            ThreeButtons(buttonName: "GIFT CARDS", onClick: {})
+            bottomTabs(buttonName: "GIFT CARDS", onClick: {})
         }
         .padding(.horizontal, 20)
         .frame(height: 45)
@@ -39,7 +39,7 @@ struct BottomButtonsView: View {
     }
 }
 
-struct ThreeButtons: View {
+struct bottomTabs: View {
     var buttonName: String
     var onClick: () -> Void
 

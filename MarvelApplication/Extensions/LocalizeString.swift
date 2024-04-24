@@ -13,5 +13,3 @@ extension String {
     }
 }
 
-//NavBarView(title: LocalizationKeys.myPages.localized())
-

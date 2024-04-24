@@ -9,7 +9,7 @@ import SwiftUI
 
 struct LocalizationKeys {
     
-    // MARK: - Hearder
+    // MARK: - Header
     static let myPages = "MY_PAGES"
     
     // MARK: - HistoryBookingMyPage

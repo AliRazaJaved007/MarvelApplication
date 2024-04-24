@@ -47,20 +47,3 @@ struct SignIn_Previews: PreviewProvider {
         SignIn()
     }
 }
-
-extension TextField where Label == Text {
-    func customTextFieldStyle() -> some View {
-        self.textFieldStyle(CustomTextField())
-    }
-}
-
-struct CustomTextField: TextFieldStyle {
-    func _body(configuration: TextField<_Label>) -> some View {
-        configuration
-            .font(.custom("GraphikTrial-Regular", size: 24))
-            .cornerRadius(8)
-            .padding()
-            .frame(height: 50)
-            .background(Color.customTextFieldColor)
-    }
-}

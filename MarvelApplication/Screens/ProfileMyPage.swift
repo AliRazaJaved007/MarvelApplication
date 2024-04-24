@@ -17,7 +17,7 @@ struct ProfileMyPage: View {
                 Spacer().frame(height: 20)
                 imageView()
                 Spacer().frame(height: 10)
-                WholeBodyView()
+                ProfileBodyView()
                 Spacer()
             }
         }
@@ -45,7 +45,7 @@ struct imageView: View {
     }
 }
 
-struct UpperRowView: View {
+struct TopDataView: View {
     let title: String
     
     var body: some View {
@@ -55,7 +55,7 @@ struct UpperRowView: View {
         }
     }
 }
-struct BottomRowView: View {
+struct BottomDataView: View {
     let title: String
     let imageName: String
     let isAboutMe: Bool
@@ -90,7 +90,7 @@ struct DullSeparator: View {
     }
 }
 
-struct WholeBodyView: View {
+struct ProfileBodyView: View {
     let titles = [LocalizationKeys.firstNameCapital.localized(),
                   LocalizationKeys.surname.localized(),
                   LocalizationKeys.mobileNo.localized(),
@@ -104,7 +104,7 @@ struct WholeBodyView: View {
     var body: some View {
         VStack(alignment: .leading) {
             ForEach(titles.indices, id: \.self) { index in
-                UpperRowView(title: titles[index])
+                TopDataView(title: titles[index])
                 DullSeparator(opacity: Double(count - index) / Double(count))
             }
             ZStack{
@@ -130,9 +130,9 @@ struct WholeBodyView: View {
             ForEach(data.indices, id: \.self) { index in
                 let item = data[index]
                 if item.0 == LocalizationKeys.aboutMe.localized() {
-                    BottomRowView(title: item.0, imageName: item.1, isAboutMe: true)
+                    BottomDataView(title: item.0, imageName: item.1, isAboutMe: true)
                 } else {
-                    BottomRowView(title: item.0, imageName: item.1, isAboutMe: false)
+                    BottomDataView(title: item.0, imageName: item.1, isAboutMe: false)
                 }
                 let dataOpacity = initialOpacity * Double(totalData - index) / Double(totalData)
                 DullSeparator(opacity: dataOpacity)
@@ -143,7 +143,7 @@ struct WholeBodyView: View {
 
 extension Text {
     var customTextProperties: some View {
-        self.customText(fontName: .light, fontSize: 16, fontWeight: .regular, leadingPadding: 33)
+        self.customText(fontName: .light, fontSize: 16, fontWeight: .regular, leftPadding: 33)
             .foregroundColor(.customNormalGrayColor)
             .frame(height: 40)
     }

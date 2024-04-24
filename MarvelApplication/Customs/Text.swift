@@ -14,8 +14,8 @@ struct CustomText: ViewModifier {
     let lineSpacing: CGFloat
     let kerning: CGFloat
     let fontWeight: Font.Weight
-    let leadingPadding: CGFloat?
-    let trailingPadding: CGFloat?
+    let leftPadding: CGFloat?
+    let rightPadding: CGFloat?
 
     func body(content: Content) -> some View {
         content
@@ -24,7 +24,7 @@ struct CustomText: ViewModifier {
             .lineSpacing(lineSpacing)
             .kerning(kerning)
             .fontWeight(fontWeight)
-            .padding(.leading, leadingPadding)
-            .padding(.trailing, trailingPadding)
+            .padding(.leading, leftPadding)
+            .padding(.trailing, rightPadding)
     }
 }
