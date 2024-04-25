@@ -23,6 +23,7 @@ struct GiftCardMyPage: View {
                 BottomButtonsView()
             }
         }
+        .navigationBarHidden(true)
         CustomTabbarView()
     }
 }

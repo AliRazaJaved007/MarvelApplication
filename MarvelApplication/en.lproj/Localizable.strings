@@ -171,13 +171,13 @@
 "SEND_NEW_CODE_BUTTON" = "SEND NEW CODE";
 
 // MARK: - TryAgain
-"CONFIRMATION_MESSAGE" = "A confirmation message has been sent to your email address. Please follow the instructions to verify your account!";
+"CONFIRMATION_MESSAGE" = "A CONFIRMATION MESSAGE HAS BEEN SENT TO YOUR EMAIL ADDRESS. PLEASE FOLLOW THE INSTRUCTIONS TO VERIFY YOUR ACCOUNT!";
 "TRY_AGAIN_BUTTON" = "Try Again";
 
 // MARK: - VerifyAccountConfirmation
 "EMAIL_VERIFIED_MESSAGE" = "Your Email Verified Message";
 "WELCOME_MESSAGE" = "Your Welcome Message";
-"TAKE_ME_TO_BOOKING_BUTTON" = "Your Take Me To Booking Button";
+"TAKE_ME_TO_BOOKING_BUTTON" = "TAKE ME TO THE BOOKING!";
 
 // MARK: - ConfirmMessage
 "MOILE_NUMER_CONFIRMATION" = "YOUR MOBILE NUMBER IS NOW\nCONFIRMED!";

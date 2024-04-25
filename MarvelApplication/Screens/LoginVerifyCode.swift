@@ -33,14 +33,19 @@ struct LoginVerifyCode: View {
                     }
                     .padding(.horizontal, 30)
                     Spacer()
-                    ButtonView(buttonName: LocalizationKeys.signIn.localized(), color: .black){
+                    NavigationLink(destination: TermsOfUse()){
+                        ButtonView(buttonName: LocalizationKeys.signIn.localized(), color: .black){
+                        }
                     }
-                    ButtonView(buttonName: LocalizationKeys.createAccount.localized(), color: .black){
+                    NavigationLink(destination: CreateAccount()){
+                        ButtonView(buttonName: LocalizationKeys.createAccount.localized(), color: .black){
+                        }
                     }
                 }
                 .padding(.horizontal, 33)
                 Spacer().frame(height: 35)
             }
+            .navigationBarHidden(true)
         }
     }
 }

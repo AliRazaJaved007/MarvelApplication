@@ -24,6 +24,7 @@ struct InstructionsMyPage: View {
                 BottomButtonsView()
             }
         }
+        .navigationBarHidden(true)
         CustomTabbarView()
     }
 }

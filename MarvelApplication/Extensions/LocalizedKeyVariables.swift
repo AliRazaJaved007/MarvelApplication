@@ -12,6 +12,23 @@ struct LocalizationKeys {
     // MARK: - Header
     static let myPages = "MY_PAGES"
     
+    // MARK: - BookingMyPage
+    static let acrylicNailsTitle = "ACRYLIC_NAILS_WITH_WHITE_TIPS"
+    static let acrylicNailsSutitle = "FIVE_FIVE_NAILS"
+    static let acrylicNailsCode = "ADDRESS_CODE"
+    static let acrylicNailsAddress = "ADDRESS"
+    static let bookAgain = "BOOK_AGAIN"
+    static let start = "START"
+    static let reservation = "RESERVATION"
+    static let costOfBooking = "COST_OF_BOOKING"
+    static let paymentMethods = "PAYMENT_METHODS"
+    static let app = "BA_APP"
+    static let sek500 = "SEK_550"
+    static let paymentCash = "CASH_PAYMENT"
+    static let practitioner = "PRACTITIONER"
+    static let clear = "CLEAR"
+    
+    
     // MARK: - HistoryBookingMyPage
     static let Placeholder = "PLACEHOLDER"
     static let salonName = "SALON_NAME"

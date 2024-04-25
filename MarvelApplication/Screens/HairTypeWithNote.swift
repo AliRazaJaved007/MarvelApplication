@@ -23,13 +23,17 @@ struct HairTypeWithNote: View {
                         .customText(fontName: .light , fontSize: 16, leftPadding: 25)
                         .foregroundColor(.customPinkColor)
                     Spacer()
-                    Image(systemName: "chevron.forward")
-                        .padding(.trailing, 50)
+                    NavigationLink(destination: InstructionsMyPage()) {
+                        Image(systemName: "chevron.forward")
+                            .foregroundColor(.black)
+                            .padding(.trailing, 50)
+                    }
                 }
                 Spacer()
                 BottomButtonsView()
             }
         }
+        .navigationBarHidden(true)
         CustomTabbarView()
     }
 }

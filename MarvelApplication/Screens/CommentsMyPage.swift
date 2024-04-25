@@ -37,6 +37,7 @@ struct CommentsMyPage: View {
                 Spacer()
             }
         }
+        .navigationBarHidden(true)
         CustomTabbarView()
     }
 }

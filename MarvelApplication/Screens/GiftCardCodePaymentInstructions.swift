@@ -18,11 +18,15 @@ struct GiftCardCodePaymentInstructions: View {
                 myGiftCardBodyView()
                 Divider()
                 Spacer().frame(height: 50)
+                NavigationLink(destination: GiftCardInfo()){
+                    CrossButtonView()
+                }
                 TextDataView(data: data, align: .center)
                 Spacer()
                 BottomButtonsView()
             }
         }
+        .navigationBarHidden(true)
         CustomTabbarView()
     }
 }

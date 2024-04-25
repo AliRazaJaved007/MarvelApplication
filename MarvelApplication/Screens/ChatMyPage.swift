@@ -9,15 +9,18 @@ import SwiftUI
 
 struct ChatMyPage: View {
     var body: some View {
-        VStack{
-            NavBarView(title: LocalizationKeys.myPages.localized())
-            HeaderView()
-            Spacer().frame(height: 20)
-            MessageListView()
-            Spacer()
-            MessageSendView()
-            Spacer()
+        ZStack {
+            VStack{
+                NavBarView(title: LocalizationKeys.myPages.localized())
+                HeaderView()
+                Spacer().frame(height: 20)
+                MessageListView()
+                Spacer()
+                MessageSendView()
+                Spacer()
+            }
         }
+        .navigationBarHidden(true)
         CustomTabbarView()
     }
 }

@@ -8,28 +8,36 @@
 import SwiftUI
 
 struct BookingMyPage: View {
+    @State private var title = LocalizationKeys.acrylicNailsTitle.localized()
+    @State private var subTitle = LocalizationKeys.acrylicNailsSutitle.localized()
+    @State private var code = LocalizationKeys.acrylicNailsCode.localized()
+    @State private var address = LocalizationKeys.acrylicNailsAddress.localized()
+    
     var body: some View {
+        NavigationStack{
             VStack {
-                Spacer().frame(height: 20)
-                NavBarView(title: NSLocalizedString("MY_PAGES", comment: ""))
+                NavBarView(title: LocalizationKeys.myPages.localized())
                 HeaderView()
                 Spacer().frame(height: 50)
                 MiddleBodyView(
-                    title: NSLocalizedString("ACRYLIC_NAILS_WITH_WHITE_TIPS", comment: ""),
-                    subTitle: NSLocalizedString("FIVE_FIVE_NAILS", comment: ""),
-                    code: NSLocalizedString("ADDRESS_CODE", comment: ""),
-                    address: NSLocalizedString("ADDRESS", comment: "")
+                    title: title,
+                    subTitle: subTitle,
+                    code: code,
+                    address: address
                 )
                 Spacer().frame(height: 50)
                 BottomBodyView()
                 Spacer().frame(minHeight: 60, maxHeight: 100)
-                Button(NSLocalizedString("BOOK_AGAIN", comment: "")) {
+                NavigationLink(destination: HistoryBookingMyPage()) {
+                    Button(LocalizationKeys.bookAgain.localized()) {
+                    }
+                    .font(BookAgainButton.font)
+                    .foregroundColor(.black)
                 }
-                .font(BookAgainButton.font)
-                .foregroundColor(.black)
                 Spacer()
             }
         }
+    }
 }
 
 struct BookingMyPage_Previews: PreviewProvider {
@@ -74,7 +82,7 @@ struct BottomBodyView: View {
     var body: some View {
         HStack {
             VStack(alignment: .leading, spacing: 20) {
-                Text(NSLocalizedString("START", comment: ""))
+                Text(LocalizationKeys.start.localized())
                     .customText(fontName: .light, fontSize: 14)
                     .foregroundColor(.customGrayColor)
                 VStack(alignment: .leading) {
@@ -85,25 +93,25 @@ struct BottomBodyView: View {
                         .customText(fontName: .bold, fontSize: 16, fontWeight: .medium)
                         .foregroundColor(.customLightGrayColor)
                 }
-                Text(NSLocalizedString("RESERVATION", comment: ""))
+                Text(LocalizationKeys.reservation.localized())
                     .customText(fontName: .light, fontSize: 14, alignment: .leading)
                     .foregroundColor(.customLightGrayColor)
-                Text(NSLocalizedString("COST_OF_BOOKING", comment: ""))
+                Text(LocalizationKeys.costOfBooking.localized())
                     .customText(fontName: .light, fontSize: 14, alignment: .leading)
                     .foregroundColor(.customLightGrayColor)
-                Text(NSLocalizedString("PAYMENT_METHODS", comment: ""))
+                Text(LocalizationKeys.paymentMethods.localized())
                     .customText(fontName: .light, fontSize: 14, alignment: .leading)
                     .foregroundColor(.customLightGrayColor)
                 Text("+46 8 4114711")
                     .customText(fontName: .bold, fontSize: 16, fontWeight: .medium)
                     .foregroundColor(.customDarkGrayColor)
-                Text(NSLocalizedString("PRACTITIONER", comment: ""))
+                Text(LocalizationKeys.practitioner.localized())
                     .customText(fontName: .light, fontSize: 14, alignment: .leading)
                     .foregroundColor(.customLightGrayColor)
             }
             Spacer()
             VStack(alignment: .leading, spacing: 18) {
-                Text(NSLocalizedString("CLEAR", comment: ""))
+                Text(LocalizationKeys.clear.localized())
                     .customText(fontName: .light, fontSize: 14, alignment: .leading)
                     .foregroundColor(.customGrayColor)
                 VStack(alignment: .leading) {
@@ -114,13 +122,13 @@ struct BottomBodyView: View {
                         .customText(fontName: .bold, fontSize: 16, fontWeight: .medium)
                         .foregroundColor(.customLightGrayColor)
                 }
-                Text(NSLocalizedString("BA_APP", comment: ""))
+                Text(LocalizationKeys.app.localized())
                     .customText(fontName: .light, fontSize: 14, alignment: .leading)
                     .foregroundColor(.customLightGrayColor)
-                Text(NSLocalizedString("SEK_550", comment: ""))
+                Text(LocalizationKeys.sek500.localized())
                     .customText(fontName: .light, fontSize: 14, alignment: .leading)
                     .foregroundColor(.customLightGrayColor)
-                Text(NSLocalizedString("CASH_PAYMENT", comment: ""))
+                Text(LocalizationKeys.paymentCash.localized())
                     .customText(fontName: .bold, fontSize: 16, fontWeight: .medium)
                     .foregroundColor(.customLightGrayColor)
                 HStack(spacing: 20) {

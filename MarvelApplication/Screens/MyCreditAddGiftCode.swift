@@ -34,11 +34,14 @@ struct MyCreditAddGiftCode: View {
                         .propTextFieldCode()
                     Spacer().frame(height: 16)
                 }
-                ButtonView(buttonName: LocalizationKeys.saveButton.localized(), color: .black){
+                NavigationLink(destination: MyCreditsMyPage()){
+                    ButtonView(buttonName: LocalizationKeys.saveButton.localized(), color: .black){
+                    }
+                    .padding(.leading, 30)
                 }
-                .padding(.leading, 30)
                 Spacer()
             }
+            .navigationBarHidden(true)
         }
     }
 }

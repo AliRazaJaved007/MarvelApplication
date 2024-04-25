@@ -9,14 +9,16 @@ import SwiftUI
 
 struct HistoryBookingMyPage: View {
     var body: some View {
-        VStack{
-            Spacer().frame(height: 20)
-            NavBarView(title: LocalizationKeys.myPages.localized())
-            HeaderView()
-            Spacer().frame(height: 30)
-            ListView()
+        ZStack {
+            VStack{
+                NavBarView(title: LocalizationKeys.myPages.localized())
+                HeaderView()
+                Spacer().frame(height: 30)
+                ListView()
+            }
+            .padding(.all, -10)
         }
-        .padding(.all, -10)
+        .navigationBarHidden(true)
         CustomTabbarView()
     }
 }

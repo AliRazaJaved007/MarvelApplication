@@ -29,6 +29,7 @@ struct GiftCardInfo: View {
                 Spacer().frame(height: 10)
             }
         }
+        .navigationBarHidden(true)
         CustomTabbarView()
     }
 }

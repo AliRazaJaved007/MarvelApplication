@@ -30,14 +30,19 @@ struct SignIn: View {
                     }
                     .padding(.horizontal, 15)
                     Spacer()
-                    ButtonView(buttonName: LocalizationKeys.forgetPassword.localized(), color: .black){
+                    NavigationLink(destination: VerifyAccount()){
+                        ButtonView(buttonName: LocalizationKeys.forgetPassword.localized(), color: .black){
+                        }
                     }
-                    ButtonView(buttonName: LocalizationKeys.signIn.localized(), color: .customNormalGrayColor){
+                    NavigationLink(destination: VerifyAccountConfirmation()){
+                        ButtonView(buttonName: LocalizationKeys.signIn.localized(), color: .customNormalGrayColor){
+                        }
                     }
                 }
                 .padding(.horizontal, 33)
                 Spacer().frame(height: 20)
             }
+            .navigationBarHidden(true)
         }
     }
 }

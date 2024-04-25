@@ -18,20 +18,26 @@ struct ButtonView: View {
             .foregroundColor(.white)
             .frame(width: 330, height: 70)
             .background(color)
-            .onTapGesture {
-                onClick()
-            }
+//            .onTapGesture {
+//                onClick()
+//            }
     }
 }
 
 struct BottomButtonsView: View {
     var body: some View {
         HStack(){
-            bottomTabs(buttonName: "ABOUT ME", onClick: {})
+            NavigationLink(destination: ProfileInfoWithChangePassword()){
+                bottomTabs(buttonName: "ABOUT ME", onClick: {})
+            }
             Spacer()
-            bottomTabs(buttonName: "VALUE CREDITS", onClick: {})
+            NavigationLink(destination: MyCreditAddGiftCode()){
+                bottomTabs(buttonName: "VALUE CREDITS", onClick: {})
+            }
             Spacer()
-            bottomTabs(buttonName: "GIFT CARDS", onClick: {})
+            NavigationLink(destination: GiftCardCodeInstructions()){
+                bottomTabs(buttonName: "GIFT CARDS", onClick: {})
+            }
         }
         .padding(.horizontal, 20)
         .frame(height: 45)
@@ -47,8 +53,5 @@ struct bottomTabs: View {
         Text(buttonName)
             .customText(fontName: .light, fontSize: 13, fontWeight: .regular)
             .foregroundColor(.customDarkGrayColor)
-            .onTapGesture {
-                onClick()
-            }
     }
 }

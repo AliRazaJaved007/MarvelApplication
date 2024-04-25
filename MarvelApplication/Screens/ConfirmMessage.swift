@@ -18,12 +18,15 @@ struct ConfirmMessage: View {
                         .customText(fontName: .thin , fontSize: 14, alignment: .center)
                         .foregroundColor(.customGrayTextColor)
                     Spacer()
-                    ButtonView(buttonName: LocalizationKeys.okButton.localized(), color: .black){
+                    NavigationLink(destination: SignIn()){
+                        ButtonView(buttonName: LocalizationKeys.okButton.localized(), color: .black){
+                        }
                     }
                 }
                 .padding(.horizontal, 33)
                 Spacer().frame(height: 20)
             }
+            .navigationBarHidden(true)
         }
     }
 }

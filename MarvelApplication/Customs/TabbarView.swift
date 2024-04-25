@@ -10,13 +10,22 @@ struct CustomTabbarView: View {
     var body: some View {
         HStack {
             Spacer()
-            TabBarItem(imageName: "house", text: "Home")
+            NavigationLink(destination: CuttingColoring()) {
+                TabBarItem(imageName: "house", text: "Home")
+            }
             Spacer()
-            TabBarItem(imageName: "heart", text: "Favorites")
+            NavigationLink(destination: DetailOptions()) {
+                TabBarItem(imageName: "heart", text: "Favorites")
+            }
             Spacer()
-            TabBarItem(imageName: "mouth", text: "Offers")
+            NavigationLink(destination: GiftCardInfo()) {
+                TabBarItem(imageName: "mouth", text: "Offers")
+            }
             Spacer()
-            TabBarItem(imageName: "magnifyingglass", text: "Search")
+            NavigationLink(destination: HairTypeWithButton()) {
+                TabBarItem(imageName: "magnifyingglass", text: "Search")
+            }
+            
             Spacer()
         }
         .background(Color.white)

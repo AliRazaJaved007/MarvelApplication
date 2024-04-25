@@ -23,6 +23,7 @@ struct BytStad: View {
                 BodyListView(title: title, spacing: 50)
                 Spacer()
             }
+            .navigationBarHidden(true)
         }
     }
 }

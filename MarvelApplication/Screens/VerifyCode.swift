@@ -18,14 +18,20 @@ struct VerifyCode: View {
                         .customText(fontName: .thin , fontSize: 14, alignment: .center)
                         .foregroundColor(.customGrayTextColor)
                     Spacer()
-                    ButtonView(buttonName: LocalizationKeys.verifyNumberButton.localized(), color: .black) {
+                    NavigationLink(destination: ConfirmMessage()){
+                        ButtonView(buttonName: LocalizationKeys.verifyNumberButton.localized(), color: .black) {
+                        }
                     }
-                    ButtonView(buttonName: LocalizationKeys.sendNewCodeButton.localized(), color: .customNormalGrayColor) {
+                    NavigationLink(destination: VerifyCode()){
+                        ButtonView(buttonName: LocalizationKeys.sendNewCodeButton.localized(), color: .customNormalGrayColor) {
+                        }
                     }
+                    
                 }
                 .padding(.horizontal, 33)
                 Spacer().frame(height: 20)
             }
+            .navigationBarHidden(true)
         }
     }
 }

@@ -30,6 +30,7 @@ struct CuttingColoring: View {
             Spacer().frame(height: 100)
             Spacer()
         }
+        .navigationBarHidden(true)
     }
 }
 
