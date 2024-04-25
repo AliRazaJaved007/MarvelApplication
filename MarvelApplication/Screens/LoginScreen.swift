@@ -11,26 +11,33 @@ struct LoginScreen: View {
     public var data = [LocalizationKeys.emailCapital.localized(),
                        LocalizationKeys.password.localized()]
     var body: some View {
-        ZStack{
-            VStack{
-                NavBarView(title: LocalizationKeys.loginIn.localized())
-                Spacer()
-                TextFieldBodyView( place: data, count: 2)
-                HStack{
+        NavigationStack{
+            ZStack{
+                VStack{
+                    Text("LOGIN")
+                        .font(.custom("GraphikTrial-Semibold", size: 18))
+                    //NavBarView(title: LocalizationKeys.loginIn.localized())
                     Spacer()
-                    Text( LocalizationKeys.forgetPassword.localized() + "?")
-                        .customText(fontName: .thin, fontSize: 16, alignment: .trailing)
-                        .foregroundColor(.customGrayColor)
+                    TextFieldBodyView( place: data, count: 2)
+                    HStack{
+                        Spacer()
+                        Text( LocalizationKeys.forgetPassword.localized() + "?")
+                            .customText(fontName: .thin, fontSize: 16, alignment: .trailing)
+                            .foregroundColor(.customGrayColor)
+                    }
+                    Spacer()
+                    NavigationLink(destination: LoginVerifyCode()){
+                        ButtonView(buttonName: LocalizationKeys.signIn.localized(), color: .black){
+                        }
+                    }
+                    NavigationLink(destination: CreateAccount()){
+                        ButtonView(buttonName: LocalizationKeys.createAccount.localized(), color: .black){
+                        }
+                    }
+                    Spacer().frame(height: 35)
                 }
-                Spacer()
-                ButtonView(buttonName: LocalizationKeys.signIn.localized(), color: .black){
-                }
-                ButtonView(buttonName: LocalizationKeys.createAccount.localized(), color: .black){
-                }
-                Spacer().frame(height: 35)
+                .padding(.horizontal, 33)
             }
-            .padding(.horizontal, 33)
-            
         }
     }
 }

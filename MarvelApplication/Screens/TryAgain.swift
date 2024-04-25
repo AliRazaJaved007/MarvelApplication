@@ -18,12 +18,15 @@ struct TryAgain: View {
                         .customText(fontName: .thin, fontSize: 14)
                         .foregroundColor(.customGrayTextColor)
                     Spacer()
-                    ButtonView(buttonName: LocalizationKeys.tryAgainButton, color: .customNormalGrayColor) {
+                    NavigationLink(destination: SignIn()){
+                        ButtonView(buttonName: LocalizationKeys.tryAgainButton, color: .customNormalGrayColor) {
+                        }
                     }
                 }
                 .padding(.horizontal, 33)
                 Spacer().frame(height: 50)
             }
+            .navigationBarHidden(true)
         }
     }
 }

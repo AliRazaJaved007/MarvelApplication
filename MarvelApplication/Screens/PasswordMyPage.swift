@@ -32,6 +32,7 @@ struct PasswordMyPage: View {
             Spacer().frame(height: 20)
             
         }
+        .navigationBarHidden(true)
     }
 }
 

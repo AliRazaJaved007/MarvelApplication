@@ -21,6 +21,7 @@ struct MyCreditsMyPage: View {
                 MyCreditBodyView()
                 Spacer()
             }
+            .navigationBarHidden(true)
         }
     }
 }

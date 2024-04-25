@@ -36,6 +36,7 @@ struct ProfileInfo: View {
                 BottomButtonsView()
             }
         }
+        .navigationBarHidden(true)
         CustomTabbarView()
     }
 }
@@ -115,8 +116,11 @@ struct ChangePasswordView: View {
                 .customText(fontName: .medium, fontSize: 17, leftPadding: 33)
                 .foregroundColor(.black)
             Spacer()
-            Image(systemName: "chevron.forward")
-                .padding(.trailing, 20)
+            NavigationLink(destination: PasswordMyPage()){
+                Image(systemName: "chevron.forward")
+                    .foregroundColor(.black)
+                    .padding(.trailing, 20)
+            }
         }
     }
 }

@@ -31,6 +31,7 @@ struct ProfileInfoWithChangePassword: View {
                 BottomButtonsView()
             }
         }
+        .navigationBarHidden(true)
         CustomTabbarView()
     }
 }

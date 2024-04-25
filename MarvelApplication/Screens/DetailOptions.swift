@@ -31,6 +31,7 @@ struct DetailOptions: View {
                 BodyListView(title: title, spacing: 35)
                 Spacer()
             }
+            .navigationBarHidden(true)
         }
     }
 }
@@ -55,6 +56,7 @@ struct BodyListView: View {
                         Spacer()
                         Image(systemName: "checkmark")
                             .propIcons(width: 24, height: 24)
+                            .padding(.trailing, 40)
                     } else {
                         Spacer()
                         Image(systemName: "chevron.forward")

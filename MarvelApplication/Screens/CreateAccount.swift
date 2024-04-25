@@ -13,24 +13,29 @@ struct CreateAccount: View {
                        LocalizationKeys.password.localized(),
                        LocalizationKeys.confirmPassword.localized()]
     var body: some View {
-        ZStack{
-            VStack{
-                Spacer().frame(maxHeight: 130)
+        NavigationStack{
+            ZStack{
                 VStack{
-                    NameTextFieldView()
-                    HorizontalLine(height: 2)
-                    TextFieldBodyView(place: data, count: 4)
-                    Spacer().frame(maxHeight: 70)
-                    CheckmarkBodyView()
-                    Spacer().frame(maxHeight: 50)
-                    DescriptionBodyView()
+                    Spacer().frame(maxHeight: 130)
+                    VStack{
+                        NameTextFieldView()
+                        HorizontalLine(height: 2)
+                        TextFieldBodyView(place: data, count: 4)
+                        Spacer().frame(maxHeight: 70)
+                        CheckmarkBodyView()
+                        Spacer().frame(maxHeight: 50)
+                        DescriptionBodyView()
+                    }
+                    Spacer().frame(height: 20)
+                    NavigationLink(destination: SignIn()){
+                        ButtonView(buttonName: LocalizationKeys.createAccount.localized() , color: .black){
+                        }
+                    }
+                    Spacer().frame(height: 20)
                 }
-                Spacer().frame(height: 20)
-                ButtonView(buttonName: LocalizationKeys.createAccount.localized() , color: .black){
-                }
-                Spacer().frame(height: 20)
+                .padding(.horizontal, 30)
             }
-            .padding(.horizontal, 30)
+            .navigationBarHidden(true)
         }
     }
 }

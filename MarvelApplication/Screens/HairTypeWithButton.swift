@@ -18,11 +18,14 @@ struct HairTypeWithButton: View {
                 Spacer().frame(height: 50)
                 HairTypeView()
                 Spacer()
-                ButtonView(buttonName: LocalizationKeys.saveSettings.localized(), color: .black){
+                NavigationLink(destination: HairTypeWithNote()) {
+                    ButtonView(buttonName: LocalizationKeys.saveSettings.localized(), color: .black){
+                    }
                 }
                 .padding(.horizontal, 25)
                 Spacer().frame(height: 20)
             }
+            .navigationBarHidden(true)
         }
     }
 }

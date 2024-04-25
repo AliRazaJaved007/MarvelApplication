@@ -20,6 +20,7 @@ struct ProfileMyPage: View {
                 ProfileBodyView()
                 Spacer()
             }
+            .navigationBarHidden(true)
         }
     }
 }
@@ -66,8 +67,11 @@ struct BottomDataView: View {
                 Text(title)
                     .customTextProperties
                 Spacer()
-                Image(systemName: imageName)
-                    .padding(.trailing, 20)
+                NavigationLink(destination: ProfileInfo()) {
+                    Image(systemName: imageName)
+                        .foregroundColor(.black)
+                        .padding(.trailing, 20)
+                }
             } else {
                 Text(title)
                     .customTextProperties

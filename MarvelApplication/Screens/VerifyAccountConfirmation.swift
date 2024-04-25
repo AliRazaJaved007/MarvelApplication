@@ -21,12 +21,15 @@ struct VerifyAccountConfirmation: View {
                     Text(LocalizationKeys.welcomeMessage.localized())
                         .customText(fontName: .thin, fontSize: 14, alignment: .center)
                     Spacer()
-                    ButtonView(buttonName: LocalizationKeys.takeMeToBookingButton.localized(), color: .black){
+                    NavigationLink(destination: TermsOfUse()){
+                        ButtonView(buttonName: LocalizationKeys.takeMeToBookingButton.localized(), color: .black){
+                        }
                     }
                 }
                 .padding(.horizontal, 33)
                 Spacer().frame(height: 20)
             }
+            .navigationBarHidden(true)
         }
     }
 }

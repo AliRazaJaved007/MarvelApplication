@@ -21,6 +21,7 @@ struct ValueCreditMyPage: View {
                 BodyView(amount: LocalizationKeys.recommendedFriend.localized(), from: LocalizationKeys.email.localized())
                 Spacer()
             }
+            .navigationBarHidden(true)
         }
     }
 }

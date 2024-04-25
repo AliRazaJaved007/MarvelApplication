@@ -19,13 +19,16 @@ struct GiftCardCodeInstructions: View {
                 Divider()
                 Spacer().frame(height: 50)
                 VStack{
-                    CrossButtonView()
+                    NavigationLink(destination: GiftCardCodePaymentInstructions()){
+                        CrossButtonView()
+                    }
                     TextDataView(data: data, align: .leading)
                 }
                 Spacer()
                 BottomButtonsView()
             }
         }
+        .navigationBarHidden(true)
         CustomTabbarView()
     }
 }
@@ -58,13 +61,14 @@ struct myGiftCardBodyView: View {
 
 struct TextDataView: View {
     let data: String
-    let align: TextAlignment?
+    let align: HorizontalAlignment?
     var body: some View {
-        VStack(alignment: .trailing){
+        VStack(alignment: align ?? .leading){
             Spacer().frame(height: 20)
             Text(data)
                 .customText(fontName: .regular , fontSize: 14, fontWeight: .regular)
                 .foregroundColor(.customGrayColor)
+            
         }
         .padding(.horizontal, 33)
     }
@@ -74,12 +78,9 @@ struct CrossButtonView: View {
     var body: some View {
         HStack{
             Spacer()
-            Button(action: {
-            }) {
-                Image(systemName: "multiply")
-                    .propIcons(width: 20, height: 20, foregroundColor: .black)
-            }
-            .padding(.horizontal, 35)
+            Image(systemName: "multiply")
+                .propIcons(width: 20, height: 20, foregroundColor: .black)
+                .padding(.horizontal, 35)
         }
     }
 }

@@ -8,18 +8,27 @@
 import SwiftUI
 
 struct NavBarView: View {
+    @Environment(\.presentationMode) var presentationMode
     let title: String
     var body: some View {
         HStack{
-            Image(systemName: "chevron.backward")
-                .frame(width: 20, height: 15)
+            Button(action: {
+                presentationMode.wrappedValue.dismiss()
+            }) {
+                Image(systemName: "chevron.backward")
+                    .foregroundColor(.black)
+                    .frame(width: 20, height: 15)
+            }
             Spacer()
             Text(title)
                 .font(.custom("GraphikTrial-Semibold", size: 18))
             Spacer()
-            Image(systemName: "person.fill")
-                .resizable()
-                .frame(width: 20, height: 20)
+            NavigationLink(destination: BytStad()) {
+                Image(systemName: "person.fill")
+                    .resizable()
+                    .foregroundColor(.black)
+                    .frame(width: 20, height: 20)
+            }
         }
         .padding(.horizontal, 35)
     }
@@ -37,14 +46,18 @@ struct HeaderView: View {
                 .resizable()
                 .foregroundColor(.white)
                 .frame(width: 30, height: 30)
-            Image(systemName: "message")
-                .resizable()
-                .foregroundColor(.white)
-                .frame(width: 30, height: 30)
-            Image(systemName: "person.circle")
-                .resizable()
-                .foregroundColor(.white)
-                .frame(width: 30, height: 30)
+            NavigationLink(destination: ChatMyPage()) {
+                Image(systemName: "message")
+                    .resizable()
+                    .foregroundColor(.white)
+                    .frame(width: 30, height: 30)
+            }
+            NavigationLink(destination: ProfileMyPage()) {
+                Image(systemName: "person.circle")
+                    .resizable()
+                    .foregroundColor(.white)
+                    .frame(width: 30, height: 30)
+            }
             Spacer()
         }
         .frame(maxWidth: .infinity)
