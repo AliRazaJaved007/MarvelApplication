@@ -18,9 +18,6 @@ struct ButtonView: View {
             .foregroundColor(.white)
             .frame(width: 330, height: 70)
             .background(color)
-//            .onTapGesture {
-//                onClick()
-//            }
     }
 }
 
